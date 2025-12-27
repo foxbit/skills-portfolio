@@ -22,11 +22,11 @@ export default function SkillsPage() {
     const filtered = {};
 
     Object.entries(skillsData.skills_by_chapter).forEach(([chapterId, skills]) => {
-      const filteredChapterSkills = skills.filter(skill => 
+      const filteredChapterSkills = skills.filter(skill =>
         skill.name.toLowerCase().includes(term) ||
         skill.keywords.some(kw => kw.toLowerCase().includes(term))
       );
-      
+
       if (filteredChapterSkills.length > 0) {
         filtered[chapterId] = filteredChapterSkills;
       }
@@ -37,101 +37,102 @@ export default function SkillsPage() {
 
   const getChapterColor = (chapterId) => {
     const colors = {
-      chapter_1: 'bg-blue-100 text-blue-700',
-      chapter_2: 'bg-purple-100 text-purple-700',
-      chapter_3: 'bg-green-100 text-green-700',
-      chapter_4: 'bg-orange-100 text-orange-700',
-      chapter_5: 'bg-red-100 text-red-700',
-      chapter_6: 'bg-pink-100 text-pink-700'
+      chapter_1: 'bg-blue-500/10 text-blue-400 border-blue-500/20',
+      chapter_2: 'bg-purple-500/10 text-purple-400 border-purple-500/20',
+      chapter_3: 'bg-green-500/10 text-green-400 border-green-500/20',
+      chapter_4: 'bg-orange-500/10 text-orange-400 border-orange-500/20',
+      chapter_5: 'bg-red-500/10 text-red-400 border-red-500/20',
+      chapter_6: 'bg-pink-500/10 text-pink-400 border-pink-500/20'
     };
-    return colors[chapterId] || 'bg-gray-100 text-gray-700';
+    return colors[chapterId] || 'bg-zinc-800 text-zinc-400';
   };
 
   return (
-    <div className="min-h-screen bg-white">
+    <div className="min-h-screen bg-zinc-950">
+      <div className="bg-noise" />
+
       {/* Header */}
-      <section className="bg-gradient-to-br from-blue-50 to-indigo-50 py-12">
+      <section className="relative z-10 py-12 border-b border-zinc-800/50 bg-zinc-900/20 backdrop-blur-sm">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h1 className="text-4xl font-bold text-gray-900 mb-4">Minhas Habilidades</h1>
-          <p className="text-lg text-gray-600 max-w-2xl">
+          <h1 className="text-4xl font-bold text-white mb-4">Minhas Habilidades</h1>
+          <p className="text-lg text-zinc-400 max-w-2xl">
             Explore as 29 habilidades desenvolvidas ao longo de minha carreira, organizadas em 6 áreas principais
           </p>
         </div>
       </section>
 
       {/* Search */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      <section className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         <div className="relative">
-          <Search className="absolute left-4 top-3.5 w-5 h-5 text-gray-400" />
+          <Search className="absolute left-4 top-3.5 w-5 h-5 text-zinc-500" />
           <input
             type="text"
             placeholder="Buscar habilidades... (ex: User Research, Figma, Liderança)"
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
-            className="w-full pl-12 pr-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+            className="w-full pl-12 pr-4 py-3 bg-zinc-900/50 border border-zinc-700 rounded-lg text-white placeholder-zinc-500 focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition-all"
           />
         </div>
       </section>
 
       {/* Skills Content */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
+      <section className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
         <div className="space-y-6">
           {Object.entries(filteredSkills).map(([chapterId, skills]) => {
             const chapter = skillsData.chapters[chapterId];
             const isExpanded = expandedChapter === chapterId;
 
             return (
-              <div key={chapterId} className="border border-gray-200 rounded-lg overflow-hidden">
+              <div key={chapterId} className="border border-zinc-800 rounded-lg overflow-hidden bg-zinc-900/30 backdrop-blur-sm">
                 {/* Chapter Header */}
                 <button
                   onClick={() => setExpandedChapter(isExpanded ? null : chapterId)}
-                  className="w-full px-6 py-4 bg-gray-50 hover:bg-gray-100 transition-colors flex items-center justify-between"
+                  className="w-full px-6 py-4 hover:bg-zinc-800/50 transition-colors flex items-center justify-between"
                 >
                   <div className="flex items-center space-x-4 text-left">
-                    <span className={`px-3 py-1 rounded-full text-sm font-semibold ${getChapterColor(chapterId)}`}>
+                    <span className={`px-3 py-1 rounded-full text-xs font-semibold border ${getChapterColor(chapterId)}`}>
                       {chapterId.replace('chapter_', 'Cap. ')}
                     </span>
                     <div>
-                      <h2 className="text-lg font-bold text-gray-900">{chapter.title}</h2>
-                      <p className="text-sm text-gray-600">{chapter.description}</p>
+                      <h2 className="text-lg font-bold text-zinc-100">{chapter.title}</h2>
+                      <p className="text-sm text-zinc-500">{chapter.description}</p>
                     </div>
                   </div>
                   <ChevronDown
-                    className={`w-5 h-5 text-gray-600 transition-transform ${
-                      isExpanded ? 'transform rotate-180' : ''
-                    }`}
+                    className={`w-5 h-5 text-zinc-500 transition-transform ${isExpanded ? 'transform rotate-180' : ''
+                      }`}
                   />
                 </button>
 
                 {/* Skills List */}
                 {isExpanded && (
-                  <div className="px-6 py-4 bg-white border-t border-gray-200">
+                  <div className="px-6 py-4 border-t border-zinc-800 bg-zinc-900/50">
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                       {skills.map((skill) => (
                         <div
                           key={skill.id}
-                          className="p-4 bg-gray-50 rounded-lg hover:shadow-md transition-shadow"
+                          className="p-4 bg-zinc-800/50 rounded-lg border border-zinc-700/50 hover:border-indigo-500/30 transition-all group"
                         >
                           <div className="flex items-start justify-between mb-2">
-                            <h3 className="font-bold text-gray-900">{skill.id}</h3>
-                            <span className="text-xs font-medium text-gray-500">
+                            <h3 className="font-bold text-zinc-200 group-hover:text-white transition-colors">{skill.id}</h3>
+                            <span className="text-xs font-medium text-zinc-500">
                               {skill.name.split('(')[0].trim()}
                             </span>
                           </div>
-                          <p className="text-sm text-gray-700 mb-3">{skill.name}</p>
-                          
+                          <p className="text-sm text-zinc-400 mb-3">{skill.name}</p>
+
                           {skill.keywords && skill.keywords.length > 0 && (
                             <div className="flex flex-wrap gap-2">
                               {skill.keywords.slice(0, 3).map((keyword, idx) => (
                                 <span
                                   key={idx}
-                                  className="text-xs bg-blue-100 text-blue-700 px-2 py-1 rounded"
+                                  className="text-xs bg-zinc-900 text-zinc-400 border border-zinc-700 px-2 py-1 rounded"
                                 >
                                   {keyword}
                                 </span>
                               ))}
                               {skill.keywords.length > 3 && (
-                                <span className="text-xs text-gray-500">
+                                <span className="text-xs text-zinc-600">
                                   +{skill.keywords.length - 3} mais
                                 </span>
                               )}
@@ -148,12 +149,12 @@ export default function SkillsPage() {
 
           {Object.keys(filteredSkills).length === 0 && (
             <div className="text-center py-12">
-              <p className="text-gray-600 text-lg">
+              <p className="text-zinc-500 text-lg">
                 Nenhuma habilidade encontrada para "{searchTerm}"
               </p>
               <button
                 onClick={() => setSearchTerm('')}
-                className="mt-4 text-blue-600 hover:text-blue-700 font-medium"
+                className="mt-4 text-indigo-400 hover:text-indigo-300 font-medium"
               >
                 Limpar busca
               </button>
@@ -163,20 +164,20 @@ export default function SkillsPage() {
       </section>
 
       {/* Stats */}
-      <section className="bg-gray-50 py-12">
+      <section className="relative z-10 py-12 border-t border-zinc-800 bg-zinc-900/20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <div className="text-center">
-              <div className="text-4xl font-bold text-blue-600 mb-2">29</div>
-              <p className="text-gray-600">Habilidades Detalhadas</p>
+              <div className="text-4xl font-bold text-indigo-500 mb-2 glow-text">29</div>
+              <p className="text-zinc-400">Habilidades Detalhadas</p>
             </div>
             <div className="text-center">
-              <div className="text-4xl font-bold text-blue-600 mb-2">6</div>
-              <p className="text-gray-600">Áreas de Expertise</p>
+              <div className="text-4xl font-bold text-purple-500 mb-2 glow-text">6</div>
+              <p className="text-zinc-400">Áreas de Expertise</p>
             </div>
             <div className="text-center">
-              <div className="text-4xl font-bold text-blue-600 mb-2">10+</div>
-              <p className="text-gray-600">Anos de Experiência</p>
+              <div className="text-4xl font-bold text-indigo-500 mb-2 glow-text">10+</div>
+              <p className="text-zinc-400">Anos de Experiência</p>
             </div>
           </div>
         </div>

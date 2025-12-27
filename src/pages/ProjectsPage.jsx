@@ -39,57 +39,58 @@ export default function ProjectsPage() {
 
   const getTypeColor = (type) => {
     const colors = {
-      'Retail Tech': 'bg-blue-100 text-blue-700',
-      'Health Tech': 'bg-green-100 text-green-700',
-      'EdTech': 'bg-purple-100 text-purple-700',
-      'Legal Tech': 'bg-orange-100 text-orange-700',
-      'E-commerce/Retail': 'bg-indigo-100 text-indigo-700',
-      'Social': 'bg-pink-100 text-pink-700',
-      'Governo/Indústria': 'bg-yellow-100 text-yellow-700',
-      'Varejo Físico': 'bg-red-100 text-red-700'
+      'Retail Tech': 'bg-blue-500/10 text-blue-400 border-blue-500/20',
+      'Health Tech': 'bg-green-500/10 text-green-400 border-green-500/20',
+      'EdTech': 'bg-purple-500/10 text-purple-400 border-purple-500/20',
+      'Legal Tech': 'bg-orange-500/10 text-orange-400 border-orange-500/20',
+      'E-commerce/Retail': 'bg-indigo-500/10 text-indigo-400 border-indigo-500/20',
+      'Social': 'bg-pink-500/10 text-pink-400 border-pink-500/20',
+      'Governo/Indústria': 'bg-yellow-500/10 text-yellow-400 border-yellow-500/20',
+      'Varejo Físico': 'bg-red-500/10 text-red-400 border-red-500/20'
     };
-    return colors[type] || 'bg-gray-100 text-gray-700';
+    return colors[type] || 'bg-zinc-800 text-zinc-400';
   };
 
   return (
-    <div className="min-h-screen bg-white">
+    <div className="min-h-screen bg-zinc-950">
+      <div className="bg-noise" />
+
       {/* Header */}
-      <section className="bg-gradient-to-br from-blue-50 to-indigo-50 py-12">
+      <section className="relative z-10 py-12 border-b border-zinc-800/50 bg-zinc-900/20 backdrop-blur-sm">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h1 className="text-4xl font-bold text-gray-900 mb-4">Meus Projetos</h1>
-          <p className="text-lg text-gray-600 max-w-2xl">
+          <h1 className="text-4xl font-bold text-white mb-4">Meus Projetos</h1>
+          <p className="text-lg text-zinc-400 max-w-2xl">
             Conheça os projetos que desenvolvi, desde grandes corporações até startups inovadoras
           </p>
         </div>
       </section>
 
       {/* Filters */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      <section className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         <div className="space-y-4">
           {/* Search */}
           <div className="relative">
-            <Search className="absolute left-4 top-3.5 w-5 h-5 text-gray-400" />
+            <Search className="absolute left-4 top-3.5 w-5 h-5 text-zinc-500" />
             <input
               type="text"
               placeholder="Buscar projetos... (ex: Carrefour, Health Tech, Discovery)"
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
-              className="w-full pl-12 pr-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+              className="w-full pl-12 pr-4 py-3 bg-zinc-900/50 border border-zinc-700 rounded-lg text-white placeholder-zinc-500 focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition-all"
             />
           </div>
 
           {/* Type Filter */}
           <div className="flex flex-wrap gap-2">
-            <Filter className="w-5 h-5 text-gray-600 self-center" />
+            <Filter className="w-5 h-5 text-zinc-600 self-center" />
             {projectTypes.map((type) => (
               <button
                 key={type}
                 onClick={() => setSelectedType(type)}
-                className={`px-4 py-2 rounded-full font-medium transition-colors ${
-                  selectedType === type
-                    ? 'bg-blue-600 text-white'
-                    : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
-                }`}
+                className={`px-4 py-2 rounded-full font-medium transition-colors border ${selectedType === type
+                  ? 'bg-indigo-600 text-white border-indigo-500'
+                  : 'bg-zinc-900/50 text-zinc-400 border-zinc-800 hover:bg-zinc-800 hover:text-white'
+                  }`}
               >
                 {type === 'all' ? 'Todos' : type}
               </button>
@@ -99,22 +100,22 @@ export default function ProjectsPage() {
       </section>
 
       {/* Projects Grid */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
+      <section className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
         {filteredProjects.length > 0 ? (
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {filteredProjects.map((project) => (
               <div
                 key={project.id}
-                className="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-shadow"
+                className="bg-zinc-900/30 border border-zinc-800 rounded-lg overflow-hidden hover:border-indigo-500/30 hover:shadow-lg hover:shadow-indigo-500/5 transition-all backdrop-blur-sm group"
               >
                 {/* Project Header */}
-                <div className="px-6 py-4 bg-gray-50 border-b border-gray-200">
+                <div className="px-6 py-4 border-b border-zinc-800/50 bg-zinc-900/20">
                   <div className="flex items-start justify-between mb-2">
                     <div>
-                      <h3 className="text-lg font-bold text-gray-900">{project.name}</h3>
-                      <p className="text-sm text-gray-600">{project.company}</p>
+                      <h3 className="text-lg font-bold text-zinc-100 group-hover:text-white transition-colors">{project.name}</h3>
+                      <p className="text-sm text-zinc-500">{project.company}</p>
                     </div>
-                    <span className={`px-3 py-1 rounded-full text-xs font-semibold ${getTypeColor(project.type)}`}>
+                    <span className={`px-3 py-1 rounded-full text-xs font-semibold border ${getTypeColor(project.type)}`}>
                       {project.type}
                     </span>
                   </div>
@@ -122,44 +123,37 @@ export default function ProjectsPage() {
 
                 {/* Project Content */}
                 <div className="px-6 py-4">
-                  <p className="text-gray-700 mb-4">{project.description}</p>
+                  <p className="text-zinc-400 mb-6 leading-relaxed">{project.description}</p>
 
                   {/* Challenge & Solution */}
-                  <div className="space-y-3 mb-4">
+                  <div className="space-y-4 mb-6">
                     <div>
-                      <h4 className="text-sm font-semibold text-gray-900 mb-1">Desafio</h4>
-                      <p className="text-sm text-gray-600">{project.challenge}</p>
+                      <h4 className="text-sm font-semibold text-zinc-300 mb-1">Desafio</h4>
+                      <p className="text-sm text-zinc-500">{project.challenge}</p>
                     </div>
                     <div>
-                      <h4 className="text-sm font-semibold text-gray-900 mb-1">Solução</h4>
-                      <p className="text-sm text-gray-600">{project.solution}</p>
+                      <h4 className="text-sm font-semibold text-zinc-300 mb-1">Solução</h4>
+                      <p className="text-sm text-zinc-500">{project.solution}</p>
                     </div>
                   </div>
 
                   {/* Impact */}
                   {project.impact && project.impact.length > 0 && (
-                    <div className="mb-4">
-                      <h4 className="text-sm font-semibold text-gray-900 mb-2">Impacto</h4>
+                    <div className="mb-6">
+                      <h4 className="text-sm font-semibold text-zinc-300 mb-2">Impacto</h4>
                       <ul className="space-y-1">
                         {project.impact.slice(0, 2).map((item, idx) => (
-                          <li key={idx} className="text-sm text-gray-600 flex items-start">
-                            <span className="text-blue-600 mr-2">✓</span>
+                          <li key={idx} className="text-sm text-zinc-500 flex items-start">
+                            <span className="text-indigo-500 mr-2">✓</span>
                             {item}
                           </li>
                         ))}
                         {project.impact.length > 2 && (
-                          <li className="text-sm text-gray-500">
+                          <li className="text-sm text-zinc-600">
                             +{project.impact.length - 2} mais impactos
                           </li>
                         )}
                       </ul>
-                    </div>
-                  )}
-
-                  {/* Year */}
-                  {project.year && (
-                    <div className="text-xs text-gray-500 mb-4">
-                      Ano: {project.year}
                     </div>
                   )}
 
@@ -169,7 +163,7 @@ export default function ProjectsPage() {
                       {project.keywords.slice(0, 3).map((keyword, idx) => (
                         <span
                           key={idx}
-                          className="text-xs bg-blue-100 text-blue-700 px-2 py-1 rounded"
+                          className="text-xs bg-zinc-800 text-zinc-400 border border-zinc-700 px-2 py-1 rounded"
                         >
                           {keyword}
                         </span>
@@ -179,18 +173,23 @@ export default function ProjectsPage() {
                 </div>
 
                 {/* Footer */}
-                <div className="px-6 py-4 bg-gray-50 border-t border-gray-200">
-                  <button className="text-blue-600 hover:text-blue-700 font-medium text-sm flex items-center">
-                    Ver Detalhes Completos
-                    <ArrowRight className="w-4 h-4 ml-2" />
-                  </button>
+                <div className="px-6 py-4 border-t border-zinc-800/50 bg-zinc-900/20">
+                  <a
+                    href="https://portifolio-arcreator.netlify.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-indigo-400 hover:text-indigo-300 font-medium text-sm flex items-center transition-colors"
+                  >
+                    Veja mais
+                    <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
+                  </a>
                 </div>
               </div>
             ))}
           </div>
         ) : (
           <div className="text-center py-12">
-            <p className="text-gray-600 text-lg">
+            <p className="text-zinc-500 text-lg">
               Nenhum projeto encontrado para "{searchTerm}"
             </p>
             <button
@@ -198,7 +197,7 @@ export default function ProjectsPage() {
                 setSearchTerm('');
                 setSelectedType('all');
               }}
-              className="mt-4 text-blue-600 hover:text-blue-700 font-medium"
+              className="mt-4 text-indigo-400 hover:text-indigo-300 font-medium"
             >
               Limpar filtros
             </button>
@@ -207,24 +206,24 @@ export default function ProjectsPage() {
       </section>
 
       {/* Stats */}
-      <section className="bg-gray-50 py-12">
+      <section className="relative z-10 py-12 border-t border-zinc-800 bg-zinc-900/20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
             <div className="text-center">
-              <div className="text-4xl font-bold text-blue-600 mb-2">10</div>
-              <p className="text-gray-600">Projetos Principais</p>
+              <div className="text-4xl font-bold text-indigo-500 mb-2 glow-text">10</div>
+              <p className="text-zinc-400">Projetos Principais</p>
             </div>
             <div className="text-center">
-              <div className="text-4xl font-bold text-blue-600 mb-2">8</div>
-              <p className="text-gray-600">Setores Diferentes</p>
+              <div className="text-4xl font-bold text-purple-500 mb-2 glow-text">8</div>
+              <p className="text-zinc-400">Setores Diferentes</p>
             </div>
             <div className="text-center">
-              <div className="text-4xl font-bold text-blue-600 mb-2">3M+</div>
-              <p className="text-gray-600">Usuários Impactados</p>
+              <div className="text-4xl font-bold text-indigo-500 mb-2 glow-text">3M+</div>
+              <p className="text-zinc-400">Usuários Impactados</p>
             </div>
             <div className="text-center">
-              <div className="text-4xl font-bold text-blue-600 mb-2">40%</div>
-              <p className="text-gray-600">Melhoria Média</p>
+              <div className="text-4xl font-bold text-purple-500 mb-2 glow-text">40%</div>
+              <p className="text-zinc-400">Melhoria Média</p>
             </div>
           </div>
         </div>

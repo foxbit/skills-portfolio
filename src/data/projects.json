@@ -27,8 +27,21 @@
         "Venda de serviços adicionais, seguros e cupons",
         "Painel de gestão de comissões e metas"
       ],
-      "skills": ["1.1", "1.2", "2.1", "3.2", "4.7"],
-      "keywords": ["Retail Tech", "Mobile App", "User Research", "Usability Testing", "Maze", "Journey Mapping"]
+      "skills": [
+        "1.1",
+        "1.2",
+        "2.1",
+        "3.2",
+        "4.7"
+      ],
+      "keywords": [
+        "Retail Tech",
+        "Mobile App",
+        "User Research",
+        "Usability Testing",
+        "Maze",
+        "Journey Mapping"
+      ]
     },
     {
       "id": "amendoeira",
@@ -54,8 +67,16 @@
         "Observação de Campo",
         "Entrevistas com Clientes"
       ],
-      "skills": ["1.1", "1.4"],
-      "keywords": ["User Research", "Ethnography", "Guerrilla Testing", "Brand Repositioning"]
+      "skills": [
+        "1.1",
+        "1.4"
+      ],
+      "keywords": [
+        "User Research",
+        "Ethnography",
+        "Guerrilla Testing",
+        "Brand Repositioning"
+      ]
     },
     {
       "id": "fiema",
@@ -79,8 +100,16 @@
         "Navegação por entidade com cores e logos próprios",
         "Hierarquia global consistente"
       ],
-      "skills": ["1.3", "4.4"],
-      "keywords": ["Information Architecture", "Institutional Portal", "Sitemap", "Taxonomy"]
+      "skills": [
+        "1.3",
+        "4.4"
+      ],
+      "keywords": [
+        "Information Architecture",
+        "Institutional Portal",
+        "Sitemap",
+        "Taxonomy"
+      ]
     },
     {
       "id": "premio_impactos",
@@ -105,8 +134,17 @@
         "Exibição dinâmica de iniciativas",
         "Proteção contra fraude"
       ],
-      "skills": ["1.3", "3.2", "4.4"],
-      "keywords": ["Information Architecture", "Database Design", "Voting System", "Large Scale"]
+      "skills": [
+        "1.3",
+        "3.2",
+        "4.4"
+      ],
+      "keywords": [
+        "Information Architecture",
+        "Database Design",
+        "Voting System",
+        "Large Scale"
+      ]
     },
     {
       "id": "pp_concursos",
@@ -131,12 +169,21 @@
         "Filtragem de conteúdo",
         "Navegação intuitiva"
       ],
-      "skills": ["1.3", "2.1", "4.6"],
-      "keywords": ["EdTech", "Information Architecture", "Content Organization", "User Navigation"]
+      "skills": [
+        "1.3",
+        "2.1",
+        "4.6"
+      ],
+      "keywords": [
+        "EdTech",
+        "Information Architecture",
+        "Content Organization",
+        "User Navigation"
+      ]
     },
     {
       "id": "oab_parana",
-      "name": "Portfolio de Product Discovery - OAB Paraná",
+      "name": "OAB Paraná",
       "company": "OAB Paraná",
       "type": "Legal Tech",
       "year": 2024,
@@ -157,15 +204,24 @@
         "Análise de Ferramentas Existentes",
         "Síntese de Insights"
       ],
-      "skills": ["1.1", "3.2", "4.5"],
-      "keywords": ["Product Discovery", "Legal Tech", "User Research", "Stakeholder Interviews"]
+      "skills": [
+        "1.1",
+        "3.2",
+        "4.5"
+      ],
+      "keywords": [
+        "Product Discovery",
+        "Legal Tech",
+        "User Research",
+        "Stakeholder Interviews"
+      ]
     },
     {
       "id": "insper",
-      "name": "Portfolio de Product Discovery - Insper",
+      "name": "Insper",
       "company": "Insper",
       "type": "EdTech",
-      "year": 2024,
+      "year": 2025,
       "role": "Product Designer",
       "description": "Pesquisa e discovery para plataforma educacional",
       "fullDescription": "Projeto de Product Discovery focado em entender as necessidades de alunos, professores e administradores da Insper para informar o desenvolvimento de uma plataforma educacional inovadora.",
@@ -183,8 +239,17 @@
         "Testes de Conceitos",
         "Validação de Hipóteses"
       ],
-      "skills": ["1.1", "3.2", "4.6"],
-      "keywords": ["Product Discovery", "EdTech", "User Research", "Multi-Stakeholder"]
+      "skills": [
+        "1.1",
+        "3.2",
+        "4.6"
+      ],
+      "keywords": [
+        "Product Discovery",
+        "EdTech",
+        "User Research",
+        "Multi-Stakeholder"
+      ]
     },
     {
       "id": "avodocs",
@@ -208,8 +273,17 @@
         "Controle de versões",
         "Compartilhamento seguro"
       ],
-      "skills": ["1.3", "2.1", "4.5"],
-      "keywords": ["Legal Tech", "Document Management", "UI Design", "User Experience"]
+      "skills": [
+        "1.3",
+        "2.1",
+        "4.5"
+      ],
+      "keywords": [
+        "Legal Tech",
+        "Document Management",
+        "UI Design",
+        "User Experience"
+      ]
     },
     {
       "id": "dpsp_ecommerce",
@@ -236,8 +310,18 @@
         "Checkout otimizado",
         "Recomendações de produtos"
       ],
-      "skills": ["1.1", "1.2", "2.1", "2.2"],
-      "keywords": ["E-commerce", "UX/UI Design", "User Research", "Conversion Optimization"]
+      "skills": [
+        "1.1",
+        "1.2",
+        "2.1",
+        "2.2"
+      ],
+      "keywords": [
+        "E-commerce",
+        "UX/UI Design",
+        "User Research",
+        "Conversion Optimization"
+      ]
     },
     {
       "id": "dpsp_portal",
@@ -264,8 +348,19 @@
         "Testes de COVID",
         "Telemedicina"
       ],
-      "skills": ["1.1", "1.2", "2.1", "4.1", "4.8"],
-      "keywords": ["Health Tech", "Health Platform", "Service Integration", "User Research"]
+      "skills": [
+        "1.1",
+        "1.2",
+        "2.1",
+        "4.1",
+        "4.8"
+      ],
+      "keywords": [
+        "Health Tech",
+        "Health Platform",
+        "Service Integration",
+        "User Research"
+      ]
     }
   ]
 }
