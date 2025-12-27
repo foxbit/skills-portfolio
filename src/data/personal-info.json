@@ -1,0 +1,181 @@
+{
+  "name": "Angelo Guimarães Rosa",
+  "title": "Product Designer",
+  "headline": "Product Designer com mais de 10 anos de experiência na criação de soluções digitais de alto impacto",
+  "bio": "Sou Product Designer apaixonado por design digital e inovação. Com mais de 10 anos de experiência, atuo no desenvolvimento de soluções digitais que atendem às reais necessidades do negócio e seus usuários. Atuo na criação de soluções inovadoras e de alto impacto com abordagem voltada para o desenvolvimento ágil de seus produtos digitais, com o objetivo de validar rapidamente as propostas de valor, otimizar a experiência do usuário e aprimorar continuamente os serviços.",
+  "location": "Curitiba, Paraná, Brasil",
+  "contact": {
+    "email": "angelorosa@gmail.com",
+    "phone": "41 996202282",
+    "linkedin": "https://www.linkedin.com/in/angelowz",
+    "portfolio": "https://portifolio-arcreator.netlify.app"
+  },
+  "languages": [
+    {
+      "language": "Inglês",
+      "level": "Full Professional"
+    },
+    {
+      "language": "Espanhol",
+      "level": "Professional Working"
+    }
+  ],
+  "certifications": [
+    "Certificate of Specialization in Design and Responsiveness - Bubble",
+    "Lovable Workshop"
+  ],
+  "awards": [
+    "Participation as Startups & Makers 2019"
+  ],
+  "experience": [
+    {
+      "id": "leany",
+      "position": "Head de Produto Digital",
+      "company": "Leany",
+      "period": "Março de 2025 – Presente",
+      "location": "Curitiba, Paraná, Brasil",
+      "description": "Lidero a estratégia de design e experiência do usuário, criando soluções ágeis e eficientes que impulsionam a inovação digital. Nossa abordagem combina No-Code, AI-Code e Automação, permitindo o desenvolvimento de produtos digitais com velocidade e precisão.",
+      "highlights": [
+        "Liderança da estratégia de design e UX para plataformas web e mobile",
+        "Desenvolvimento de frameworks que integram IA e automação",
+        "Foco em soluções escaláveis para SaaS, Web3, fintechs e e-commerce"
+      ]
+    },
+    {
+      "id": "builders_venture",
+      "position": "Head of Experimentation and Product Design",
+      "company": "Builders Venture Studio",
+      "period": "Outubro de 2023 – Fevereiro de 2025",
+      "location": "São Paulo, Brasil",
+      "description": "Estruturei e conduzi experimentos para validar a viabilidade e o potencial de mercado de novos produtos e conceitos.",
+      "highlights": [
+        "Criação de protótipos e simulações de serviços para testes com usuários",
+        "Geração de insights para decisões estratégicas",
+        "Colaboração com stakeholders e product managers"
+      ]
+    },
+    {
+      "id": "platform_builders_sva",
+      "position": "Lead Product Designer | Projeto SVA+ Carrefour Brasil",
+      "company": "Platform Builders",
+      "period": "Julho de 2022 – Outubro de 2023",
+      "location": "São Paulo, Brasil",
+      "description": "Liderei o design da plataforma SVA+ desde a concepção até a implementação, digitalizando o processo de venda em loja.",
+      "highlights": [
+        "Redução do tempo médio de venda em 40%",
+        "Design de funcionalidades essenciais para vendedores",
+        "Testes de usabilidade com protótipos interativos"
+      ]
+    },
+    {
+      "id": "platform_builders_dpsp",
+      "position": "Lead Designer | Portal de Serviços Grupo DPSP",
+      "company": "Platform Builders",
+      "period": "Junho de 2021 – Junho de 2022",
+      "location": "São Paulo, Brasil",
+      "description": "Liderei a evolução do MVP do portal de serviços do Grupo DPSP para uma plataforma de saúde digital completa.",
+      "highlights": [
+        "Expansão de funcionalidades: agendamento de vacinas, carteira digital, telemedicina",
+        "Gestão de equipe de designers",
+        "Pesquisa e validação com usuários"
+      ]
+    },
+    {
+      "id": "platform_builders_ecommerce",
+      "position": "UX/UI Designer | E-commerce Grupo DPSP",
+      "company": "Platform Builders",
+      "period": "Maio de 2020 – Maio de 2021",
+      "location": "São Paulo, Brasil",
+      "description": "Atuei no projeto de redesign do e-commerce do maior grupo farmacêutico da América Latina.",
+      "highlights": [
+        "Aumento da taxa de conversão em 25%",
+        "Mapeamento da jornada de compra",
+        "Redesign focado em melhoria contínua baseada em dados"
+      ]
+    },
+    {
+      "id": "rocketarts",
+      "position": "Founder & Líder de Desenvolvimento de Produto",
+      "company": "RocketArts",
+      "period": "Janeiro de 2019 – Dezembro de 2021",
+      "location": "Curitiba e Região, Brasil",
+      "description": "Fundei e liderei uma startup de assinatura de conteúdo digital que atingiu mais de 1.000 assinantes.",
+      "highlights": [
+        "Atingiu mais de 1.000 assinantes em todo o Brasil",
+        "Automação e IA para geração de conteúdo personalizado",
+        "Design Thinking com usuários e stakeholders"
+      ]
+    },
+    {
+      "id": "pipa_producoes",
+      "position": "Diretor de Criação",
+      "company": "Pipa Produções e Publicidade",
+      "period": "Janeiro de 2012 – Dezembro de 2015",
+      "location": "São Luís e Região, Brasil",
+      "description": "Fundei e atuei como Diretor de Criação na Agência Pipa, uma agência de publicidade pioneira no Maranhão.",
+      "highlights": [
+        "Liderança de equipe de 12 pessoas",
+        "Atendimento a mais de 30 clientes digitais",
+        "Implementação de fluxo de criação otimizado para campanhas digitais"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Pós-graduação Lato Sensu - MBA",
+      "field": "Tecnologia da Informação",
+      "institution": "FIAP",
+      "period": "Setembro de 2025 - Julho de 2026"
+    },
+    {
+      "degree": "Master of Business Administration - MBA",
+      "field": "Negócios Digitais: Inovação e Empreendedorismo",
+      "institution": "Pontifícia Universidade Católica do Paraná",
+      "period": "2018 - 2020"
+    },
+    {
+      "degree": "Aspiring Founder",
+      "field": "Empreendedorismo",
+      "institution": "Founder Institute",
+      "period": "2018"
+    },
+    {
+      "degree": "Bacharelado",
+      "field": "Comunicação Social, Publicidade",
+      "institution": "ESPM Escola Superior de Propaganda e Marketing",
+      "period": "2001"
+    }
+  ],
+  "skills": {
+    "methodologies": [
+      "Design Thinking",
+      "Desenvolvimento Ágil",
+      "Lean UX",
+      "Design Sprint",
+      "Discovery Contínuo",
+      "Scrum"
+    ],
+    "designTools": [
+      "Figma",
+      "Bubble",
+      "Ferramentas de Prototipagem Interativa",
+      "Automação",
+      "IA"
+    ],
+    "research": [
+      "Testes de Usabilidade",
+      "Pesquisa com Usuários",
+      "Jornada do Usuário",
+      "Arquitetura de Informação",
+      "Wireframing",
+      "Validação de Hipóteses"
+    ],
+    "leadership": [
+      "Visão Estratégica de Produto",
+      "Gestão de Stakeholders",
+      "Liderança de Equipes de Design",
+      "Gestão de Backlog",
+      "Visão de Negócio"
+    ]
+  }
+}

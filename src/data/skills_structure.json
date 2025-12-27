@@ -1,0 +1,288 @@
+{
+  "chapters": {
+    "chapter_1": {
+      "id": "chapter_1",
+      "title": "Design de UX (User Experience)",
+      "description": "Pesquisa de usuário, mapeamento de jornada e arquitetura de informação"
+    },
+    "chapter_2": {
+      "id": "chapter_2",
+      "title": "Design de UI (User Interface)",
+      "description": "Design visual, sistemas de design e componentes"
+    },
+    "chapter_3": {
+      "id": "chapter_3",
+      "title": "Design de Produto (Product Design)",
+      "description": "Estratégia de produto, conceituação e inovação"
+    },
+    "chapter_4": {
+      "id": "chapter_4",
+      "title": "Gestão e Liderança (Product & Design Management)",
+      "description": "Liderança de equipes, gestão de produtos e processos"
+    },
+    "chapter_5": {
+      "id": "chapter_5",
+      "title": "Habilidades Técnicas (Technical Skills)",
+      "description": "Ferramentas, tecnologias e competências técnicas"
+    },
+    "chapter_6": {
+      "id": "chapter_6",
+      "title": "IA e Automação em Design",
+      "description": "Inteligência artificial, automação e inovação tecnológica"
+    }
+  },
+  "projects": {
+    "SVA+": {
+      "id": "sva_plus",
+      "name": "App SVA+ (Carrefour Brasil)",
+      "company": "Carrefour",
+      "type": "Retail Tech",
+      "description": "Aplicativo móvel para vendedores com comparação de preços e gestão de vendas",
+      "year": 2023
+    },
+    "Amendoeira": {
+      "id": "amendoeira",
+      "name": "Caso Amendoeira (Restaurante)",
+      "company": "Amendoeira",
+      "type": "Varejo Físico",
+      "description": "Diagnóstico de UX para reposicionamento de marca",
+      "year": 2022
+    },
+    "FIEMA": {
+      "id": "fiema",
+      "name": "Novo portal da FIEMA",
+      "company": "FIEMA",
+      "type": "Governo/Indústria",
+      "description": "Portal integrado para SENAI, SESI e IEL",
+      "year": 2022
+    },
+    "Prêmio Impactos Positivos": {
+      "id": "premio_impactos",
+      "name": "Plataforma Prêmio Impactos Positivos",
+      "company": "Prêmio Impactos Positivos",
+      "type": "Social",
+      "description": "Plataforma de votação em larga escala com 3 milhões de votos",
+      "year": 2023
+    },
+    "PP Concursos": {
+      "id": "pp_concursos",
+      "name": "Plataforma PP Concursos",
+      "company": "PP Concursos",
+      "type": "EdTech",
+      "description": "Plataforma de conteúdo para estudantes de concursos",
+      "year": 2023
+    },
+    "OAB Paraná": {
+      "id": "oab_parana",
+      "name": "Portfolio de Product Discovery - OAB Paraná",
+      "company": "OAB Paraná",
+      "type": "Legal Tech",
+      "description": "Pesquisa e discovery para plataforma jurídica",
+      "year": 2024
+    },
+    "Insper": {
+      "id": "insper",
+      "name": "Portfolio de Product Discovery - Insper",
+      "company": "Insper",
+      "type": "EdTech",
+      "description": "Pesquisa e discovery para plataforma educacional",
+      "year": 2024
+    },
+    "AdvoDocs": {
+      "id": "avodocs",
+      "name": "AdvoDocs",
+      "company": "AdvoDocs",
+      "type": "Legal Tech",
+      "description": "Plataforma de gestão de documentos jurídicos",
+      "year": 2023
+    }
+  },
+  "skills_by_chapter": {
+    "chapter_1": [
+      {
+        "id": "1.1",
+        "name": "Pesquisa de Usuário e Discovery",
+        "chapter_id": "chapter_1",
+        "keywords": []
+      },
+      {
+        "id": "1.2",
+        "name": "Mapeamento de Jornada (Journey Mapping)",
+        "chapter_id": "chapter_1",
+        "keywords": []
+      },
+      {
+        "id": "1.3",
+        "name": "Arquitetura de Informação (AI)",
+        "chapter_id": "chapter_1",
+        "keywords": []
+      },
+      {
+        "id": "1.4",
+        "name": "Análise de UX e Síntese de Dados",
+        "chapter_id": "chapter_1",
+        "keywords": []
+      },
+      {
+        "id": "1.5",
+        "name": "Fundamentos de UX (Aplicação e Avaliação)",
+        "chapter_id": "chapter_1",
+        "keywords": []
+      },
+      {
+        "id": "1.6",
+        "name": "UX Writing e Design de Conteúdo",
+        "chapter_id": "chapter_1",
+        "keywords": []
+      }
+    ],
+    "chapter_2": [
+      {
+        "id": "2.1",
+        "name": "Design de Interfaces (UI) de Plataformas Complexas",
+        "chapter_id": "chapter_2",
+        "keywords": []
+      },
+      {
+        "id": "2.2",
+        "name": "Design de Landing Pages e Foco em Conversão",
+        "chapter_id": "chapter_2",
+        "keywords": []
+      },
+      {
+        "id": "2.3",
+        "name": "Prototipação (Baixa e Alta Fidelidade)",
+        "chapter_id": "chapter_2",
+        "keywords": []
+      },
+      {
+        "id": "2.4",
+        "name": "Design Systems (Uso e Avaliação)",
+        "chapter_id": "chapter_2",
+        "keywords": []
+      },
+      {
+        "id": "2.5",
+        "name": "Melhoria de UI e Refatoração Visual",
+        "chapter_id": "chapter_2",
+        "keywords": []
+      }
+    ],
+    "chapter_3": [
+      {
+        "id": "3.1",
+        "name": "Desenvolvimento de Produto com No-Code",
+        "chapter_id": "chapter_3",
+        "keywords": []
+      },
+      {
+        "id": "3.2",
+        "name": "Concepção de Produto (Idealização e Validação)",
+        "chapter_id": "chapter_3",
+        "keywords": []
+      }
+    ],
+    "chapter_4": [
+      {
+        "id": "4.1",
+        "name": "Liderança de Design e Gestão de Pessoas",
+        "chapter_id": "chapter_4",
+        "keywords": []
+      },
+      {
+        "id": "4.2",
+        "name": "Mentoria e Avaliação de Performance",
+        "chapter_id": "chapter_4",
+        "keywords": []
+      },
+      {
+        "id": "4.3",
+        "name": "Gestão de Processos e Design Ops (com Jira)",
+        "chapter_id": "chapter_4",
+        "keywords": []
+      },
+      {
+        "id": "4.4",
+        "name": "Estratégia de Produto e Definição de PRD",
+        "chapter_id": "chapter_4",
+        "keywords": []
+      },
+      {
+        "id": "4.5",
+        "name": "Conhecimento de Domínio: Legal Tech",
+        "chapter_id": "chapter_4",
+        "keywords": []
+      },
+      {
+        "id": "4.6",
+        "name": "Conhecimento de Domínio: EdTech",
+        "chapter_id": "chapter_4",
+        "keywords": []
+      },
+      {
+        "id": "4.7",
+        "name": "Conhecimento de Domínio: Retail Tech (Varejo)",
+        "chapter_id": "chapter_4",
+        "keywords": []
+      },
+      {
+        "id": "4.8",
+        "name": "Conhecimento de Domínio: Health Tech (Saúde)",
+        "chapter_id": "chapter_4",
+        "keywords": []
+      }
+    ],
+    "chapter_5": [
+      {
+        "id": "5.1",
+        "name": "Scripting e Automação (Bash)",
+        "chapter_id": "chapter_5",
+        "keywords": []
+      },
+      {
+        "id": "5.2",
+        "name": "Administração de Sistema (Linux/Ubuntu, Cron Jobs)",
+        "chapter_id": "chapter_5",
+        "keywords": []
+      },
+      {
+        "id": "5.3",
+        "name": "Conhecimento de Plataformas (Jira, Lovable, Maze)",
+        "chapter_id": "chapter_5",
+        "keywords": []
+      },
+      {
+        "id": "5.4",
+        "name": "Desenvolvimento Front-End (Conceitual e Prático)",
+        "chapter_id": "chapter_5",
+        "keywords": []
+      }
+    ],
+    "chapter_6": [
+      {
+        "id": "6.1",
+        "name": "Pesquisa Aumentada por IA (AI-Augmented Research)",
+        "chapter_id": "chapter_6",
+        "keywords": []
+      },
+      {
+        "id": "6.2",
+        "name": "Design de Produto Baseado em IA (AI-Driven Product Design)",
+        "chapter_id": "chapter_6",
+        "keywords": []
+      },
+      {
+        "id": "6.3",
+        "name": "Automação de Processos de Design (Design Ops Automation)",
+        "chapter_id": "chapter_6",
+        "keywords": []
+      },
+      {
+        "id": "6.4",
+        "name": "Arquitetura de Agentes de IA (AI Agent Architecture)",
+        "chapter_id": "chapter_6",
+        "keywords": []
+      }
+    ]
+  }
+}

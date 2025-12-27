@@ -1,0 +1,271 @@
+{
+  "projects": [
+    {
+      "id": "sva_plus",
+      "name": "App SVA+ (Carrefour Brasil)",
+      "company": "Carrefour",
+      "type": "Retail Tech",
+      "year": 2023,
+      "period": "Julho 2022 - Outubro 2023",
+      "role": "Lead Product Designer",
+      "description": "Aplicativo móvel para vendedores com comparação de preços e gestão de vendas",
+      "fullDescription": "Liderei o design da plataforma SVA+ desde a concepção até a implementação, digitalizando o processo de venda em loja. O SVA+ é uma plataforma de atendimento destinada aos vendedores do setor de eletro do Carrefour, permitindo realizar vendas completas diretamente no piso da loja.",
+      "challenge": "A jornada de venda de eletrônicos era analógica, lenta e fragmentada, dependendo de balcões, consultas manuais e idas ao caixa. O desafio era redesenhar essa jornada física em um fluxo digital, unificado e móvel.",
+      "solution": "Foi mapeada a jornada 'As-Is' do vendedor, identificando todos os pontos de atrito. Em seguida, foi projetada a jornada 'To-Be' dentro do aplicativo SVA+, onde todas as etapas — consulta, comparação, oferta de serviços e venda — foram integradas em um único fluxo no dispositivo móvel.",
+      "impact": [
+        "Redução do tempo médio de venda em 40%",
+        "Mais de 15 mil comparações realizadas nos primeiros três meses",
+        "Aprimoramento da experiência do cliente e eficiência dos vendedores",
+        "Alta taxa de adoção da ferramenta"
+      ],
+      "features": [
+        "Consulta de preços",
+        "Comparação de produtos",
+        "Detalhes técnicos",
+        "Separação de pedidos em outras lojas",
+        "Venda direta de fornecedores",
+        "Venda de serviços adicionais, seguros e cupons",
+        "Painel de gestão de comissões e metas"
+      ],
+      "skills": ["1.1", "1.2", "2.1", "3.2", "4.7"],
+      "keywords": ["Retail Tech", "Mobile App", "User Research", "Usability Testing", "Maze", "Journey Mapping"]
+    },
+    {
+      "id": "amendoeira",
+      "name": "Caso Amendoeira (Restaurante)",
+      "company": "Amendoeira",
+      "type": "Varejo Físico",
+      "year": 2022,
+      "role": "UX Researcher",
+      "description": "Diagnóstico de UX para reposicionamento de marca",
+      "fullDescription": "Projeto de diagnóstico completo de UX Research para um restaurante tradicional que buscava entender a mudança no comportamento dos consumidores para guiar uma nova estratégia de negócio.",
+      "challenge": "Entender a mudança no comportamento dos consumidores de um restaurante tradicional para guiar uma nova estratégia de negócio.",
+      "solution": "Foi conduzido um projeto de diagnóstico completo de UX Research, combinando múltiplos métodos: (1) Etnografia, com observação de campo para analisar o comportamento real dos clientes no local; (2) Testes de Guerrilha, com entrevistas rápidas com clientes e garçons; e (3) Pesquisa Online, para ampliar a visão com dados quantitativos.",
+      "impact": [
+        "Diagnóstico claro sobre a percepção da marca",
+        "Mapeamento das motivações do público",
+        "Identificação de oportunidades de mercado",
+        "Recomendações estratégicas para reposicionamento"
+      ],
+      "methods": [
+        "Etnografia",
+        "Testes de Guerrilha",
+        "Pesquisa Online",
+        "Observação de Campo",
+        "Entrevistas com Clientes"
+      ],
+      "skills": ["1.1", "1.4"],
+      "keywords": ["User Research", "Ethnography", "Guerrilla Testing", "Brand Repositioning"]
+    },
+    {
+      "id": "fiema",
+      "name": "Novo portal da FIEMA",
+      "company": "FIEMA",
+      "type": "Governo/Indústria",
+      "year": 2022,
+      "role": "Information Architect",
+      "description": "Portal integrado para SENAI, SESI e IEL",
+      "fullDescription": "A FIEMA é composta por três grandes entidades (SENAI, SESI, IEL), cada uma com suas próprias ofertas, notícias e serviços. O desafio de AI era criar uma arquitetura unificada que integrasse essas entidades de forma coerente.",
+      "challenge": "Criar uma arquitetura de informação unificada que integrasse três grandes entidades de forma coerente, permitindo navegação fluida sem perder o contexto de cada marca.",
+      "solution": "O trabalho começou com um mapeamento detalhado da estrutura organizacional. Com base nisso, foi projetada uma arquitetura de informação que padronizava a apresentação de conteúdo em todo o portal, mantendo identidade própria a cada entidade.",
+      "impact": [
+        "Plataforma coesa que fortaleceu a identidade digital da FIEMA",
+        "Organização e acessibilidade do vasto portfólio de serviços",
+        "Navegação intuitiva entre entidades"
+      ],
+      "features": [
+        "Módulos padronizados para publicações",
+        "Agenda de eventos integrada",
+        "Navegação por entidade com cores e logos próprios",
+        "Hierarquia global consistente"
+      ],
+      "skills": ["1.3", "4.4"],
+      "keywords": ["Information Architecture", "Institutional Portal", "Sitemap", "Taxonomy"]
+    },
+    {
+      "id": "premio_impactos",
+      "name": "Plataforma Prêmio Impactos Positivos",
+      "company": "Prêmio Impactos Positivos",
+      "type": "Social",
+      "year": 2023,
+      "role": "Product Designer",
+      "description": "Plataforma de votação em larga escala com 3 milhões de votos",
+      "fullDescription": "Sistema de votação em larga escala que gerenciou centenas de iniciativas, milhões de votos e um processo de votação com quatro etapas eliminatórias.",
+      "challenge": "O sistema precisava gerenciar centenas de iniciativas, milhões de votos e um processo de votação com quatro etapas eliminatórias. A arquitetura precisava ser robusta, escalável e à prova de fraude.",
+      "solution": "A arquitetura foi centrada na modelagem de um banco de dados relacional. Cada voto era registrado com data, hora, usuário e etapa correspondente. A lógica de exibição das iniciativas era dinâmica, ocultando automaticamente as eliminadas.",
+      "impact": [
+        "Gerenciamento de mais de 700 iniciativas",
+        "Processamento de 3 milhões de votos",
+        "Garantia de integridade e precisão do concurso nacional",
+        "Crescimento de 50% do prêmio"
+      ],
+      "features": [
+        "Sistema de votação com 4 etapas eliminatórias",
+        "Auditoria de votos",
+        "Exibição dinâmica de iniciativas",
+        "Proteção contra fraude"
+      ],
+      "skills": ["1.3", "3.2", "4.4"],
+      "keywords": ["Information Architecture", "Database Design", "Voting System", "Large Scale"]
+    },
+    {
+      "id": "pp_concursos",
+      "name": "Plataforma PP Concursos",
+      "company": "PP Concursos",
+      "type": "EdTech",
+      "year": 2023,
+      "role": "Product Designer",
+      "description": "Plataforma de conteúdo para estudantes de concursos",
+      "fullDescription": "Plataforma educacional que organiza um volume massivo de conteúdo de concursos (disciplinas, tópicos, provas, materiais) de forma que o estudante pudesse navegar intuitivamente.",
+      "challenge": "Organizar um volume massivo de conteúdo de concursos de forma que o estudante pudesse navegar intuitivamente sem se sentir sobrecarregado.",
+      "solution": "Foi desenvolvida a plataforma com uma arquitetura de informação robusta, envolvendo a criação de uma hierarquia lógica (sitemap) e uma taxonomia clara para disciplinas, tópicos e tipos de conteúdo.",
+      "impact": [
+        "Experiência de aprendizado intuitiva",
+        "Redução da carga cognitiva do usuário",
+        "Navegação eficaz entre disciplinas e tópicos",
+        "Melhor foco no estudo"
+      ],
+      "features": [
+        "Hierarquia lógica de disciplinas",
+        "Taxonomia clara de tópicos",
+        "Filtragem de conteúdo",
+        "Navegação intuitiva"
+      ],
+      "skills": ["1.3", "2.1", "4.6"],
+      "keywords": ["EdTech", "Information Architecture", "Content Organization", "User Navigation"]
+    },
+    {
+      "id": "oab_parana",
+      "name": "Portfolio de Product Discovery - OAB Paraná",
+      "company": "OAB Paraná",
+      "type": "Legal Tech",
+      "year": 2024,
+      "role": "Product Designer",
+      "description": "Pesquisa e discovery para plataforma jurídica",
+      "fullDescription": "Projeto de Product Discovery focado em entender as necessidades e dores dos profissionais jurídicos da OAB Paraná para informar o desenvolvimento de uma plataforma digital.",
+      "challenge": "Entender profundamente as necessidades, processos e dores dos profissionais jurídicos para informar o desenvolvimento de uma plataforma digital robusta.",
+      "solution": "Condução de um processo completo de Product Discovery envolvendo entrevistas com profissionais jurídicos, observação de processos, análise de ferramentas existentes e síntese de insights.",
+      "impact": [
+        "Mapeamento claro das necessidades dos usuários",
+        "Identificação de oportunidades de inovação",
+        "Fundação sólida para desenvolvimento do produto",
+        "Alinhamento com stakeholders"
+      ],
+      "methods": [
+        "Entrevistas em Profundidade",
+        "Observação de Processos",
+        "Análise de Ferramentas Existentes",
+        "Síntese de Insights"
+      ],
+      "skills": ["1.1", "3.2", "4.5"],
+      "keywords": ["Product Discovery", "Legal Tech", "User Research", "Stakeholder Interviews"]
+    },
+    {
+      "id": "insper",
+      "name": "Portfolio de Product Discovery - Insper",
+      "company": "Insper",
+      "type": "EdTech",
+      "year": 2024,
+      "role": "Product Designer",
+      "description": "Pesquisa e discovery para plataforma educacional",
+      "fullDescription": "Projeto de Product Discovery focado em entender as necessidades de alunos, professores e administradores da Insper para informar o desenvolvimento de uma plataforma educacional inovadora.",
+      "challenge": "Entender as necessidades complexas de múltiplos stakeholders (alunos, professores, administradores) em um contexto educacional de alta exigência.",
+      "solution": "Processo abrangente de Product Discovery incluindo entrevistas com diferentes personas, análise de plataformas educacionais existentes, testes de conceitos e validação de hipóteses.",
+      "impact": [
+        "Compreensão profunda das necessidades educacionais",
+        "Identificação de oportunidades de diferenciação",
+        "Validação de conceitos com usuários reais",
+        "Roadmap claro para desenvolvimento"
+      ],
+      "methods": [
+        "Entrevistas com Múltiplas Personas",
+        "Análise Competitiva",
+        "Testes de Conceitos",
+        "Validação de Hipóteses"
+      ],
+      "skills": ["1.1", "3.2", "4.6"],
+      "keywords": ["Product Discovery", "EdTech", "User Research", "Multi-Stakeholder"]
+    },
+    {
+      "id": "avodocs",
+      "name": "AdvoDocs",
+      "company": "AdvoDocs",
+      "type": "Legal Tech",
+      "year": 2023,
+      "role": "Product Designer",
+      "description": "Plataforma de gestão de documentos jurídicos",
+      "fullDescription": "Plataforma digital para gestão e organização de documentos jurídicos, facilitando o trabalho de profissionais do direito.",
+      "challenge": "Criar uma plataforma intuitiva que simplificasse a gestão complexa de documentos jurídicos mantendo segurança e conformidade.",
+      "solution": "Design centrado no usuário com foco em usabilidade, organização clara de documentos e fluxos de trabalho eficientes.",
+      "impact": [
+        "Simplificação da gestão de documentos",
+        "Aumento da produtividade dos profissionais",
+        "Melhor organização e rastreabilidade"
+      ],
+      "features": [
+        "Gestão centralizada de documentos",
+        "Busca avançada",
+        "Controle de versões",
+        "Compartilhamento seguro"
+      ],
+      "skills": ["1.3", "2.1", "4.5"],
+      "keywords": ["Legal Tech", "Document Management", "UI Design", "User Experience"]
+    },
+    {
+      "id": "dpsp_ecommerce",
+      "name": "E-commerce Grupo DPSP",
+      "company": "Grupo DPSP",
+      "type": "E-commerce/Retail",
+      "year": 2021,
+      "period": "Maio 2020 - Maio 2021",
+      "role": "UX/UI Designer",
+      "description": "Redesign do e-commerce do maior grupo farmacêutico da América Latina",
+      "fullDescription": "Projeto de redesign completo do portal de vendas do Grupo DPSP (Drogaria São Paulo e Drogaria Pacheco), modernizando a plataforma e melhorando a experiência do usuário.",
+      "challenge": "Modernizar a plataforma de e-commerce e melhorar a experiência do usuário, impactando diretamente as taxas de conversão e a satisfação dos clientes.",
+      "solution": "Pesquisa com usuários, mapeamento da jornada de compra, identificação de pontos de fricção e redesign completo da interface com foco em usabilidade.",
+      "impact": [
+        "Aumento da taxa de conversão em 25%",
+        "Melhoria na experiência de compra",
+        "Aumento da satisfação dos clientes",
+        "Otimização contínua baseada em dados"
+      ],
+      "features": [
+        "Navegação simplificada",
+        "Busca avançada",
+        "Carrinho de compras intuitivo",
+        "Checkout otimizado",
+        "Recomendações de produtos"
+      ],
+      "skills": ["1.1", "1.2", "2.1", "2.2"],
+      "keywords": ["E-commerce", "UX/UI Design", "User Research", "Conversion Optimization"]
+    },
+    {
+      "id": "dpsp_portal",
+      "name": "Portal de Serviços Grupo DPSP",
+      "company": "Grupo DPSP",
+      "type": "Health Tech",
+      "year": 2022,
+      "period": "Junho 2021 - Junho 2022",
+      "role": "Lead Designer",
+      "description": "Portal de saúde digital com múltiplos serviços integrados",
+      "fullDescription": "Evolução do MVP do portal de serviços do Grupo DPSP para uma plataforma de saúde digital completa, integrando startups parceiras e oferecendo diversos serviços de saúde.",
+      "challenge": "Evoluir um MVP simples para uma plataforma robusta e completa, integrando múltiplos serviços de saúde e startups parceiras mantendo a usabilidade.",
+      "solution": "Estratégia de expansão de funcionalidades com gestão de equipe de designers, pesquisa e validação com usuários, e colaboração técnica com desenvolvedores.",
+      "impact": [
+        "Expansão bem-sucedida de funcionalidades",
+        "Integração de startups parceiras",
+        "Alta aceitação dos novos serviços",
+        "Plataforma escalável e robusta"
+      ],
+      "features": [
+        "Agendamento de vacinas",
+        "Carteira de vacinação digital",
+        "Atendimento psicoterapêutico",
+        "Testes de COVID",
+        "Telemedicina"
+      ],
+      "skills": ["1.1", "1.2", "2.1", "4.1", "4.8"],
+      "keywords": ["Health Tech", "Health Platform", "Service Integration", "User Research"]
+    }
+  ]
+}

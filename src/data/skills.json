@@ -1,0 +1,189 @@
+{
+  "chapter_1": {
+    "id": "chapter_1",
+    "title": "Design de UX (User Experience)",
+    "description": "Pesquisa de usuário, mapeamento de jornada e arquitetura de informação",
+    "skills": [
+      {
+        "id": "1.1",
+        "name": "Pesquisa de Usuário e Discovery",
+        "keywords": []
+      },
+      {
+        "id": "1.2",
+        "name": "Mapeamento de Jornada (Journey Mapping)",
+        "keywords": []
+      },
+      {
+        "id": "1.3",
+        "name": "Arquitetura de Informação (AI)",
+        "keywords": []
+      },
+      {
+        "id": "1.4",
+        "name": "Análise de UX e Síntese de Dados",
+        "keywords": []
+      },
+      {
+        "id": "1.5",
+        "name": "Fundamentos de UX (Aplicação e Avaliação)",
+        "keywords": []
+      },
+      {
+        "id": "1.6",
+        "name": "UX Writing e Design de Conteúdo",
+        "keywords": []
+      }
+    ]
+  },
+  "chapter_2": {
+    "id": "chapter_2",
+    "title": "Design de UI (User Interface)",
+    "description": "Design visual, sistemas de design e componentes",
+    "skills": [
+      {
+        "id": "2.1",
+        "name": "Design de Interfaces (UI) de Plataformas Complexas",
+        "keywords": []
+      },
+      {
+        "id": "2.2",
+        "name": "Design de Landing Pages e Foco em Conversão",
+        "keywords": []
+      },
+      {
+        "id": "2.3",
+        "name": "Prototipação (Baixa e Alta Fidelidade)",
+        "keywords": []
+      },
+      {
+        "id": "2.4",
+        "name": "Design Systems (Uso e Avaliação)",
+        "keywords": []
+      },
+      {
+        "id": "2.5",
+        "name": "Melhoria de UI e Refatoração Visual",
+        "keywords": []
+      }
+    ]
+  },
+  "chapter_3": {
+    "id": "chapter_3",
+    "title": "Design de Produto (Product Design)",
+    "description": "Estratégia de produto, conceituação e inovação",
+    "skills": [
+      {
+        "id": "3.1",
+        "name": "Desenvolvimento de Produto com No-Code",
+        "keywords": []
+      },
+      {
+        "id": "3.2",
+        "name": "Concepção de Produto (Idealização e Validação)",
+        "keywords": []
+      }
+    ]
+  },
+  "chapter_4": {
+    "id": "chapter_4",
+    "title": "Gestão e Liderança (Product & Design Management)",
+    "description": "Liderança de equipes, gestão de produtos e processos",
+    "skills": [
+      {
+        "id": "4.1",
+        "name": "Liderança de Design e Gestão de Pessoas",
+        "keywords": []
+      },
+      {
+        "id": "4.2",
+        "name": "Mentoria e Avaliação de Performance",
+        "keywords": []
+      },
+      {
+        "id": "4.3",
+        "name": "Gestão de Processos e Design Ops (com Jira)",
+        "keywords": []
+      },
+      {
+        "id": "4.4",
+        "name": "Estratégia de Produto e Definição de PRD",
+        "keywords": []
+      },
+      {
+        "id": "4.5",
+        "name": "Conhecimento de Domínio: Legal Tech",
+        "keywords": []
+      },
+      {
+        "id": "4.6",
+        "name": "Conhecimento de Domínio: EdTech",
+        "keywords": []
+      },
+      {
+        "id": "4.7",
+        "name": "Conhecimento de Domínio: Retail Tech (Varejo)",
+        "keywords": []
+      },
+      {
+        "id": "4.8",
+        "name": "Conhecimento de Domínio: Health Tech (Saúde)",
+        "keywords": []
+      }
+    ]
+  },
+  "chapter_5": {
+    "id": "chapter_5",
+    "title": "Habilidades Técnicas (Technical Skills)",
+    "description": "Ferramentas, tecnologias e competências técnicas",
+    "skills": [
+      {
+        "id": "5.1",
+        "name": "Scripting e Automação (Bash)",
+        "keywords": []
+      },
+      {
+        "id": "5.2",
+        "name": "Administração de Sistema (Linux/Ubuntu, Cron Jobs)",
+        "keywords": []
+      },
+      {
+        "id": "5.3",
+        "name": "Conhecimento de Plataformas (Jira, Lovable, Maze)",
+        "keywords": []
+      },
+      {
+        "id": "5.4",
+        "name": "Desenvolvimento Front-End (Conceitual e Prático)",
+        "keywords": []
+      }
+    ]
+  },
+  "chapter_6": {
+    "id": "chapter_6",
+    "title": "IA e Automação em Design",
+    "description": "Inteligência artificial, automação e inovação tecnológica",
+    "skills": [
+      {
+        "id": "6.1",
+        "name": "Pesquisa Aumentada por IA (AI-Augmented Research)",
+        "keywords": []
+      },
+      {
+        "id": "6.2",
+        "name": "Design de Produto Baseado em IA (AI-Driven Product Design)",
+        "keywords": []
+      },
+      {
+        "id": "6.3",
+        "name": "Automação de Processos de Design (Design Ops Automation)",
+        "keywords": []
+      },
+      {
+        "id": "6.4",
+        "name": "Arquitetura de Agentes de IA (AI Agent Architecture)",
+        "keywords": []
+      }
+    ]
+  }
+}
