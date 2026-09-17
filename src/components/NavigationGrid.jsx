@@ -9,6 +9,9 @@ import {
     ArrowUpRight
 } from 'lucide-react';
 import { twMerge } from 'tailwind-merge';
+import skillsData from '../data/skills_structure.json';
+
+const TOTAL_SKILLS = Object.values(skillsData.skills_by_chapter).reduce((acc, list) => acc + list.length, 0);
 
 function Card({ className, children, href, title, icon: Icon, color }) {
     const isExternal = href?.startsWith('http');
@@ -80,7 +83,7 @@ export default function NavigationGrid() {
                     color="from-purple-500 to-pink-500"
                     className="hover:border-purple-500/50"
                 >
-                    Explore a matriz completa de 29 habilidades desenvolvidas ao longo de minha carreira.
+                    Explore a matriz completa de {TOTAL_SKILLS} habilidades desenvolvidas ao longo de minha carreira.
                 </Card>
 
                 <Card

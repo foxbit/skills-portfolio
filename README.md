@@ -1,10 +1,10 @@
-# Angelo Rosa - Portfólio Interativo de Habilidades
+# Angelo Rosa, Portfólio Interativo de Habilidades
 
 Um site moderno e interativo para apresentar habilidades profissionais, projetos e ferramentas inteligentes de busca para recrutadores.
 
-## 🎯 Características Principais
+## Características Principais
 
-### 1. **Analisador de Vagas (Job Match)**
+### 1. Analisador de Vagas (Job Match)
 - Cole qualquer descrição de vaga
 - Análise automática de compatibilidade
 - Score percentual de alinhamento
@@ -13,8 +13,8 @@ Um site moderno e interativo para apresentar habilidades profissionais, projetos
 - Sugestão de projetos relacionados
 - Insights e recomendações personalizadas
 
-### 2. **Catálogo de Habilidades**
-- 29 habilidades detalhadas
+### 2. Catálogo de Habilidades
+- 30 habilidades detalhadas com palavras-chave para busca
 - Organizadas em 6 áreas principais:
   - Design de UX (User Experience)
   - Design de UI (User Interface)
@@ -22,21 +22,27 @@ Um site moderno e interativo para apresentar habilidades profissionais, projetos
   - Gestão e Liderança (Product & Design Management)
   - Habilidades Técnicas (Technical Skills)
   - IA e Automação em Design
-
 - Busca por palavras-chave
 - Filtros por capítulo
 
-### 3. **Portfólio de Projetos**
-- 10 projetos principais
-- Filtros por tipo de projeto:
-  - Retail Tech
-  - Health Tech
-  - EdTech
-  - Legal Tech
-  - E-commerce/Retail
-  - Social
-  - Governo/Indústria
-  - Varejo Físico
+### 3. Portfólio de Projetos
+- 33 projetos principais
+- Filtros por tipo de projeto (15 setores):
+  - Fintech (5)
+  - Venture Building (5)
+  - Design Ops & IA (3)
+  - EdTech (3)
+  - Legal Tech (3)
+  - Retail Tech (3)
+  - Governo & Indústria (2)
+  - Health Tech (2)
+  - Agro (1)
+  - Construção (1)
+  - Corporativo B2B (1)
+  - Mobilidade (1)
+  - Social & Impacto (1)
+  - Sport Tech (1)
+  - Varejo Físico (1)
 
 - Cada projeto inclui:
   - Descrição e contexto
@@ -45,14 +51,15 @@ Um site moderno e interativo para apresentar habilidades profissionais, projetos
   - Habilidades aplicadas
   - Palavras-chave relacionadas
 
-### 4. **Perfil Profissional**
-- Experiência profissional detalhada
-- Formação acadêmica
-- Competências principais
+### 4. Perfil Profissional
+- 10 experiências profissionais detalhadas
+- 5 formações acadêmicas
+- Competências principais por categoria
 - Certificações e reconhecimentos
+- Métricas consolidadas de carreira
 - Informações de contato
 
-## 🚀 Como Usar
+## Como Usar
 
 ### Instalação Local
 
@@ -77,7 +84,7 @@ npm run build
 
 Os arquivos otimizados estarão em `/dist`
 
-## 📁 Estrutura do Projeto
+## Estrutura do Projeto
 
 ```
 skills-portfolio/
@@ -85,18 +92,24 @@ skills-portfolio/
 │   ├── components/
 │   │   ├── Header.jsx           # Navegação principal
 │   │   ├── Footer.jsx           # Rodapé
+│   │   ├── Hero.jsx             # Bloco de abertura da home
+│   │   ├── NavigationGrid.jsx   # Cards de navegação da home
+│   │   ├── SkillsBento.jsx      # Grade de destaques (não roteado)
 │   │   └── JobMatchAnalyzer.jsx # Ferramenta de análise de vagas
 │   ├── pages/
 │   │   ├── HomePage.jsx         # Página inicial
 │   │   ├── SkillsPage.jsx       # Catálogo de habilidades
 │   │   ├── ProjectsPage.jsx     # Portfólio de projetos
-│   │   └── AboutPage.jsx        # Sobre e experiência
+│   │   ├── AboutPage.jsx        # Sobre, experiência e métricas
+│   │   └── JobAnalyzerPage.jsx  # Página do analisador de vagas
 │   ├── services/
 │   │   └── jobMatchService.js   # Lógica de análise de vagas
 │   ├── data/
-│   │   ├── skills_structure.json    # Estrutura de habilidades
-│   │   ├── projects.json            # Dados dos projetos
-│   │   └── personal-info.json       # Informações pessoais
+│   │   ├── personal-info.json       # Perfil, experiências, formação, métricas
+│   │   ├── skills.json              # Catálogo de habilidades (fonte primária)
+│   │   ├── skills_structure.json    # Estrutura consumida pelas páginas
+│   │   ├── projects.json            # Portfólio de projetos
+│   │   └── Capítulo1..6.md          # Material de referência por capítulo
 │   ├── App.jsx                  # Componente raiz
 │   ├── main.jsx                 # Entrada da aplicação
 │   └── index.css                # Estilos globais
@@ -107,93 +120,87 @@ skills-portfolio/
 └── package.json                # Dependências do projeto
 ```
 
-## 🛠 Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 - **React 18** - Framework UI
 - **React Router** - Navegação entre páginas
 - **Vite** - Build tool e dev server
 - **Tailwind CSS** - Estilização
+- **Framer Motion** - Animações
 - **Lucide React** - Ícones
 - **JavaScript (ES6+)** - Lógica da aplicação
 
-## 📊 Dados Estruturados
+## Dados Estruturados
 
 ### Habilidades
 Cada habilidade inclui:
 - ID único (ex: 1.1, 2.3)
 - Nome descritivo
 - Capítulo/Área
-- Palavras-chave para busca
+- Palavras-chave para busca e match com vagas
 
 ### Projetos
 Cada projeto inclui:
-- Nome e empresa
-- Tipo/Setor
-- Descrição
-- Desafio e solução
+- Nome, empresa e setor
+- Período e papel exercido
+- Descrição, desafio e solução
 - Impacto mensurável
-- Habilidades aplicadas
-- Palavras-chave
+- Funcionalidades e entregáveis
+- Habilidades aplicadas e palavras-chave
 
 ### Informações Pessoais
 - Dados de contato
+- Métricas consolidadas
 - Experiência profissional
 - Formação acadêmica
-- Competências
-- Certificações
+- Competências por categoria
+- Certificações e reconhecimentos
 
-## 🔍 Como Funciona o Analisador de Vagas
+## Como Funciona o Analisador de Vagas
 
-1. **Extração de Keywords**: A ferramenta analisa a descrição da vaga e extrai palavras-chave relevantes
-2. **Matching**: Compara as palavras-chave com as habilidades cadastradas
-3. **Scoring**: Calcula um percentual de compatibilidade
-4. **Análise**: Agrupa resultados por capítulo e identifica lacunas
-5. **Recomendações**: Fornece insights e recomendações personalizadas
+1. **Extração de Keywords**: a ferramenta analisa a descrição da vaga e extrai palavras-chave conhecidas
+2. **Matching**: compara as palavras-chave com as habilidades e suas palavras-chave, respeitando fronteira de palavra
+3. **Scoring**: calcula um percentual de compatibilidade
+4. **Análise**: agrupa resultados por capítulo e identifica lacunas
+5. **Recomendações**: sugere projetos relacionados e fornece insights
 
 ### Exemplo de Uso
 
 ```
-Vaga: "Buscamos um Product Designer com experiência em UX Research, 
+Vaga: "Buscamos um Product Designer com experiência em UX Research,
 Design Systems, liderança de equipes e conhecimento em Health Tech"
 
-Resultado: 92% de compatibilidade
-- UX Research: ✓ Encontrado (1.1)
-- Design Systems: ✓ Encontrado (2.4)
-- Liderança: ✓ Encontrado (4.1)
-- Health Tech: ✓ Encontrado (4.8)
+Resultado: compatibilidade alta
+- UX Research: encontrado (1.1)
+- Design Systems: encontrado (2.4)
+- Liderança: encontrado (4.1)
+- Health Tech: encontrado (4.8)
 ```
 
-## 🎨 Design e UX
+## Design e UX
 
-- **Tema Light**: Limpo e profissional
-- **Paleta de Cores**: Azul vibrante (#007BFF) com tons neutros
-- **Tipografia**: Inter (moderna e legível)
-- **Responsivo**: Otimizado para desktop, tablet e mobile
-- **Acessibilidade**: Contraste adequado e navegação intuitiva
+- **Tema dark**: limpo e profissional
+- **Tipografia**: Nunito (moderna e legível)
+- **Responsivo**: otimizado para desktop, tablet e mobile
+- **Acessibilidade**: contraste adequado e navegação intuitiva
 
-## 📱 Responsividade
-
-O site é totalmente responsivo:
-- **Desktop**: Layout em grid com múltiplas colunas
-- **Tablet**: Layout adaptado com 2 colunas
-- **Mobile**: Layout em coluna única com navegação otimizada
-
-## 🔐 Privacidade
+## Privacidade
 
 - Toda análise é feita **localmente no navegador**
 - Nenhum dado é enviado para servidores
 - Descrições de vagas não são armazenadas
 - Totalmente seguro para dados sensíveis
 
-## 📈 Métricas e Estatísticas
+## Métricas e Estatísticas
 
 - **10+ anos** de experiência
-- **29 habilidades** detalhadas
-- **10 projetos** principais
+- **30 habilidades** detalhadas
+- **33 projetos** principais
+- **15 setores** diferentes
 - **3M+ usuários** impactados
-- **6 áreas** de expertise
+- **108 itens** de impacto mensurável documentados
 
-## 🚀 Deploy
+## Deploy
 
 ### Opções de Deploy
 
@@ -221,10 +228,10 @@ npm run build
 # Copie a pasta /dist para seu servidor web
 ```
 
-## 📝 Customização
+## Customização
 
 ### Adicionar Novas Habilidades
-Edite `src/data/skills_structure.json`
+Edite `src/data/skills.json` e regenere `src/data/skills_structure.json`
 
 ### Adicionar Novos Projetos
 Edite `src/data/projects.json`
@@ -235,7 +242,7 @@ Edite `src/data/personal-info.json`
 ### Mudar Cores
 Edite `tailwind.config.js`
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 ### Servidor não inicia
 ```bash
@@ -251,27 +258,21 @@ npm run dev
 npm run build -- --debug
 ```
 
-### Problemas de estilo
-```bash
-# Reconstrua o Tailwind
-npm run build
-```
-
-## 📞 Contato
+## Contato
 
 - **Email**: angelorosa@gmail.com
-- **Telefone**: +55 41 99620-2282
+- **Telefone**: +55 41 996202282
 - **LinkedIn**: https://www.linkedin.com/in/angelowz
 - **Portfólio**: https://portifolio-arcreator.netlify.app
 
-## 📄 Licença
+## Licença
 
-© 2024 Angelo Guimarães Rosa. Todos os direitos reservados.
+© 2026 Angelo Guimarães Rosa. Todos os direitos reservados.
 
-## 🙏 Agradecimentos
+## Agradecimentos
 
-Desenvolvido com React, Tailwind CSS e muito café ☕
+Desenvolvido com React, Tailwind CSS e muito café.
 
 ---
 
-**Última atualização**: Dezembro 2024
+**Última atualização**: Setembro 2026

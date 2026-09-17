@@ -1,137 +1,225 @@
 {
   "name": "Angelo Guimarães Rosa",
-  "title": "Product Designer",
-  "headline": "Product Designer com mais de 10 anos de experiência na criação de soluções digitais de alto impacto",
-  "bio": "Sou Product Designer apaixonado por design digital e inovação. Com mais de 10 anos de experiência, atuo no desenvolvimento de soluções digitais que atendem às reais necessidades do negócio e seus usuários. Atuo na criação de soluções inovadoras e de alto impacto com abordagem voltada para o desenvolvimento ágil de seus produtos digitais, com o objetivo de validar rapidamente as propostas de valor, otimizar a experiência do usuário e aprimorar continuamente os serviços.",
+  "title": "Senior Product Designer | Design Engineering",
+  "headline": "Senior Product Designer | Design Engineering | AI-Augmented UX | Ajudando startups a escalar com design orientado por IA",
+  "bio": "Product Designer sênior com mais de 10 anos de experiência, atuando no cruzamento de design, código e estratégia de produto. Combino Design Engineering (React/TypeScript), workflows agênticos de IA e metodologias como Spec-Driven Development e Agentic Design para ir do discovery ao código de produção com velocidade e precisão.",
+  "bioParagraphs": [
+    "Senior Product Designer com mais de 10 anos de experiência, atuando no cruzamento de design, código e estratégia de produto.",
+    "Minha abordagem combina Design Engineering (React/TypeScript), workflows agênticos de IA e metodologias como Spec-Driven Development e Agentic Design. Isso me permite ir do discovery ao código de produção com velocidade e precisão, sem abrir mão da qualidade da experiência.",
+    "Ao longo da carreira, já conduzi projetos que alcançaram 3M+ de usuários no Impactos Positivos para o Sebrae, geraram R$ 7,5 milhões de receita no primeiro ano na DPSP Health, reduziram o tempo de atendimento em 51% no Callink e validaram mais de 12 conceitos de produto em ciclos de 2 semanas no Builders Venture Studio.",
+    "Tenho experiência consolidada em SaaS B2B, fintechs, healthtechs e e-commerce, atuando tanto em startups e venture studios quanto em grandes corporações como Carrefour, DPSP e OAB. Meu foco é transformar complexidade operacional em experiências digitais claras, escaláveis e orientadas por dados."
+  ],
   "location": "Curitiba, Paraná, Brasil",
   "contact": {
     "email": "angelorosa@gmail.com",
-    "phone": "41 996202282",
+    "phone": "+55 41 996202282",
     "linkedin": "https://www.linkedin.com/in/angelowz",
     "portfolio": "https://portifolio-arcreator.netlify.app"
   },
+  "metrics": [
+    {
+      "label": "Anos de Experiência",
+      "value": "10+",
+      "detail": "Produtos digitais, de discovery a código de produção"
+    },
+    {
+      "label": "Usuários Impactados",
+      "value": "3M+",
+      "detail": "Somando plataformas em 10 setores diferentes"
+    },
+    {
+      "label": "Receita Gerada",
+      "value": "R$ 7,5M",
+      "detail": "No primeiro ano do Portal da Saúde do Grupo DPSP"
+    },
+    {
+      "label": "Eficiência para Clientes",
+      "value": "+R$ 36M",
+      "detail": "Em mais de 50 iniciativas de eficiência operacional"
+    }
+  ],
   "languages": [
     {
+      "language": "Português",
+      "level": "Nativo"
+    },
+    {
       "language": "Inglês",
-      "level": "Full Professional"
+      "level": "Full Professional Proficiency"
     },
     {
       "language": "Espanhol",
-      "level": "Professional Working"
+      "level": "Professional Working Proficiency"
     }
   ],
   "certifications": [
-    "Certificate of Specialization in Design and Responsiveness - Bubble",
-    "Lovable Workshop"
+    "Lovable Workshop, PM3 (setembro de 2025)",
+    "Certificate of Specialization in Design and Responsiveness, Comunidade Sem Codar (abril de 2023)",
+    "Formação Online em Design System & Ops, Meiuca (janeiro a julho de 2021)"
   ],
   "awards": [
-    "Participation as Startups & Makers 2019"
+    "Prêmio Mecenas da Inovação 2025, Governo do Paraná (case OAB Paraná)",
+    "Vencedor do Innova Ademicon 2026, Inovação Aberta (plataforma Órbita)",
+    "Startups & Makers 2019, Campus Party Brasil (expositor com a RocketArts)"
   ],
   "experience": [
     {
       "id": "leany",
-      "position": "Head de Produto Digital",
+      "position": "Lead Product Designer | Head de Produto Digital",
       "company": "Leany",
-      "period": "Março de 2025 – Presente",
+      "period": "Março de 2025 até o presente",
       "location": "Curitiba, Paraná, Brasil",
-      "description": "Lidero a estratégia de design e experiência do usuário, criando soluções ágeis e eficientes que impulsionam a inovação digital. Nossa abordagem combina No-Code, AI-Code e Automação, permitindo o desenvolvimento de produtos digitais com velocidade e precisão.",
+      "description": "Lidero a estratégia de design e experiência do usuário em uma consultoria de eficiência operacional, automação e IA, com 3 escritórios em 2 países e mais de 50 iniciativas de eficiência entregues. Nosso método próprio (Método Leany) vai do Discovery à Evolução Contínua, e minha atuação combina AI-Code, Design Engineering e automação para levar produtos digitais do conceito ao código de produção.",
       "highlights": [
-        "Liderança da estratégia de design e UX para plataformas web e mobile",
-        "Desenvolvimento de frameworks que integram IA e automação",
-        "Foco em soluções escaláveis para SaaS, Web3, fintechs e e-commerce"
+        "Case OAB Paraná premiado com o Prêmio Mecenas da Inovação 2025 (Governo do Paraná)",
+        "50% menos atrito no handoff design-desenvolvimento, 3x mais velocidade de prototipação e 15+ horas economizadas por sprint",
+        "Callink Tela Única: unificação de 6 sistemas bancários em uma tela para cerca de 2.000 operadores, com TMA de 5:30 para 2:40 min (-51%) e volume +35%",
+        "Callink Novos Horizontes: 212 jornadas e cerca de 1.092 etapas de RH mapeadas, com economia potencial de R$ 6,0M por ano",
+        "Órbita (Ademicon): MVP em 5 dias com Agentic Design, vencedor do Innova Ademicon 2026 com contrato fechado",
+        "Design Ops interno: reestruturação do pipeline no Jira (Comercial, Discovery como gate, Design, Dev)"
       ]
     },
     {
       "id": "builders_venture",
       "position": "Head of Experimentation and Product Design",
       "company": "Builders Venture Studio",
-      "period": "Outubro de 2023 – Fevereiro de 2025",
+      "period": "Outubro de 2023 a Fevereiro de 2025",
       "location": "São Paulo, Brasil",
-      "description": "Estruturei e conduzi experimentos para validar a viabilidade e o potencial de mercado de novos produtos e conceitos.",
+      "description": "Estruturei e conduzi experimentos para validar viabilidade e potencial de mercado de novos produtos e conceitos, criando um playbook de experimentação reutilizável pelos times de venture do studio.",
       "highlights": [
-        "Criação de protótipos e simulações de serviços para testes com usuários",
-        "Geração de insights para decisões estratégicas",
-        "Colaboração com stakeholders e product managers"
+        "-75% no tempo de validação de novos conceitos (de 8 para 2 semanas)",
+        "12+ conceitos testados, com 4 avançando para desenvolvimento financiado",
+        "Prêmio Impactos Positivos: plataforma de votação com 3 milhões de votos, 120.000+ usuários e 700+ iniciativas, com painel antifraude em tempo real",
+        "Nutrien: discovery das ofertas atuais e novas soluções para o agro brasileiro, com journey map dos Centros de Experiência e 3 experiências em AR",
+        "Kraken: pesquisa com 6.840 pilotos ativos e definição dos eixos de Social, Gamificação e Ecossistema de produtos",
+        "JCA wemobi, ADDVenture, Arena Carbono 360, Cardenetapp e Vivo Inovathon sob responsabilidade de design"
       ]
     },
     {
       "id": "platform_builders_sva",
-      "position": "Lead Product Designer | Projeto SVA+ Carrefour Brasil",
+      "position": "Lead Product Designer | Projeto SVA+ (Carrefour Brasil)",
       "company": "Platform Builders",
-      "period": "Julho de 2022 – Outubro de 2023",
+      "period": "Julho de 2022 a Outubro de 2023",
       "location": "São Paulo, Brasil",
-      "description": "Liderei o design da plataforma SVA+ desde a concepção até a implementação, digitalizando o processo de venda em loja.",
+      "description": "Liderei o design da plataforma SVA+ (suporte à venda no setor de eletro do Carrefour), digitalizando a venda no piso da loja, do conceito à implementação em 20 lojas piloto, incluindo back-office de gestão e acompanhamento operacional.",
       "highlights": [
-        "Redução do tempo médio de venda em 40%",
-        "Design de funcionalidades essenciais para vendedores",
-        "Testes de usabilidade com protótipos interativos"
+        "Redução de 40% no tempo médio de venda e atendimento",
+        "100.000+ funcionários atendidos, 35% menos tickets de RH e 80% de adoção no primeiro trimestre",
+        "Comparador de preços com 15.000+ usos em 3 meses e testes no Maze com 10 vendedores",
+        "App do Vendedor (Android), Painel de Metas e Comissões e Backoffice Web"
       ]
     },
     {
       "id": "platform_builders_dpsp",
-      "position": "Lead Designer | Portal de Serviços Grupo DPSP",
+      "position": "Lead Designer | Portal de Serviços (Grupo DPSP)",
       "company": "Platform Builders",
-      "period": "Junho de 2021 – Junho de 2022",
+      "period": "Junho de 2021 a Junho de 2022",
       "location": "São Paulo, Brasil",
-      "description": "Liderei a evolução do MVP do portal de serviços do Grupo DPSP para uma plataforma de saúde digital completa.",
+      "description": "Liderei a evolução do MVP do portal de serviços para uma plataforma de saúde digital completa, integrando startups parceiras, em resposta à pandemia nas Drogarias São Paulo e Pacheco.",
       "highlights": [
-        "Expansão de funcionalidades: agendamento de vacinas, carteira digital, telemedicina",
-        "Gestão de equipe de designers",
-        "Pesquisa e validação com usuários"
+        "295.000+ serviços comercializados e R$ 7,5 milhões de faturamento no primeiro ano",
+        "CSAT +25% e +40% de adoção digital",
+        "8+ touchpoints de saúde consolidados em uma única plataforma",
+        "MVP de agendamento de testes COVID lançado em tempo recorde, evoluindo para vacinas, telemedicina, psicoterapia e carteira de vacinação"
       ]
     },
     {
       "id": "platform_builders_ecommerce",
-      "position": "UX/UI Designer | E-commerce Grupo DPSP",
+      "position": "UX/UI Designer | E-commerce (Grupo DPSP)",
       "company": "Platform Builders",
-      "period": "Maio de 2020 – Maio de 2021",
+      "period": "Maio de 2020 a Maio de 2021",
       "location": "São Paulo, Brasil",
-      "description": "Atuei no projeto de redesign do e-commerce do maior grupo farmacêutico da América Latina.",
+      "description": "Atuei no redesign do e-commerce do maior grupo farmacêutico da América Latina (Drogaria São Paulo e Drogaria Pacheco), com foco em conversão e redução de abandono de carrinho.",
       "highlights": [
-        "Aumento da taxa de conversão em 25%",
-        "Mapeamento da jornada de compra",
-        "Redesign focado em melhoria contínua baseada em dados"
+        "+25% na taxa de conversão e -22% de abandono de carrinho, com checkout reduzido de 5 para 3 passos",
+        "15.000+ uploads de receita por mês como funcionalidade diferencial",
+        "Auditoria de UX com 23 pontos de fricção mapeados, além de otimização de busca e navegação"
       ]
     },
     {
       "id": "rocketarts",
-      "position": "Founder & Líder de Desenvolvimento de Produto",
+      "position": "Founder & Product Lead",
       "company": "RocketArts",
-      "period": "Janeiro de 2019 – Dezembro de 2021",
+      "period": "Janeiro de 2019 a Dezembro de 2022",
       "location": "Curitiba e Região, Brasil",
-      "description": "Fundei e liderei uma startup de assinatura de conteúdo digital que atingiu mais de 1.000 assinantes.",
+      "description": "Fundei e liderei uma startup SaaS bootstrapped de assinatura de conteúdo digital para profissionais liberais (médicos, dentistas, engenheiros, nutricionistas). O motor proprietário usava automação e IA para gerar pacotes de posts personalizados em lote.",
       "highlights": [
-        "Atingiu mais de 1.000 assinantes em todo o Brasil",
-        "Automação e IA para geração de conteúdo personalizado",
-        "Design Thinking com usuários e stakeholders"
+        "1.000+ assinantes recorrentes (B2B) em todo o Brasil com equipe enxuta",
+        "30+ projetos de design de produto e -50% de time-to-market via design sprints",
+        "Construção e liderança de time multidisciplinar (designers e front-end)"
       ]
     },
     {
       "id": "pipa_producoes",
-      "position": "Diretor de Criação",
+      "position": "Diretor de Criação & Founder",
       "company": "Pipa Produções e Publicidade",
-      "period": "Janeiro de 2012 – Dezembro de 2015",
+      "period": "Janeiro de 2012 a Dezembro de 2015",
       "location": "São Luís e Região, Brasil",
-      "description": "Fundei e atuei como Diretor de Criação na Agência Pipa, uma agência de publicidade pioneira no Maranhão.",
+      "description": "Fundei e dirigi a Agência Pipa, agência de publicidade pioneira no Maranhão, com 30+ clientes digitais e equipe de 12 pessoas.",
       "highlights": [
-        "Liderança de equipe de 12 pessoas",
-        "Atendimento a mais de 30 clientes digitais",
-        "Implementação de fluxo de criação otimizado para campanhas digitais"
+        "12 pessoas lideradas (CLT e PJ) e 20+ marcas dirigidas",
+        "30+ clientes recorrentes digitais e 3 prêmios regionais de criatividade",
+        "Transição do workflow criativo de print para digital-first em 18 meses, com implementação de fluxo Kanban"
+      ]
+    },
+    {
+      "id": "senac_ma",
+      "position": "Professor de Editoração Eletrônica",
+      "company": "SENAC Maranhão",
+      "period": "Janeiro de 2008 a Dezembro de 2011",
+      "location": "São Luís e Região, Brasil",
+      "description": "Professor de editoração eletrônica e design gráfico para turmas do ensino técnico e profissionalizante, ministrando disciplinas de ferramentas de design gráfico, diagramação e produção de material digital.",
+      "highlights": [
+        "Formação de alunos para o mercado de comunicação e design",
+        "Disciplinas de editoração eletrônica, diagramação e produção de material digital",
+        "Planejamento de aulas e design instrucional para turmas técnicas"
+      ]
+    },
+    {
+      "id": "fecomercio_ma",
+      "position": "Designer Gráfico",
+      "company": "Fecomércio Maranhão",
+      "period": "Janeiro de 2006 a Dezembro de 2007",
+      "location": "São Luís e Região, Brasil",
+      "description": "Designer gráfico da Federação do Comércio de Bens, Serviços e Turismo, responsável pela criação de impressos, revistas, folders e demais peças institucionais, além do material de comunicação digital da entidade.",
+      "highlights": [
+        "Atuação da concepção ao fechamento de arquivo, garantindo qualidade e padronização visual",
+        "Design editorial de revistas e publicações institucionais",
+        "Produção gráfica e pré-impressão de peças promocionais"
+      ]
+    },
+    {
+      "id": "fiema",
+      "position": "Designer Gráfico",
+      "company": "FIEMA (Federação das Indústrias do Estado do Maranhão)",
+      "period": "Janeiro de 2002 a Dezembro de 2005",
+      "location": "São Luís e Região, Brasil",
+      "description": "Designer gráfico responsável pela criação de materiais impressos institucionais, revistas, folders e peças de comunicação visual, além do material de comunicação digital da federação.",
+      "highlights": [
+        "Consistência da identidade visual da instituição em todos os pontos de contato",
+        "Design editorial de revistas e produção gráfica institucional",
+        "Comunicação institucional e design de colaterais"
       ]
     }
   ],
   "education": [
     {
-      "degree": "Pós-graduação Lato Sensu - MBA",
-      "field": "Tecnologia da Informação",
-      "institution": "FIAP",
-      "period": "Setembro de 2025 - Julho de 2026"
+      "degree": "Pós-graduação Lato Sensu, MBA",
+      "field": "Digital Product Management",
+      "institution": "FIAP + Alura + PM3",
+      "period": "Setembro de 2025 a Julho de 2026 (em andamento)"
     },
     {
-      "degree": "Master of Business Administration - MBA",
+      "degree": "Mestrado em Design (aluno convidado)",
+      "field": "Disciplina de UCD, Design Centrado no Usuário",
+      "institution": "PPGDesign UFPR",
+      "period": "2025"
+    },
+    {
+      "degree": "MBA",
       "field": "Negócios Digitais: Inovação e Empreendedorismo",
-      "institution": "Pontifícia Universidade Católica do Paraná",
-      "period": "2018 - 2020"
+      "institution": "PUCPR",
+      "period": "2018 a 2020"
     },
     {
       "degree": "Aspiring Founder",
@@ -141,41 +229,60 @@
     },
     {
       "degree": "Bacharelado",
-      "field": "Comunicação Social, Publicidade",
-      "institution": "ESPM Escola Superior de Propaganda e Marketing",
-      "period": "2001"
+      "field": "Comunicação Social, Publicidade e Propaganda",
+      "institution": "Estácio São Luís",
+      "period": "2012 a 2016 (concluído)"
     }
   ],
   "skills": {
     "methodologies": [
       "Design Thinking",
-      "Desenvolvimento Ágil",
       "Lean UX",
-      "Design Sprint",
-      "Discovery Contínuo",
-      "Scrum"
+      "Design Sprint (GV)",
+      "Agile / Scrum",
+      "Jobs to be Done",
+      "Service Design",
+      "Double Diamond",
+      "Spec-Driven Development",
+      "Discovery Contínuo"
     ],
     "designTools": [
       "Figma",
-      "Bubble",
-      "Ferramentas de Prototipagem Interativa",
-      "Automação",
-      "IA"
+      "Claude",
+      "Claude Design",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Storybook",
+      "Supabase",
+      "PostgreSQL",
+      "Jira",
+      "Miro",
+      "Maze",
+      "Github"
     ],
     "research": [
+      "User Research (Quali e Quanti)",
+      "Entrevistas em Profundidade",
       "Testes de Usabilidade",
-      "Pesquisa com Usuários",
-      "Jornada do Usuário",
-      "Arquitetura de Informação",
-      "Wireframing",
-      "Validação de Hipóteses"
+      "Testes A/B",
+      "Etnografia e Pesquisa de Campo",
+      "Mapeamento de Jornada",
+      "Personas e Personas Sintéticas",
+      "Análise de Dados Qualitativos com IA",
+      "Análise Competitiva"
     ],
     "leadership": [
-      "Visão Estratégica de Produto",
+      "Product Design (E2E)",
+      "Design Engineering",
+      "AI-Augmented Design",
+      "Agentic Workflows",
+      "Prompt Engineering",
+      "Design Systems",
+      "Design Ops",
+      "Estratégia de Produto e PRD",
       "Gestão de Stakeholders",
-      "Liderança de Equipes de Design",
-      "Gestão de Backlog",
-      "Visão de Negócio"
+      "Liderança e Mentoria de Designers"
     ]
   }
 }

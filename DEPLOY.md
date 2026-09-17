@@ -312,6 +312,6 @@ Se encontrar problemas:
 
 ---
 
-**Última atualização**: Dezembro 2024
+**Última atualização**: Setembro 2026
 
 Bom deploy! 🚀

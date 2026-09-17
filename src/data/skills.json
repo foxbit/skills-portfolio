@@ -7,32 +7,99 @@
       {
         "id": "1.1",
         "name": "Pesquisa de Usuário e Discovery",
-        "keywords": []
+        "keywords": [
+          "User Research",
+          "Product Discovery",
+          "Etnografia",
+          "Maze",
+          "Análise Qualitativa",
+          "PRD",
+          "Jira",
+          "Personas",
+          "Jobs to be Done",
+          "JTBD",
+          "Entrevistas em Profundidade",
+          "Testes de Guerrilha",
+          "Pesquisa Qualitativa"
+        ]
       },
       {
         "id": "1.2",
         "name": "Mapeamento de Jornada (Journey Mapping)",
-        "keywords": []
+        "keywords": [
+          "User Journey Map",
+          "Jornada do Usuário",
+          "User Flow",
+          "Service Blueprint",
+          "As-Is",
+          "To-Be",
+          "Service Design",
+          "UX Mapping",
+          "Jira"
+        ]
       },
       {
         "id": "1.3",
         "name": "Arquitetura de Informação (AI)",
-        "keywords": []
+        "keywords": [
+          "Information Architecture",
+          "Taxonomia",
+          "Navegação",
+          "Sitemap",
+          "Modelagem de Dados",
+          "Estrutura de Conteúdo",
+          "FIEMA",
+          "EdTech"
+        ]
       },
       {
         "id": "1.4",
         "name": "Análise de UX e Síntese de Dados",
-        "keywords": []
+        "keywords": [
+          "Análise de Dados",
+          "Data Analysis",
+          "Síntese de Pesquisa",
+          "Research Synthesis",
+          "Análise Qualitativa",
+          "IA",
+          "Maze",
+          "PRD",
+          "Insights Acionáveis",
+          "Analytics",
+          "Métricas de Produto",
+          "Data-Informed Design",
+          "Análise de Dados Qualitativos"
+        ]
       },
       {
         "id": "1.5",
         "name": "Fundamentos de UX (Aplicação e Avaliação)",
-        "keywords": []
+        "keywords": [
+          "Fundamentos de UX",
+          "UX Principles",
+          "Heurísticas de Nielsen",
+          "Avaliação Heurística",
+          "Benchmarking",
+          "Design Principles",
+          "Acessibilidade",
+          "Design de Interação",
+          "Mentoria de Design"
+        ]
       },
       {
         "id": "1.6",
         "name": "UX Writing e Design de Conteúdo",
-        "keywords": []
+        "keywords": [
+          "UX Writing",
+          "Microcopy",
+          "Content Design",
+          "Landing Page",
+          "Copywriting",
+          "Tom de Voz",
+          "CTA",
+          "Rotulagem",
+          "Labeling"
+        ]
       }
     ]
   },
@@ -43,28 +110,100 @@
     "skills": [
       {
         "id": "2.1",
-        "name": "Design de Interfaces (UI) de Plataformas Complexas",
-        "keywords": []
+        "name": "Design de Interfaces de Plataformas Complexas",
+        "keywords": [
+          "UI Design",
+          "Design de Interface",
+          "Hi-Fi",
+          "SaaS",
+          "Dashboard Design",
+          "Retail Tech",
+          "Health Tech",
+          "Visual Design",
+          "Component Design",
+          "Data-Heavy UI",
+          "WCAG",
+          "Accessibility",
+          "Acessibilidade",
+          "Design de Dashboard",
+          "Enterprise UX"
+        ]
       },
       {
         "id": "2.2",
         "name": "Design de Landing Pages e Foco em Conversão",
-        "keywords": []
+        "keywords": [
+          "Landing Page",
+          "Design de Conversão",
+          "CRO",
+          "Conversion Rate Optimization",
+          "CTA",
+          "B2B",
+          "Corporate Website",
+          "Lead Generation",
+          "Copywriting"
+        ]
       },
       {
         "id": "2.3",
         "name": "Prototipação (Baixa e Alta Fidelidade)",
-        "keywords": []
+        "keywords": [
+          "Prototipação",
+          "Prototype",
+          "Wireframe",
+          "Lo-Fi",
+          "Hi-Fi",
+          "Maze",
+          "Miro",
+          "Figma",
+          "Teste de Usabilidade",
+          "Prototipação de Hardware",
+          "Prototipagem",
+          "Protótipo Interativo",
+          "Interactive Prototype",
+          "Alta Fidelidade"
+        ]
       },
       {
         "id": "2.4",
         "name": "Design Systems (Uso e Avaliação)",
-        "keywords": []
+        "keywords": [
+          "Design System",
+          "Sistema de Design",
+          "Figma",
+          "Style Guide",
+          "UI Kit",
+          "Atomic Design",
+          "Design Tokens",
+          "Escalabilidade",
+          "Consistência",
+          "Governança de Design",
+          "Design Ops",
+          "Design Tokens Programáticos",
+          "Component APIs",
+          "AI-Generated Documentation",
+          "CI/CD"
+        ]
       },
       {
         "id": "2.5",
         "name": "Melhoria de UI e Refatoração Visual",
-        "keywords": []
+        "keywords": [
+          "Refatoração de UI",
+          "UI Refactoring",
+          "UI Improvement",
+          "Redesign",
+          "UI Audit",
+          "Teste de Usabilidade",
+          "Maze",
+          "Extensão do Chrome",
+          "CSS",
+          "Sistema Legado",
+          "Legacy System",
+          "Melhoria Contínua",
+          "Design System Maintenance",
+          "Manutenção de Design System"
+        ]
       }
     ]
   },
@@ -75,13 +214,34 @@
     "skills": [
       {
         "id": "3.1",
-        "name": "Desenvolvimento de Produto com No-Code",
-        "keywords": []
+        "name": "Desenvolvimento de Produto com AI-Code",
+        "keywords": [
+          "AI-Code",
+          "Lovable",
+          "Desenvolvimento de Produto",
+          "Full-Stack Designer",
+          "Product Builder",
+          "SaaS",
+          "Modelagem de Banco de Dados",
+          "Lógica de Negócio",
+          "MVP"
+        ]
       },
       {
         "id": "3.2",
         "name": "Concepção de Produto (Idealização e Validação)",
-        "keywords": []
+        "keywords": [
+          "Concepção de Produto",
+          "Product Conception",
+          "Product Ideation",
+          "Validação",
+          "Product Sense",
+          "Proposta de Valor",
+          "MVP",
+          "Product Discovery",
+          "Health Tech",
+          "Legal Tech"
+        ]
       }
     ]
   },
@@ -93,42 +253,144 @@
       {
         "id": "4.1",
         "name": "Liderança de Design e Gestão de Pessoas",
-        "keywords": []
+        "keywords": [
+          "Lead Designer",
+          "Design Lead",
+          "Design Management",
+          "Gestão de Design",
+          "Liderança de Equipe",
+          "People Management",
+          "Squad",
+          "Health Tech",
+          "Retail Tech",
+          "Design Strategy",
+          "Stakeholder Management",
+          "Gestão de Stakeholders",
+          "Mentoria",
+          "Mentoring",
+          "Agile",
+          "Scrum",
+          "Ágil",
+          "Team Building"
+        ]
       },
       {
         "id": "4.2",
         "name": "Mentoria e Avaliação de Performance",
-        "keywords": []
+        "keywords": [
+          "Mentoria",
+          "Mentorship",
+          "Avaliação de Performance",
+          "Performance Review",
+          "Gestão de Pessoas",
+          "People Management",
+          "Designer Júnior",
+          "Design Review",
+          "Feedback",
+          "PDI",
+          "Plano de Desenvolvimento",
+          "Design Leadership"
+        ]
       },
       {
         "id": "4.3",
         "name": "Gestão de Processos e Design Ops (com Jira)",
-        "keywords": []
+        "keywords": [
+          "Design Ops",
+          "Gestão de Processos",
+          "Jira",
+          "Pipeline",
+          "Workflow",
+          "Handoff",
+          "Maze",
+          "Alinhamento",
+          "Eficiência",
+          "Escalabilidade",
+          "Design Tokens",
+          "Agile",
+          "Scrum",
+          "Ágil",
+          "Kanban",
+          "Sprint",
+          "CI/CD for Design"
+        ]
       },
       {
         "id": "4.4",
         "name": "Estratégia de Produto e Definição de PRD",
-        "keywords": []
+        "keywords": [
+          "Estratégia de Produto",
+          "Product Strategy",
+          "PRD",
+          "Roadmap",
+          "Priorização",
+          "MVP",
+          "Product Sense",
+          "Health Tech",
+          "Retail Tech",
+          "Product Management",
+          "OKR",
+          "Roadmap de Produto"
+        ]
       },
       {
         "id": "4.5",
         "name": "Conhecimento de Domínio: Legal Tech",
-        "keywords": []
+        "keywords": [
+          "Legal Tech",
+          "Law Tech",
+          "Conhecimento de Domínio",
+          "Domain Expertise",
+          "SME",
+          "Automação Jurídica",
+          "Gestão de Contratos",
+          "B2B",
+          "SaaS"
+        ]
       },
       {
         "id": "4.6",
         "name": "Conhecimento de Domínio: EdTech",
-        "keywords": []
+        "keywords": [
+          "EdTech",
+          "Educação",
+          "Tecnologia Educacional",
+          "LMS",
+          "Plataforma de Aprendizado",
+          "Experiência do Aluno",
+          "Student Experience",
+          "Conteúdo Online",
+          "E-learning"
+        ]
       },
       {
         "id": "4.7",
         "name": "Conhecimento de Domínio: Retail Tech (Varejo)",
-        "keywords": []
+        "keywords": [
+          "Retail Tech",
+          "Varejo",
+          "Ponto de Venda (PDV)",
+          "B2E",
+          "Experiência do Cliente",
+          "Jornada de Venda",
+          "Força de Vendas",
+          "Gamificação",
+          "Carrefour"
+        ]
       },
       {
         "id": "4.8",
         "name": "Conhecimento de Domínio: Health Tech (Saúde)",
-        "keywords": []
+        "keywords": [
+          "Health Tech",
+          "Saúde Digital",
+          "Agendamento Online",
+          "B2C",
+          "Jornada do Paciente",
+          "MVP",
+          "Serviços de Saúde",
+          "Farmácia Digital"
+        ]
       }
     ]
   },
@@ -140,22 +402,103 @@
       {
         "id": "5.1",
         "name": "Scripting e Automação (Bash)",
-        "keywords": []
+        "keywords": [
+          "Bash",
+          "Shell Script",
+          "Scripting",
+          "Automação",
+          "Automation",
+          "Linux",
+          "Ubuntu",
+          "wget",
+          "curl",
+          "Rate Limiting",
+          "Cron",
+          "Process Automation"
+        ]
       },
       {
         "id": "5.2",
         "name": "Administração de Sistema (Linux/Ubuntu, Cron Jobs)",
-        "keywords": []
+        "keywords": [
+          "Linux",
+          "Ubuntu",
+          "Administração de Sistema",
+          "SysAdmin",
+          "Cron",
+          "Crontab",
+          "Automação",
+          "Bash",
+          "Terminal",
+          "Linha de Comando",
+          "Open Source"
+        ]
       },
       {
         "id": "5.3",
         "name": "Conhecimento de Plataformas (Jira, Lovable, Maze)",
-        "keywords": []
+        "keywords": [
+          "Jira",
+          "Lovable",
+          "Maze",
+          "AI-Code",
+          "Teste de Usabilidade",
+          "Gestão de Processos",
+          "Design Ops",
+          "Product Builder",
+          "Power User",
+          "Workflow"
+        ]
       },
       {
         "id": "5.4",
         "name": "Desenvolvimento Front-End (Conceitual e Prático)",
-        "keywords": []
+        "keywords": [
+          "Front-End",
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "React",
+          "Handoff",
+          "SEO",
+          "Acessibilidade",
+          "Extensão do Chrome",
+          "Design Técnico",
+          "Colaboração Design-Dev",
+          "Design Engineering",
+          "TypeScript",
+          "Tailwind",
+          "Storybook",
+          "Design Tokens",
+          "CI/CD",
+          "Component Library",
+          "Design to Code",
+          "Integração Design-Dev"
+        ]
+      },
+      {
+        "id": "5.5",
+        "name": "Design Engineering (Design + Código)",
+        "keywords": [
+          "Design Engineering",
+          "React",
+          "TypeScript",
+          "CSS",
+          "Tailwind",
+          "Design Tokens",
+          "Storybook",
+          "Component Libraries",
+          "CI/CD",
+          "Front-End",
+          "Design-to-Code",
+          "Ship Code",
+          "Production Code",
+          "Supabase",
+          "PostgreSQL",
+          "SQL",
+          "Banco de Dados",
+          "Full-Stack Designer"
+        ]
       }
     ]
   },
@@ -167,22 +510,88 @@
       {
         "id": "6.1",
         "name": "Pesquisa Aumentada por IA (AI-Augmented Research)",
-        "keywords": []
+        "keywords": [
+          "IA",
+          "AI",
+          "Pesquisa Aumentada",
+          "AI-Augmented Research",
+          "Síntese de Pesquisa",
+          "Persona Sintética",
+          "Desk Research",
+          "Análise Qualitativa",
+          "Análise de Transcrição",
+          "Design Ops",
+          "NLP"
+        ]
       },
       {
         "id": "6.2",
         "name": "Design de Produto Baseado em IA (AI-Driven Product Design)",
-        "keywords": []
+        "keywords": [
+          "AI-Driven Product",
+          "AI-First",
+          "Product Design",
+          "Estratégia de Produto",
+          "AI",
+          "IA",
+          "NLP",
+          "Análise de Dados",
+          "Priorização",
+          "Legal Tech",
+          "Product Sense",
+          "Design Engineering",
+          "Agentic Workflows",
+          "Claude",
+          "Prompt Engineering",
+          "AI-Augmented Design",
+          "Claude Design",
+          "Spec Driven Design"
+        ]
       },
       {
         "id": "6.3",
         "name": "Automação de Processos de Design (Design Ops Automation)",
-        "keywords": []
+        "keywords": [
+          "Automação",
+          "Automation",
+          "Bash",
+          "Shell Script",
+          "Cron",
+          "Crontab",
+          "Linux",
+          "Ubuntu",
+          "Design Ops",
+          "SysAdmin",
+          "Process Automation",
+          "Scripting"
+        ]
       },
       {
         "id": "6.4",
         "name": "Arquitetura de Agentes de IA (AI Agent Architecture)",
-        "keywords": []
+        "keywords": [
+          "Agente de IA",
+          "AI Agent",
+          "Arquitetura de IA",
+          "AI Architecture",
+          "RAG",
+          "Retrieval-Augmented Generation",
+          "Base de Conhecimento",
+          "Knowledge Base",
+          "Vetorização",
+          "LLM",
+          "Persona Sintética",
+          "Automação",
+          "Agentic Workflows",
+          "Design Automation",
+          "Claude",
+          "Prompt Engineering",
+          "Supabase",
+          "PostgreSQL",
+          "pgvector",
+          "SQL",
+          "Agentes Autônomos"
+        ]
       }
     ]
   }

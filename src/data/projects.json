@@ -1,31 +1,563 @@
 {
   "projects": [
     {
-      "id": "sva_plus",
-      "name": "App SVA+ (Carrefour Brasil)",
-      "company": "Carrefour",
-      "type": "Retail Tech",
-      "year": 2023,
-      "period": "Julho 2022 - Outubro 2023",
-      "role": "Lead Product Designer",
-      "description": "Aplicativo móvel para vendedores com comparação de preços e gestão de vendas",
-      "fullDescription": "Liderei o design da plataforma SVA+ desde a concepção até a implementação, digitalizando o processo de venda em loja. O SVA+ é uma plataforma de atendimento destinada aos vendedores do setor de eletro do Carrefour, permitindo realizar vendas completas diretamente no piso da loja.",
-      "challenge": "A jornada de venda de eletrônicos era analógica, lenta e fragmentada, dependendo de balcões, consultas manuais e idas ao caixa. O desafio era redesenhar essa jornada física em um fluxo digital, unificado e móvel.",
-      "solution": "Foi mapeada a jornada 'As-Is' do vendedor, identificando todos os pontos de atrito. Em seguida, foi projetada a jornada 'To-Be' dentro do aplicativo SVA+, onde todas as etapas — consulta, comparação, oferta de serviços e venda — foram integradas em um único fluxo no dispositivo móvel.",
+      "id": "callink_tela_unica",
+      "name": "Callink, Tela Única (Cockpit de Atendimento)",
+      "company": "Callink · Leany",
+      "type": "Fintech",
+      "year": "2026",
+      "period": "2026",
+      "role": "Product Designer",
+      "description": "A Callink é uma das maiores, possivelmente a maior, empresa de atendimento ao cliente para operadoras de cartões de crédito no Brasil, atendendo bandeiras como Visa, Elo...",
+      "fullDescription": "A Callink é uma das maiores, possivelmente a maior, empresa de atendimento ao cliente para operadoras de cartões de crédito no Brasil, atendendo bandeiras como Visa, Elo, Mastercard e American Express. O Problema A Callink conta com quase 2 mil operadores de atendimento distribuídos em 4 áreas operacionais. Cada atendimento exigia a utilização de 6 sistemas bancários distintos, cada um responsável por uma função específica: - Sistema para coleta de dados do cliente - Sistema para verificação de movimentações - Sistema para operações de bloqueio/desbloqueio de cartão - Sistema para consulta de faturamento - Sistema para autenticação - Sistema de registro no Mainframe Essa fragmentação gerava altíssimo TMA (Tempo Médio de Atendimento), impactando diretamente a eficiência operacional e a experiência do cliente.",
+      "challenge": "A Leany Venture foi contratada para conduzir um Discovery completo com o objetivo de: 1. Mapear todas as jornadas de atendimento das 4 áreas 2. Identificar todos os softwares e recursos utilizados.",
+      "solution": "Unificação de 6 sistemas bancários distintos em uma única jornada de atendimento, com o conceito Decision-Centric Design, PRD completo, style guide e POC funcional construída do zero em 3 meses.",
       "impact": [
-        "Redução do tempo médio de venda em 40%",
-        "Mais de 15 mil comparações realizadas nos primeiros três meses",
-        "Aprimoramento da experiência do cliente e eficiência dos vendedores",
-        "Alta taxa de adoção da ferramenta"
+        "Redução de 51% no TMA, de 5:30 para 2:40 min.",
+        "Volume de atendimento +35%.",
+        "6 sistemas bancários unificados para cerca de 2.000 operadores.",
+        "Mais de 50 entrevistas e 60+ jornadas mapeadas."
       ],
       "features": [
-        "Consulta de preços",
-        "Comparação de produtos",
-        "Detalhes técnicos",
-        "Separação de pedidos em outras lojas",
-        "Venda direta de fornecedores",
-        "Venda de serviços adicionais, seguros e cupons",
-        "Painel de gestão de comissões e metas"
+        "Sessão: Função.",
+        "1. Dados do Cliente: Exibição dos dados do cliente em atendimento.",
+        "2. Dados do Cartão: Faturamento, últimas compras, movimentações.",
+        "3. Análise de Risco: Veracidade de atendimento, indicadores de fraude.",
+        "4. Ações Operacionais: Liberação, bloqueio, autenticação, encaminhamento.",
+        "Painel lateral persistente que substitui blocos de notas externos."
+      ],
+      "skills": [
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "2.1",
+        "2.4",
+        "3.1",
+        "3.2",
+        "5.1",
+        "5.4",
+        "6.1",
+        "6.2",
+        "6.3"
+      ],
+      "keywords": [
+        "Discovery",
+        "Tela Única",
+        "Cockpit",
+        "CX",
+        "Call Center",
+        "Decision-Centric Design",
+        "Mainframe",
+        "Cartões"
+      ]
+    },
+    {
+      "id": "callink_novos_horizontes",
+      "name": "Callink, Novos Horizontes (Eficiência Operacional de RH)",
+      "company": "Callink · Leany",
+      "type": "Fintech",
+      "year": "2026",
+      "period": "Abril a Junho de 2026",
+      "role": "Product Designer",
+      "description": "A Callink é uma das maiores empresas de atendimento ao cliente do Brasil, especializada em CX (Customer Experience) para operadoras de cartões de crédito (Visa, Elo...",
+      "fullDescription": "A Callink é uma das maiores empresas de atendimento ao cliente do Brasil, especializada em CX (Customer Experience) para operadoras de cartões de crédito (Visa, Elo, Mastercard, American Express). Com mais de 17 anos de mercado e múltiplas unidades no país, a Callink opera com ~12.000 colaboradores e um departamento de RH com 8 áreas distintas e ~131 profissionais. A empresa já havia passado por um Discovery anterior com a Leany, o projeto Tela Única, focado em eficiência operacional do atendimento ao cliente. O Novos Horizontes representou a expansão dessa abordagem para a área de RH, aplicando a mesma metodologia de mapeamento profundo e diagnóstico orientado a dados.",
+      "challenge": "A Leany Venture foi contratada para conduzir um Discovery completo da operação de RH da Callink com três objetivos: 1. Mapear processos e custos das 8 áreas de RH com dados mensuráveis 2. Diagnosticar gargalos e oportunidades de eficiência operacional.",
+      "solution": "Método Leany, Triangulação de Evidências A abordagem combinou 3 pilares de evidência para garantir que os diagnósticos fossem baseados em dados, não em percepções: - Pilar: Método, Volume - Entrevistas qualitativas: Gestores e operadores de todas as 8 áreas de RH, 15 entrevistas - Levantamento estruturado: Mapas operacionais em JSON + planilha ODS processada, 212 jornadas, ~1.092 etapas - Documentação processual: Material bruto dos departamentos, sistemas e fluxos, Múltiplos artefatos. Framework S1/S2/S3, Segmentação de Trabalho Inovação metodológica que classifica cada atividade do RH em três segmentos, definindo o tipo de intervenção ideal: - Segmento: Definição, Aplicação - S1, Operação: Trabalho repetitivo, regras claras, automatizável, Automação direta - S2, Construção: Atividades que se beneficiam de copiloto IA, IA + curadoria humana - S3, Estratégico: Julgamento, negociação, relação humana, Humano essencial Esse framework permitiu priorizar onde investir com base no potencial real de automação, não apenas no volume.",
+      "impact": [
+        "Economia potencial identificada: R$ 6,0M/ano.",
+        "Captura estimada Onda 1: R$ 160 a 260k/mês.",
+        "Custo operacional mapeado: R$ 914k/mês.",
+        "Jornadas mapeadas: 212.",
+        "% automatizável (S1): 76,4%.",
+        "Macrojornadas impactadas: 9 macrojornadas com redução mensal estimada."
+      ],
+      "features": [
+        "Entregável: Descrição.",
+        "Base operacional: Banco de dados com 212 jornadas, custos, etapas e sistemas mapeados.",
+        "Mapas operacionais: 5 JSONs departamentais + análise cross-departamento.",
+        "Entrevistas estruturadas: 15 entrevistas processadas e anonimizadas.",
+        "Análise de custos: Planilha ODS com 13 abas (cenários, quadrantes, ociosidade).",
+        "Documentação de soluções: 9 clusters documentados individualmente (build/buy, pesquisa de mercado, roadmap, ROI)."
+      ],
+      "skills": [
+        "1.1",
+        "1.2",
+        "1.4",
+        "2.1",
+        "3.1",
+        "3.2",
+        "5.1",
+        "6.1",
+        "6.2",
+        "6.3"
+      ],
+      "keywords": [
+        "Discovery",
+        "RH",
+        "Eficiência Operacional",
+        "Mapeamento de Processos",
+        "Transformação Digital",
+        "Automação",
+        "S1/S2/S3",
+        "Macrojornadas"
+      ]
+    },
+    {
+      "id": "orbita_ademicon",
+      "name": "Órbita (Ademicon)",
+      "company": "Ademicon · Leany",
+      "type": "Fintech",
+      "year": "2026",
+      "period": "2026",
+      "role": "Product Designer",
+      "description": "A Ademicon é uma empresa do setor de consórcios que opera uma rede de licenciados de escala nacional.",
+      "fullDescription": "A Ademicon é uma empresa do setor de consórcios que opera uma rede de licenciados de escala nacional. A empresa gerencia uma estrutura comercial complexa com Unidades (Lojas), Pontos de Venda (PVs) e Consultores, organizados em uma hierarquia onde cada nível tem características operacionais e de comissionamento específicas. A Ademicon enfrenta um problema estrutural de identidade: a mesma pessoa física pode operar múltiplos CNPJs, ter várias matrículas e estar presente em diferentes unidades simultaneamente. Cruzar essas informações hoje exige trabalho manual em múltiplos sistemas.",
+      "challenge": "A Leany Venture foi contratada para realizar um Discovery completo da área de expansão de redes. O time de analistas de requisitos conduziu o Discovery, realizando entrevistas em profundidade e mapeamento da estrutura tecnológica da empresa. Meu papel foi receber esse material de Discovery e criar o MVP da plataforma Órbita, um CRM e plataforma de gestão estratégica que transformasse o conhecimento disperso em registro estruturado e acionável.",
+      "solution": "O projeto Órbita representou a validação de uma metodologia que venho desenvolvendo de Design Agêntico, o uso de cadeias de agentes IA com personalidades profissionais distintas para acelerar o ciclo de design de produtos digitais. Princípios da Metodologia 1. Separação de papéis: Cada agente IA tem uma personalidade e responsabilidade específica (analista, PO, designer, validador).",
+      "impact": [
+        "MVP completo entregue em 5 dias com metodologia de Design Agêntico.",
+        "Vencedor do Innova Ademicon 2026, com investimento de R$ 100 mil e contrato fechado.",
+        "9 módulos funcionais especificados em PRD e design system com Google Stitch."
+      ],
+      "features": [
+        "Camada: Conteúdo.",
+        "Resumo Executivo: Texto em linguagem natural sintetizando o cenário atual (unidades ativas, inauguradas, alertas críticos, SLA médio). Gerado dinamicamente.",
+        "KPIs: 5 indicadores-chave em cards visuais: Lojas Ativas, Consultores, Prévias em Andamento, CNPJs Cadastrados, Alertas Críticos. Cada KPI exibe valor atual, variação mensal e barra de progresso.",
+        "Alertas + Feed: À esquerda: lista de alertas que exigem ação. À direita: feed das últimas ocorrências do Logbook.",
+        "Aba: Conteúdo.",
+        "Dados Cadastrais: Razão social, CNPJ, endereço, data de inauguração, BU responsável, status."
+      ],
+      "skills": [
+        "1.1",
+        "1.3",
+        "1.4",
+        "2.1",
+        "2.4",
+        "3.1",
+        "3.2",
+        "4.4",
+        "5.1",
+        "5.4",
+        "6.1",
+        "6.2",
+        "6.3"
+      ],
+      "keywords": [
+        "MVP",
+        "Discovery",
+        "IA",
+        "Agentes",
+        "Design System",
+        "Dashboard",
+        "CRM",
+        "Rede"
+      ]
+    },
+    {
+      "id": "insper",
+      "name": "Insper, Discovery de Educação Executiva",
+      "company": "Insper · Leany",
+      "type": "EdTech",
+      "year": "2025",
+      "period": "2025",
+      "role": "Product Designer",
+      "description": "O Insper precisava de uma plataforma para gerenciar turmas, aulas, colaboradores e artefatos de aula, substituindo o modelo baseado em planilhas da área de Educação Executiva.",
+      "fullDescription": "O Insper precisava de uma plataforma para gerenciar turmas, aulas, colaboradores e artefatos de aula, substituindo o modelo baseado em planilhas da área de Educação Executiva. Desafio A operação envolva múltiplas áreas interdependentes com dados fragmentados, falta de padronização e erros manuais. Solução - Pesquisa e levantamento de requisitos para sistema de gestão de turmas, aulas, colaboradores e artefatos - Consolidação de funcionalidades de entrevistas, documentos e planilhas em entrega final para desenvolvimento - Inovação: parametrização de funcionalidades, histórias de usuário e jornadas usando metodologia de produção com IA - Protótipos de navegação validados com usuários usando IA - Plataforma final: calendários interativos, alocação de professores, horários e reserva de material.",
+      "challenge": "A operação envolva múltiplas áreas interdependentes com dados fragmentados, falta de padronização e erros manuais.",
+      "solution": "Pesquisa e levantamento de requisitos para sistema de gestão de turmas, aulas, colaboradores e artefatos - Consolidação de funcionalidades de entrevistas, documentos e planilhas em entrega final para desenvolvimento - Inovação: parametrização de funcionalidades, histórias de usuário e jornadas usando metodologia de produção com IA - Protótipos de navegação validados com usuários usando IA - Plataforma final: calendários interativos, alocação de professores, horários e reserva de material.",
+      "impact": [
+        "13 entrevistas em profundidade e 6 jornadas operacionais mapeadas.",
+        "6 Jobs-to-be-Done definidos com mais de 10 perfis de stakeholders.",
+        "Cerca de 15 horas por semana perdidas em conferências manuais identificadas.",
+        "Base operacional desenhada para sustentar uma meta de R$ 78M em receita."
+      ],
+      "features": [
+        "Pesquisa e levantamento de requisitos para sistema de gestão de turmas, aulas, colaboradores e artefatos.",
+        "Consolidação de funcionalidades de entrevistas, documentos e planilhas em entrega final para desenvolvimento.",
+        "Inovação: parametrização de funcionalidades, histórias de usuário e jornadas usando metodologia de produção com IA.",
+        "Protótipos de navegação validados com usuários usando IA.",
+        "Plataforma final: calendários interativos, alocação de professores, horários e reserva de material."
+      ],
+      "skills": [
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "1.5",
+        "3.2",
+        "4.4",
+        "4.6"
+      ],
+      "keywords": [
+        "Pesquisa de Usuário e Discovery",
+        "User Research",
+        "Product Discovery",
+        "Mapeamento de Jornada",
+        "User Journey Map",
+        "Jornada do Usuário",
+        "Arquitetura de Informação",
+        "Information Architecture"
+      ]
+    },
+    {
+      "id": "oab_parana",
+      "name": "OAB Paraná, Discovery Report de Modernização Tecnológica",
+      "company": "OAB Paraná · Leany",
+      "type": "Legal Tech",
+      "year": "2025",
+      "period": "2025",
+      "role": "Product Designer",
+      "description": "A OAB-PR é uma instituição centenária que enfrenta o desafio de modernizar uma infraestrutura tecnológica construída ao longo de décadas.",
+      "fullDescription": "A OAB-PR é uma instituição centenária que enfrenta o desafio de modernizar uma infraestrutura tecnológica construída ao longo de décadas. A instituição cresceu de forma orgânica, incorporando sistemas, ferramentas e controles conforme novas necessidades surgiram. Esse processo produziu um ambiente fragmentado: 12+ sistemas que não se comunicam, processos manuais, planilhas paralelas e dependência de conhecimento concentrado em poucos colaboradores. A OAB-PR não é apenas um órgão administrativo, é a guardiã das prerrogativas dos advogados, a voz da profissão e uma instituição que toca a vida de milhares de pessoas.",
+      "challenge": "Sistemas Legados, Tecnologias on-premise defasadas dificultam manutenção e evolução 2. Processos Manuais, Dependência de inserção manual de dados aumenta risco de erros 3. Experiência Fragmentada, Interfaces desatualizadas e falta de padronização para o usuário.",
+      "solution": "Curto Prazo (0-6 meses), Fundação & Quick Wins - Padronização de processos críticos (checklists digitais, responsáveis, status) - Saneamento de dados - Automação de lembretes - Indicadores básicos (volume, tempo, pendências, retrabalho). Médio Prazo (6-12 meses), Integração & Experiência - Barramento de integração (API Gateway) - Conexão entre sistemas das jornadas críticas - Redesenho de interfaces mais utilizadas - MVP Portal do Advogado 2.0 - Rastreabilidade de ponta a ponta. Longo Prazo (12-24 meses), Transformação Digital Plena - Migração cloud total - Governança de dados estruturada - BI operacional consolidado - IA Jurídica Assistiva - Arquitetura evolutiva para novos serviços.",
+      "impact": [
+        "Prazo de análise: -98,6% (de 60 para 1 dia).",
+        "Prazo médio de pagamento: -66%.",
+        "Eficiência das analistas: +754%.",
+        "Custo direto: -72%.",
+        "Fluxo de inscrição: 100% digital, sem deslocamentos.",
+        "Prazo de deferimento: De 45 dias para 1 dia útil."
+      ],
+      "features": [
+        "Automação de Processos, RPA e workflows inteligentes para tarefas repetitivas (verificação de pendências, conferências, encaminhamentos).",
+        "Integração Sistêmica, Camada de API para conectar Proteus, Projudi e outros sistemas, eliminando redigitação.",
+        "Melhoria de UX, Redesenho das interfaces de Inscrição e Protocolo com foco em usabilidade e acessibilidade.",
+        "Escalabilidade em Nuvem, Arquitetura cloud para crescimento elástico, com migração planejada por etapas.",
+        "Governança de Dados, Responsabilidades, padrões, regras de acesso, qualidade, retenção e conformidade com LGPD.",
+        "Inteligência Operacional, Dashboards de BI orientados a decisões, com definição, fonte, periodicidade e responsável para cada indicador."
+      ],
+      "skills": [
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "1.5",
+        "4.4",
+        "4.5"
+      ],
+      "keywords": [
+        "Discovery",
+        "Evolução Contínua",
+        "Legal Tech",
+        "Modernização",
+        "Roadmap",
+        "OAB",
+        "BI",
+        "RPA"
+      ]
+    },
+    {
+      "id": "pp_concursos",
+      "name": "PP Concursos, Discovery e Plataforma Educacional",
+      "company": "PP Concursos · Leany",
+      "type": "EdTech",
+      "year": "2025",
+      "period": "2025",
+      "role": "Founder & Product Designer",
+      "description": "A Ponto a Ponto Concursos (PP Concursos) é um curso preparatório para concursos públicos fundado em 2018 em Maringá/PR.",
+      "fullDescription": "A Ponto a Ponto Concursos (PP Concursos) é um curso preparatório para concursos públicos fundado em 2018 em Maringá/PR. Nasceu da inquietação de professores que viam alunos perdidos em meio a excesso de material sem direção. Seu diferencial sempre foi a Mentoria Coletiva: planejamento estruturado + acompanhamento próximo + suporte direto. O modelo artesanal que a consagrou tornou-se, ironicamente, o teto que a impedia de escalar.",
+      "challenge": "Dependência Operacional, A operação depende quase exclusivamente dos fundadores, criando gargalo crítico 2. Processos Fragmentados, Cronogramas e materiais dispersos entre múltiplas ferramentas e canais (WhatsApp, E-mail, Drive) 3. Risco de Pirataria, Distribuição descontrolada de PDFs compromete propriedade intelectual.",
+      "solution": "Projeto completo de Discovery + concepção de produto digital para transformação da operação artesanal em plataforma escalável. O escopo contratado incluiu: - Editor WYSIWYG, criação de conteúdo modular com blocos reutilizáveis - Leitor Digital (e-Reader), consumo interativo com anotações e progresso - Gestão de Versões, controle de alterações e histórico de documentos - Controle de Acesso, permissões granulares por curso e módulo ---.",
+      "impact": [
+        "11 entrevistas em profundidade com candidatos e ex-candidatos.",
+        "6 desafios críticos e 5 padrões estratégicos documentados no discovery.",
+        "Editor WYSIWYG, Leitor Digital e Tutor com avatar de IA concebidos.",
+        "Stack sugerida com React/Next.js, Node.js/Python e PostgreSQL."
+      ],
+      "features": [
+        "Editor WYSIWYG, criação de conteúdo modular com blocos reutilizáveis.",
+        "Leitor Digital (e-Reader), consumo interativo com anotações e progresso.",
+        "Gestão de Versões, controle de alterações e histórico de documentos.",
+        "Controle de Acesso, permissões granulares por curso e módulo."
+      ],
+      "skills": [
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "3.2",
+        "4.4",
+        "4.6"
+      ],
+      "keywords": [
+        "Discovery",
+        "EdTech",
+        "Learning Platform",
+        "EdTech SaaS",
+        "UX Research",
+        "MVP",
+        "Pesquisa de Usuário e Discovery",
+        "User Research"
+      ]
+    },
+    {
+      "id": "pp_ecossistema",
+      "name": "Unificando o Ecossistema de Estudos (PP Concursos)",
+      "company": "PP Concursos · Leany",
+      "type": "EdTech",
+      "year": "2026",
+      "period": "2026",
+      "role": "Product Designer",
+      "description": "Design de interface focado na escalabilidade de uma mentoria educacional.",
+      "fullDescription": "Design de interface focado na escalabilidade de uma mentoria educacional. A solução unifica ferramentas dispersas em uma plataforma SaaS robusta, utilizando design estratégico para tornar o aprendizado visível e automatizar a gestão de estudos sem perder o diferencial humano da marca.",
+      "challenge": "A Ponto a Ponto Concursos (PP) construiu seu sucesso em um modelo de mentoria artesanal e personalizado. No entanto, o crescimento trouxe um paradoxo: o acompanhamento via PDFs, planilhas e grupos de WhatsApp tornou-se um gargalo operacional. Como Designer de UI/UX, meu desafio foi projetar um ecossistema digital que preservasse o \"toque humano\" da marca, eliminando o caos logístico e a fragmentação da jornada do aluno.",
+      "solution": "Projetei a Plataforma PP baseada em quatro pilares: Centralização, Personalização, Acompanhamento e Engajamento. A interface foi desenhada para reduzir a carga cognitiva, unificando cronogramas dinâmicos, biblioteca jurídica e ferramentas de prática em um ambiente fluido e intuitivo. 📸 Carrossel com 6 imagens Funcionalidades de Destaque: - Guia de Estudos Dinâmico: Um cronograma vivo que se ajusta automaticamente ao ritmo e imprevistos do aluno.",
+      "impact": [
+        "O resultado é uma interface que equilibra autoridade jurídica com uma experiência de uso leve e gamificada.",
+        "Ao introduzir elementos como streaks de estudo e rankings comunitários, o design não apenas organiza, mas impulsiona o comportamento do usuário.",
+        "Para o negócio, a solução viabilizou a transição para um modelo de assinatura recorrente (SaaS), garantindo escalabilidade e previsibilidade financeira."
+      ],
+      "features": [
+        "Centralização de cronogramas, materiais e videoaulas.",
+        "Personalização do plano de estudos.",
+        "Acompanhamento de progresso com indicadores visuais.",
+        "Engajamento com streaks de estudo e rankings comunitários."
+      ],
+      "skills": [
+        "1.1",
+        "1.3",
+        "2.1",
+        "3.2",
+        "4.4",
+        "4.6"
+      ],
+      "keywords": [
+        "Pesquisa de Usuário e Discovery",
+        "User Research",
+        "Product Discovery",
+        "Arquitetura de Informação",
+        "Information Architecture",
+        "Taxonomia",
+        "Design de Interfaces de Plataformas Complexas",
+        "UI Design"
+      ]
+    },
+    {
+      "id": "advodocs",
+      "name": "AdvoDocs",
+      "company": "AdvoDocs · Leany",
+      "type": "Legal Tech",
+      "year": "2025",
+      "period": "2025 até o presente",
+      "role": "Full-Stack Designer & Builder",
+      "description": "Plataforma digital para gestão e organização de documentos jurídicos, facilitando o trabalho de profissionais do direito.",
+      "fullDescription": "Software house focada em desenvolvimento AI-Code e AI-Code. Produtos internos e alocação em clientes B2B. Plataforma digital para gestão e organização de documentos jurídicos, facilitando o trabalho de profissionais do direito. Construída integralmente em Lovable, incluindo banco de dados, front-end e lógica de workflow.",
+      "challenge": "Construir uma solução de software para um nicho B2B (advocacia) com necessidades complexas (gestão de contratos), sem uma equipe de engenharia tradicional.",
+      "solution": "Foi responsável por todo o ciclo de desenvolvimento do AdvoDocs na plataforma Lovable: (1) Design de UI/UX, (2) Modelagem do Banco de Dados (contratos, usuários) e (3) Lógica de Workflow (automação de tarefas).",
+      "impact": [
+        "Produto SaaS funcional lançado.",
+        "Resolução de dor de negócio específica (gestão de contratos).",
+        "Demonstração de autonomia de ponta a ponta na entrega de software."
+      ],
+      "features": [
+        "Gestão centralizada de documentos.",
+        "Busca avançada.",
+        "Controle de versões.",
+        "Compartilhamento seguro.",
+        "Automação de tarefas jurídicas."
+      ],
+      "skills": [
+        "1.5",
+        "3.1",
+        "4.5",
+        "6.4"
+      ],
+      "keywords": [
+        "Lovable",
+        "AI-Code",
+        "Legal Tech",
+        "B2B SaaS",
+        "Contract Management",
+        "Full-Stack Designer",
+        "Fundamentos de UX",
+        "UX Principles"
+      ]
+    },
+    {
+      "id": "advoprazos",
+      "name": "Advoprazos, Automação Jurídica",
+      "company": "Advoprazos · Leany",
+      "type": "Legal Tech",
+      "year": "2025",
+      "period": "2025",
+      "role": "Product Designer",
+      "description": "Advogados autônomos e pequenos escritórios precisavam de uma plataforma para monitorar processos e levantar prazos automaticamente.",
+      "fullDescription": "Advogados autônomos e pequenos escritórios precisavam de uma plataforma para monitorar processos e levantar prazos automaticamente. Desafio Criar uma plataforma completa de gestão de processos jurídicos com automação inteligente. Solução - Plataforma de monitoramento de processos e levantamento de prazos para advogados - IA que baixava processos, identificava conteúdo e levantava prazos automaticamente - Banco de processos com timeline de andamento e agenda com prazos levantados - Sistema completo de gestão de processos do advogado. Resultado Plataforma entregue com automação de prazos e gestão completa de processos.",
+      "challenge": "Criar uma plataforma completa de gestão de processos jurídicos com automação inteligente.",
+      "solution": "Plataforma de monitoramento de processos e levantamento de prazos para advogados - IA que baixava processos, identificava conteúdo e levantava prazos automaticamente - Banco de processos com timeline de andamento e agenda com prazos levantados - Sistema completo de gestão de processos do advogado.",
+      "impact": [
+        "IA que baixa os processos, identifica o conteúdo e levanta os prazos automaticamente.",
+        "Análise de e-mails com IA (NLP) integrada à rotina do escritório.",
+        "Timeline e calendário de prazos unificados na mesma plataforma."
+      ],
+      "features": [
+        "Plataforma de monitoramento de processos e levantamento de prazos para advogados.",
+        "IA que baixava processos, identificava conteúdo e levantava prazos automaticamente.",
+        "Banco de processos com timeline de andamento e agenda com prazos levantados.",
+        "Sistema completo de gestão de processos do advogado."
+      ],
+      "skills": [
+        "1.1",
+        "1.2",
+        "2.1",
+        "2.3",
+        "3.2",
+        "6.2"
+      ],
+      "keywords": [
+        "Pesquisa de Usuário e Discovery",
+        "User Research",
+        "Product Discovery",
+        "Mapeamento de Jornada",
+        "User Journey Map",
+        "Jornada do Usuário",
+        "Design de Interfaces de Plataformas Complexas",
+        "UI Design"
+      ]
+    },
+    {
+      "id": "design_ops_leany",
+      "name": "Design Ops (Interno Leany)",
+      "company": "Leany",
+      "type": "Design Ops & IA",
+      "year": "2025",
+      "period": "2025",
+      "role": "Product Designer",
+      "description": "Iniciativa de Design Ops que reestruturou o pipeline operacional no Jira, criando um fluxo contínuo e visível entre as áreas de Comercial, Discovery, Design e Desenvolvimento.",
+      "fullDescription": "Software house fundada em 2022, especializada em eficiência operacional, automação, inteligência artificial e desenvolvimento de sistemas para empresas com operação complexa. Atuação internacional: 3 escritórios (Porto, Curitiba, São Paulo) em 2 países, com +50 iniciativas de eficiência operacional entregues e +R$36M gerados em eficiência para clientes. Atuação estruturada pelo Método Leany®. → Ficha da Leany Iniciativa de Design Ops que reestruturou o pipeline operacional no Jira, criando um fluxo contínuo e visível entre as áreas de Comercial, Discovery, Design e Desenvolvimento.",
+      "challenge": "Falta de visibilidade, previsibilidade e alinhamento estratégico entre áreas. Pipeline de processo quebrado e reativo.",
+      "solution": "Projetou e implementou pipeline de processo de ponta-a-ponta no Jira. Estruturado em etapas claras: (1) Comercial, (2) Discovery, (3) Design e (4) Desenvolvimento.",
+      "impact": [
+        "Institucionalização do Discovery: nenhuma feature vai para design sem validação do problema.",
+        "Visibilidade Total: stakeholders podem ver status de qualquer iniciativa.",
+        "Integração: design deixou de ser silo e passou a ser conector entre estratégia e execução."
+      ],
+      "features": [
+        "Pipeline Jira (4 etapas).",
+        "Workflows customizados.",
+        "Tipos de issue, status, transições.",
+        "Quadros (boards) por etapa."
+      ],
+      "skills": [
+        "1.2",
+        "4.3",
+        "5.3"
+      ],
+      "keywords": [
+        "Design Ops",
+        "Jira",
+        "Pipeline",
+        "Workflow",
+        "Internal Tooling",
+        "Mapeamento de Jornada",
+        "User Journey Map",
+        "Jornada do Usuário"
+      ]
+    },
+    {
+      "id": "plataforma_design_harness",
+      "name": "Harness de Design Ops (Leany)",
+      "company": "Leany",
+      "type": "Design Ops & IA",
+      "year": "2026",
+      "period": "2026",
+      "role": "Product Designer",
+      "description": "Plataforma interna de design e desenvolvimento onde o design system de cada cliente existe uma única vez, como código, e todo o resto é gerado a partir dele: a biblioteca...",
+      "fullDescription": "Plataforma interna de design e desenvolvimento onde o design system de cada cliente existe uma única vez, como código, e todo o resto é gerado a partir dele: a biblioteca visual que o designer usa no Penpot, o catálogo de documentação que o time consulta no Storybook e o pacote npm que o desenvolvedor instala. Uma equipe de agentes de IA, o harness, mantém o ciclo operacional alinhado (cataloga, parametriza, documenta, audita e sincroniza), com portões humanos em toda promoção.",
+      "challenge": "Todo projeto de design convive com duas verdades, o desenho na ferramenta e a implementação no código, que divergem com o tempo. Sincronizar as duas é trabalho manual e caro (a função DesignOps). Some-se a isso o aprendizado da v1: fazer a IA desenhar dentro da ferramenta de design, operando a API dela, é lento e frágil.",
+      "solution": "Uma decisão de arquitetura: só existe uma verdade, e ela é o código. Cinco peças compõem a plataforma: 1. Fonte: repositório git por cliente com tokens (padrão W3C), componentes em React e telas.",
+      "impact": [
+        "Elimina a divergência entre design e código por construção, não por disciplina.",
+        "Remove o custo de licença de ferramenta (Penpot self-hosted, stack open source).",
+        "Leva para o design a cobertura de testes que o código já tem: tipo, lint, acessibilidade e regressão visual por variante.",
+        "Migração de cliente legado componente a componente, cada um nascendo documentado, testado e espelhado."
+      ],
+      "features": [
+        "Fonte: repositório git por cliente com tokens (padrão W3C), componentes em React e telas.",
+        "Catálogo: Storybook por cliente, gerado da fonte, com curadoria dos agentes.",
+        "Estúdio: Penpot self-hosted, com biblioteca oficial espelhada da fonte e projetos de trabalho onde o designer é dono (rascunho manual é insumo de primeira classe).",
+        "Pacote: npm via GitHub Packages, idêntico ao desenhado por construção.",
+        "Agentes (harness): interpreter, component-planner, component-builder, screen-builder, validator, auditor, documenter e três de onboarding, mais a rotina de espelho que regenera a biblioteca quando a fonte muda."
+      ],
+      "skills": [
+        "4.3",
+        "5.5",
+        "6.4"
+      ],
+      "keywords": [
+        "Harness",
+        "Design Ops",
+        "Esteira de design",
+        "Validação",
+        "Design System",
+        "Documentação",
+        "Figma",
+        "Git"
+      ]
+    },
+    {
+      "id": "personas_sinteticas",
+      "name": "Personas Sintéticas",
+      "company": "PP Concursos · Leany",
+      "type": "Design Ops & IA",
+      "year": "2026",
+      "period": "2026",
+      "role": "Product Designer",
+      "description": "Metodologia de personas sintéticas que transforma o material das entrevistas de discovery em uma base vetorial e alimenta agentes capazes de representar usuários e validar...",
+      "fullDescription": "Metodologia de personas sintéticas desenvolvida, testada e validada no projeto da PP Concursos: o material das 11 entrevistas do discovery vira uma base vetorial que alimenta agentes capazes de representar as personas e validar funcionalidades, jornadas e telas. O time deixou de decidir por intuição entre uma rodada de pesquisa e outra.",
+      "challenge": "Cada decisão de fluxo, rótulo ou regra de negócio dependia de esperar a próxima rodada de pesquisa. Entre uma rodada e outra, o time decidia por intuição, e a persona de pesquisa, bem construída mas estática, não respondia nada que não tivesse sido perguntado na entrevista.",
+      "solution": "Três arquétipos definidos por recorrência: - Mariana, a concurseira organizada (32 anos, advogada, Belo Horizonte) - Rafael, o iniciante desorganizado (27 anos, Recife) - Camila, a persistente equilibrista (35 anos, técnica judiciária, Curitiba) Cada arquétipo virou um agente com três componentes: base de conhecimento vetorial própria (só os registros daquele perfil), prompt de sistema como contrato de personalidade (primeira pessoa, priorizar a memória recuperada, nunca citar entrevista ou base, dizer que não sabe quando a memória não cobre) e camada de ferramentas agênticas (receber artefato de produto e devolver avaliação estruturada).",
+      "impact": [
+        "O time deixou de discutir preferência em reunião e passou a confrontar cada decisão com o que os usuários já haviam dito.",
+        "Três controles acompanham o método: verificação por amostragem contra a transcrição original, prática manual da higienização antes de automatizar e a consciência de que arquétipo não é pessoa (a persona sintética testa hipóteses d."
+      ],
+      "features": [
+        "Base vetorial com as 11 entrevistas do discovery.",
+        "Três arquétipos transformados em agentes de IA.",
+        "Ciclo de validação de jornadas, telas e regras antes de ir ao usuário.",
+        "Verificação por amostragem contra a transcrição original."
+      ],
+      "skills": [
+        "1.1",
+        "6.1",
+        "6.4"
+      ],
+      "keywords": [
+        "Persona Sintética",
+        "Pesquisa Aumentada por IA",
+        "RAG",
+        "pgvector",
+        "Agentes de IA",
+        "Validação",
+        "Discovery",
+        "Pesquisa de Usuário e Discovery"
+      ]
+    },
+    {
+      "id": "sva_plus",
+      "name": "App SVA+ (Carrefour Brasil)",
+      "company": "Carrefour · Platform Builders",
+      "type": "Retail Tech",
+      "year": "2022",
+      "period": "Julho de 2022 a Outubro de 2023",
+      "role": "Lead Product Designer",
+      "description": "Plataforma de vendas criada para o setor de eletro do Carrefour Brasil, que digitalizou o atendimento nas lojas físicas ao permitir que vendedores realizassem todo o...",
+      "fullDescription": "Plataforma de vendas criada para o setor de eletro do Carrefour Brasil, que digitalizou o atendimento nas lojas físicas ao permitir que vendedores realizassem todo o processo de venda diretamente no piso, com agilidade, autonomia e foco na experiência do cliente.",
+      "challenge": "No projeto SVA+, atuei como líder do time de design, conduzindo todo o processo desde a concepção inicial até a implementação nas primeiras 20 lojas do Carrefour Brasil. A plataforma foi criada para os vendedores do setor de eletro e tinha como principal objetivo transformar a experiência de atendimento dentro da loja, permitindo que o vendedor realizasse uma venda completa diretamente no piso de vendas, sem depender de balcões ou processos manuais demorados. O trabalho começou a partir de requisitos de negócio ainda bastante amplos.",
+      "solution": "Desenvolvemos juntos uma interface que se tornou o coração da operação dos vendedores: nela, eles podiam consultar preços, comparar produtos, visualizar detalhes técnicos, separar pedidos em outras lojas, efetuar vendas diretas de fornecedores e ainda oferecer serviços adicionais, como seguros e cupons. Cada detalhe foi desenhado para agilizar o dia a dia e, ao mesmo tempo, melhorar a percepção do cliente sobre o atendimento. Um dos diferenciais da plataforma foi o painel de gestão de comissões e metas.",
+      "impact": [
+        "Redução de 40% no tempo médio de venda e atendimento.",
+        "100.000+ funcionários atendidos e 20+ lojas na operação.",
+        "80% de adoção no primeiro trimestre e 35% menos tickets de RH.",
+        "15.000+ comparações de preço nos primeiros três meses."
+      ],
+      "features": [
+        "App do Vendedor (Android) para venda completa no piso da loja.",
+        "Painel de metas e comissões.",
+        "Backoffice web de gestão e acompanhamento operacional.",
+        "Comparador de preços integrado ao fluxo de venda."
       ],
       "skills": [
         "1.1",
@@ -35,318 +567,79 @@
         "4.7"
       ],
       "keywords": [
-        "Retail Tech",
-        "Mobile App",
+        "Pesquisa de Usuário e Discovery",
         "User Research",
-        "Usability Testing",
-        "Maze",
-        "Journey Mapping"
-      ]
-    },
-    {
-      "id": "amendoeira",
-      "name": "Caso Amendoeira (Restaurante)",
-      "company": "Amendoeira",
-      "type": "Varejo Físico",
-      "year": 2022,
-      "role": "UX Researcher",
-      "description": "Diagnóstico de UX para reposicionamento de marca",
-      "fullDescription": "Projeto de diagnóstico completo de UX Research para um restaurante tradicional que buscava entender a mudança no comportamento dos consumidores para guiar uma nova estratégia de negócio.",
-      "challenge": "Entender a mudança no comportamento dos consumidores de um restaurante tradicional para guiar uma nova estratégia de negócio.",
-      "solution": "Foi conduzido um projeto de diagnóstico completo de UX Research, combinando múltiplos métodos: (1) Etnografia, com observação de campo para analisar o comportamento real dos clientes no local; (2) Testes de Guerrilha, com entrevistas rápidas com clientes e garçons; e (3) Pesquisa Online, para ampliar a visão com dados quantitativos.",
-      "impact": [
-        "Diagnóstico claro sobre a percepção da marca",
-        "Mapeamento das motivações do público",
-        "Identificação de oportunidades de mercado",
-        "Recomendações estratégicas para reposicionamento"
-      ],
-      "methods": [
-        "Etnografia",
-        "Testes de Guerrilha",
-        "Pesquisa Online",
-        "Observação de Campo",
-        "Entrevistas com Clientes"
-      ],
-      "skills": [
-        "1.1",
-        "1.4"
-      ],
-      "keywords": [
-        "User Research",
-        "Ethnography",
-        "Guerrilla Testing",
-        "Brand Repositioning"
-      ]
-    },
-    {
-      "id": "fiema",
-      "name": "Novo portal da FIEMA",
-      "company": "FIEMA",
-      "type": "Governo/Indústria",
-      "year": 2022,
-      "role": "Information Architect",
-      "description": "Portal integrado para SENAI, SESI e IEL",
-      "fullDescription": "A FIEMA é composta por três grandes entidades (SENAI, SESI, IEL), cada uma com suas próprias ofertas, notícias e serviços. O desafio de AI era criar uma arquitetura unificada que integrasse essas entidades de forma coerente.",
-      "challenge": "Criar uma arquitetura de informação unificada que integrasse três grandes entidades de forma coerente, permitindo navegação fluida sem perder o contexto de cada marca.",
-      "solution": "O trabalho começou com um mapeamento detalhado da estrutura organizacional. Com base nisso, foi projetada uma arquitetura de informação que padronizava a apresentação de conteúdo em todo o portal, mantendo identidade própria a cada entidade.",
-      "impact": [
-        "Plataforma coesa que fortaleceu a identidade digital da FIEMA",
-        "Organização e acessibilidade do vasto portfólio de serviços",
-        "Navegação intuitiva entre entidades"
-      ],
-      "features": [
-        "Módulos padronizados para publicações",
-        "Agenda de eventos integrada",
-        "Navegação por entidade com cores e logos próprios",
-        "Hierarquia global consistente"
-      ],
-      "skills": [
-        "1.3",
-        "4.4"
-      ],
-      "keywords": [
-        "Information Architecture",
-        "Institutional Portal",
-        "Sitemap",
-        "Taxonomy"
-      ]
-    },
-    {
-      "id": "premio_impactos",
-      "name": "Plataforma Prêmio Impactos Positivos",
-      "company": "Prêmio Impactos Positivos",
-      "type": "Social",
-      "year": 2023,
-      "role": "Product Designer",
-      "description": "Plataforma de votação em larga escala com 3 milhões de votos",
-      "fullDescription": "Sistema de votação em larga escala que gerenciou centenas de iniciativas, milhões de votos e um processo de votação com quatro etapas eliminatórias.",
-      "challenge": "O sistema precisava gerenciar centenas de iniciativas, milhões de votos e um processo de votação com quatro etapas eliminatórias. A arquitetura precisava ser robusta, escalável e à prova de fraude.",
-      "solution": "A arquitetura foi centrada na modelagem de um banco de dados relacional. Cada voto era registrado com data, hora, usuário e etapa correspondente. A lógica de exibição das iniciativas era dinâmica, ocultando automaticamente as eliminadas.",
-      "impact": [
-        "Gerenciamento de mais de 700 iniciativas",
-        "Processamento de 3 milhões de votos",
-        "Garantia de integridade e precisão do concurso nacional",
-        "Crescimento de 50% do prêmio"
-      ],
-      "features": [
-        "Sistema de votação com 4 etapas eliminatórias",
-        "Auditoria de votos",
-        "Exibição dinâmica de iniciativas",
-        "Proteção contra fraude"
-      ],
-      "skills": [
-        "1.3",
-        "3.2",
-        "4.4"
-      ],
-      "keywords": [
-        "Information Architecture",
-        "Database Design",
-        "Voting System",
-        "Large Scale"
-      ]
-    },
-    {
-      "id": "pp_concursos",
-      "name": "Plataforma PP Concursos",
-      "company": "PP Concursos",
-      "type": "EdTech",
-      "year": 2023,
-      "role": "Product Designer",
-      "description": "Plataforma de conteúdo para estudantes de concursos",
-      "fullDescription": "Plataforma educacional que organiza um volume massivo de conteúdo de concursos (disciplinas, tópicos, provas, materiais) de forma que o estudante pudesse navegar intuitivamente.",
-      "challenge": "Organizar um volume massivo de conteúdo de concursos de forma que o estudante pudesse navegar intuitivamente sem se sentir sobrecarregado.",
-      "solution": "Foi desenvolvida a plataforma com uma arquitetura de informação robusta, envolvendo a criação de uma hierarquia lógica (sitemap) e uma taxonomia clara para disciplinas, tópicos e tipos de conteúdo.",
-      "impact": [
-        "Experiência de aprendizado intuitiva",
-        "Redução da carga cognitiva do usuário",
-        "Navegação eficaz entre disciplinas e tópicos",
-        "Melhor foco no estudo"
-      ],
-      "features": [
-        "Hierarquia lógica de disciplinas",
-        "Taxonomia clara de tópicos",
-        "Filtragem de conteúdo",
-        "Navegação intuitiva"
-      ],
-      "skills": [
-        "1.3",
-        "2.1",
-        "4.6"
-      ],
-      "keywords": [
-        "EdTech",
-        "Information Architecture",
-        "Content Organization",
-        "User Navigation"
-      ]
-    },
-    {
-      "id": "oab_parana",
-      "name": "OAB Paraná",
-      "company": "OAB Paraná",
-      "type": "Legal Tech",
-      "year": 2024,
-      "role": "Product Designer",
-      "description": "Pesquisa e discovery para plataforma jurídica",
-      "fullDescription": "Projeto de Product Discovery focado em entender as necessidades e dores dos profissionais jurídicos da OAB Paraná para informar o desenvolvimento de uma plataforma digital.",
-      "challenge": "Entender profundamente as necessidades, processos e dores dos profissionais jurídicos para informar o desenvolvimento de uma plataforma digital robusta.",
-      "solution": "Condução de um processo completo de Product Discovery envolvendo entrevistas com profissionais jurídicos, observação de processos, análise de ferramentas existentes e síntese de insights.",
-      "impact": [
-        "Mapeamento claro das necessidades dos usuários",
-        "Identificação de oportunidades de inovação",
-        "Fundação sólida para desenvolvimento do produto",
-        "Alinhamento com stakeholders"
-      ],
-      "methods": [
-        "Entrevistas em Profundidade",
-        "Observação de Processos",
-        "Análise de Ferramentas Existentes",
-        "Síntese de Insights"
-      ],
-      "skills": [
-        "1.1",
-        "3.2",
-        "4.5"
-      ],
-      "keywords": [
         "Product Discovery",
-        "Legal Tech",
-        "User Research",
-        "Stakeholder Interviews"
+        "Mapeamento de Jornada",
+        "User Journey Map",
+        "Jornada do Usuário",
+        "Design de Interfaces de Plataformas Complexas",
+        "UI Design"
       ]
     },
     {
-      "id": "insper",
-      "name": "Insper",
-      "company": "Insper",
-      "type": "EdTech",
-      "year": 2025,
+      "id": "sva_comparador",
+      "name": "SVA+ Comparador de Preços",
+      "company": "Carrefour · Platform Builders",
+      "type": "Retail Tech",
+      "year": "2023",
+      "period": "2023",
       "role": "Product Designer",
-      "description": "Pesquisa e discovery para plataforma educacional",
-      "fullDescription": "Projeto de Product Discovery focado em entender as necessidades de alunos, professores e administradores da Insper para informar o desenvolvimento de uma plataforma educacional inovadora.",
-      "challenge": "Entender as necessidades complexas de múltiplos stakeholders (alunos, professores, administradores) em um contexto educacional de alta exigência.",
-      "solution": "Processo abrangente de Product Discovery incluindo entrevistas com diferentes personas, análise de plataformas educacionais existentes, testes de conceitos e validação de hipóteses.",
+      "description": "Desenvolvimento de uma funcionalidade de comparação de produtos dentro do app SVA+, permitindo que vendedores do Carrefour Brasil visualizassem até três itens lado a lado...",
+      "fullDescription": "Desenvolvimento de uma funcionalidade de comparação de produtos dentro do app SVA+, permitindo que vendedores do Carrefour Brasil visualizassem até três itens lado a lado em tempo real, otimizando a experiência de venda e gerando mais de 15 mil comparações nos primeiros três meses.",
+      "challenge": "O SVA+ tem como objetivo permitir que vendedores realizem atendimentos de vendas de aparelhos eletrônicos diretamente diante do cliente, utilizando o celular corporativo. Uma das funcionalidades mais úteis planejadas era um comparador de especificações, permitindo que até três itens da mesma categoria fossem colocados lado a lado para melhor visualização e análise das características técnicas. O requisito principal era que o vendedor pudesse selecionar até três produtos da mesma categoria, visualizar suas especificações em colunas paralelas e facilitar a tomada de decisão do cliente no momento da venda.",
+      "solution": "O primeiro passo foi mapear todas as categorias de produtos e levantar as características relevantes para comparação. Essas especificações variavam desde textos curtos até descrições mais extensas. Com esse mapeamento, iniciei um benchmark analisando como grandes plataformas de e-commerce, como Amazon, Buscapé e Mercado Livre, estruturavam suas ferramentas de comparação.",
       "impact": [
-        "Compreensão profunda das necessidades educacionais",
-        "Identificação de oportunidades de diferenciação",
-        "Validação de conceitos com usuários reais",
-        "Roadmap claro para desenvolvimento"
+        "15.000+ usos do comparador nos primeiros três meses.",
+        "Testes de usabilidade no Maze com 10 vendedores.",
+        "Comparação de até três produtos lado a lado em tempo real."
       ],
-      "methods": [
-        "Entrevistas com Múltiplas Personas",
-        "Análise Competitiva",
-        "Testes de Conceitos",
-        "Validação de Hipóteses"
+      "features": [
+        "Comparação de até três produtos lado a lado.",
+        "Consulta de preços e detalhes técnicos em tempo real.",
+        "Fluxo integrado ao app SVA+."
       ],
       "skills": [
         "1.1",
-        "3.2",
-        "4.6"
-      ],
-      "keywords": [
-        "Product Discovery",
-        "EdTech",
-        "User Research",
-        "Multi-Stakeholder"
-      ]
-    },
-    {
-      "id": "avodocs",
-      "name": "AdvoDocs",
-      "company": "AdvoDocs",
-      "type": "Legal Tech",
-      "year": 2023,
-      "role": "Product Designer",
-      "description": "Plataforma de gestão de documentos jurídicos",
-      "fullDescription": "Plataforma digital para gestão e organização de documentos jurídicos, facilitando o trabalho de profissionais do direito.",
-      "challenge": "Criar uma plataforma intuitiva que simplificasse a gestão complexa de documentos jurídicos mantendo segurança e conformidade.",
-      "solution": "Design centrado no usuário com foco em usabilidade, organização clara de documentos e fluxos de trabalho eficientes.",
-      "impact": [
-        "Simplificação da gestão de documentos",
-        "Aumento da produtividade dos profissionais",
-        "Melhor organização e rastreabilidade"
-      ],
-      "features": [
-        "Gestão centralizada de documentos",
-        "Busca avançada",
-        "Controle de versões",
-        "Compartilhamento seguro"
-      ],
-      "skills": [
-        "1.3",
         "2.1",
-        "4.5"
+        "2.3",
+        "3.2",
+        "4.7"
       ],
       "keywords": [
-        "Legal Tech",
-        "Document Management",
+        "Pesquisa de Usuário e Discovery",
+        "User Research",
+        "Product Discovery",
+        "Design de Interfaces de Plataformas Complexas",
         "UI Design",
-        "User Experience"
-      ]
-    },
-    {
-      "id": "dpsp_ecommerce",
-      "name": "E-commerce Grupo DPSP",
-      "company": "Grupo DPSP",
-      "type": "E-commerce/Retail",
-      "year": 2021,
-      "period": "Maio 2020 - Maio 2021",
-      "role": "UX/UI Designer",
-      "description": "Redesign do e-commerce do maior grupo farmacêutico da América Latina",
-      "fullDescription": "Projeto de redesign completo do portal de vendas do Grupo DPSP (Drogaria São Paulo e Drogaria Pacheco), modernizando a plataforma e melhorando a experiência do usuário.",
-      "challenge": "Modernizar a plataforma de e-commerce e melhorar a experiência do usuário, impactando diretamente as taxas de conversão e a satisfação dos clientes.",
-      "solution": "Pesquisa com usuários, mapeamento da jornada de compra, identificação de pontos de fricção e redesign completo da interface com foco em usabilidade.",
-      "impact": [
-        "Aumento da taxa de conversão em 25%",
-        "Melhoria na experiência de compra",
-        "Aumento da satisfação dos clientes",
-        "Otimização contínua baseada em dados"
-      ],
-      "features": [
-        "Navegação simplificada",
-        "Busca avançada",
-        "Carrinho de compras intuitivo",
-        "Checkout otimizado",
-        "Recomendações de produtos"
-      ],
-      "skills": [
-        "1.1",
-        "1.2",
-        "2.1",
-        "2.2"
-      ],
-      "keywords": [
-        "E-commerce",
-        "UX/UI Design",
-        "User Research",
-        "Conversion Optimization"
+        "Design de Interface",
+        "Prototipação",
+        "Prototype"
       ]
     },
     {
       "id": "dpsp_portal",
-      "name": "Portal de Serviços Grupo DPSP",
-      "company": "Grupo DPSP",
+      "name": "Portal da Saúde (Grupo DPSP)",
+      "company": "Grupo DPSP · Platform Builders",
       "type": "Health Tech",
-      "year": 2022,
-      "period": "Junho 2021 - Junho 2022",
+      "year": "2022",
+      "period": "Junho de 2021 a Junho de 2022",
       "role": "Lead Designer",
-      "description": "Portal de saúde digital com múltiplos serviços integrados",
-      "fullDescription": "Evolução do MVP do portal de serviços do Grupo DPSP para uma plataforma de saúde digital completa, integrando startups parceiras e oferecendo diversos serviços de saúde.",
-      "challenge": "Evoluir um MVP simples para uma plataforma robusta e completa, integrando múltiplos serviços de saúde e startups parceiras mantendo a usabilidade.",
-      "solution": "Estratégia de expansão de funcionalidades com gestão de equipe de designers, pesquisa e validação com usuários, e colaboração técnica com desenvolvedores.",
+      "description": "Plataforma digital de agendamento e gestão de serviços de saúde, criada para o Grupo DPSP durante a pandemia, que transformou o portal da rede em um canal estratégico nacional.",
+      "fullDescription": "Plataforma digital de agendamento e gestão de serviços de saúde, criada para o Grupo DPSP durante a pandemia, que transformou o portal da rede em um canal estratégico nacional.",
+      "challenge": "Com o surgimento da Covid-19, empresas de todo o mundo precisaram adaptar rapidamente seus processos para lidar com a nova realidade pandêmica. Nesse contexto, assumi como Lead Designer a condução do desenvolvimento do Portal de Saúde do Grupo DPSP, a maior rede de farmácias da América Latina. O projeto tinha uma ambição clara: lançar em tempo recorde um portal de agendamento online para os principais serviços oferecidos pela rede, desde testes de Covid e exames de sangue até aferição de pressão e vacinação.",
+      "solution": "O lançamento do MVP foi um sucesso imediato. A procura por cadastros e agendamentos cresceu de forma exponencial, mostrando a aderência do público ao novo formato. Diante disso, o grupo estruturou rapidamente um squad dedicado ao desenvolvimento contínuo da plataforma.",
       "impact": [
-        "Expansão bem-sucedida de funcionalidades",
-        "Integração de startups parceiras",
-        "Alta aceitação dos novos serviços",
-        "Plataforma escalável e robusta"
+        "295.000+ serviços comercializados.",
+        "R$ 7,5 milhões de faturamento no primeiro ano.",
+        "CSAT +25% e +40% de adoção digital.",
+        "8+ touchpoints de saúde consolidados em uma única plataforma."
       ],
       "features": [
-        "Agendamento de vacinas",
-        "Carteira de vacinação digital",
-        "Atendimento psicoterapêutico",
-        "Testes de COVID",
-        "Telemedicina"
+        "Agendamento de testes COVID, vacinas e telemedicina.",
+        "Carteira de vacinação digital.",
+        "Psicoterapia online.",
+        "Integração com startups parceiras de saúde."
       ],
       "skills": [
         "1.1",
@@ -356,10 +649,737 @@
         "4.8"
       ],
       "keywords": [
-        "Health Tech",
-        "Health Platform",
-        "Service Integration",
-        "User Research"
+        "Pesquisa de Usuário e Discovery",
+        "User Research",
+        "Product Discovery",
+        "Mapeamento de Jornada",
+        "User Journey Map",
+        "Jornada do Usuário",
+        "Design de Interfaces de Plataformas Complexas",
+        "UI Design"
+      ]
+    },
+    {
+      "id": "dpsp_ecommerce",
+      "name": "E-commerce Grupo DPSP",
+      "company": "Grupo DPSP · Platform Builders",
+      "type": "Retail Tech",
+      "year": "2021",
+      "period": "Maio de 2020 a Maio de 2021",
+      "role": "UX/UI Designer",
+      "description": "Projeto de redesign completo do portal de vendas do Grupo DPSP (Drogaria São Paulo e Drogaria Pacheco), modernizando a plataforma e melhorando a experiência do usuário.",
+      "fullDescription": "Consultoria B2B em transformação digital corporativa. Projeto de redesign completo do portal de vendas do Grupo DPSP (Drogaria São Paulo e Drogaria Pacheco), modernizando a plataforma e melhorando a experiência do usuário.",
+      "challenge": "Modernizar a plataforma de e-commerce e melhorar a experiência do usuário, impactando diretamente as taxas de conversão e a satisfação dos clientes.",
+      "solution": "Pesquisa com usuários, mapeamento da jornada de compra, identificação de pontos de fricção e redesign completo da interface com foco em usabilidade.",
+      "impact": [
+        "Aumento da taxa de conversão em 25%.",
+        "Aumento da taxa de conversão em 25% - Melhoria na experiência de compra - Aumento da satisfação dos clientes - Otimização contínua baseada em dados."
+      ],
+      "features": [
+        "Navegação simplificada.",
+        "Busca avançada.",
+        "Carrinho de compras intuitivo.",
+        "Checkout otimizado.",
+        "Recomendações de produtos."
+      ],
+      "skills": [
+        "1.1",
+        "1.2",
+        "2.1",
+        "2.2"
+      ],
+      "keywords": [
+        "E-commerce",
+        "CRO",
+        "Conversion Optimization",
+        "Drogaria",
+        "User Research",
+        "Pesquisa de Usuário e Discovery",
+        "Product Discovery",
+        "Mapeamento de Jornada"
+      ]
+    },
+    {
+      "id": "site_builders",
+      "name": "Site Institucional Platform Builders",
+      "company": "Platform Builders",
+      "type": "Corporativo B2B",
+      "year": "2023",
+      "period": "2023",
+      "role": "Product Designer",
+      "description": "Criação do novo site institucional para a Platform Builders, liderado por um time multidisciplinar com foco em refletir a cultura da empresa e apresentar seu portfólio de...",
+      "fullDescription": "Criação do novo site institucional para a Platform Builders, liderado por um time multidisciplinar com foco em refletir a cultura da empresa e apresentar seu portfólio de forma moderna e estratégica. A iniciativa resultou em um portal inovador, com design responsivo, integração tecnológica avançada e crescimento expressivo de acessos logo após o lançamento.",
+      "challenge": "Como é comum em uma empresa de desenvolvimento de software, o time de designers e desenvolvedores da Platform Builders concentrava todo o seu esforço e talento nos projetos dos seus clientes, não priorizando a seu próprio material de comunicação e site institucional. Como Lead Designer, recebi a missão de liderar o time multidisciplinar que ficaria responsável por desenvolver um site definitivo que deveria refletir a cultura e personalidade da empresa, bem como transmitir de forma criativa todo o seu portifolio de serviços para o mercado corporativo.",
+      "solution": "Primeiramente foi realizado uma dinâmica interna para definir os objetivos tangíveis que o novo portal deveria alcançar, para isso foram realizadas diversas reuniões com o setor estratégico da empresa, sócios, C-Levels, heads de todas as business units e colaboradores chave. Com base neste levantamento consegui, pela primeira vez na história da empresa, realizar o mapeamento de todas as áreas, seus objetivos, suas ofertas e metodologia de trabalho que serviu como base para a definição das áreas, estratégia e conteúdo do site.",
+      "impact": [
+        "+120% de acessos no primeiro mês após o lançamento.",
+        "Design system com tokens do Figma refletidos direto no código.",
+        "Projeto entregue em menos de 4 meses."
+      ],
+      "features": [
+        "Design system com Atomic Design e tokens programáticos.",
+        "Taxonomia e biblioteca de componentes otimizadas no Figma.",
+        "Portal institucional responsivo com diretrizes de marca."
+      ],
+      "skills": [
+        "2.1",
+        "2.2",
+        "2.3",
+        "2.4",
+        "4.1",
+        "4.3",
+        "5.4"
+      ],
+      "keywords": [
+        "Design de Interfaces de Plataformas Complexas",
+        "UI Design",
+        "Design de Interface",
+        "Design de Landing Pages e Foco em Conversão",
+        "Landing Page",
+        "Design de Conversão",
+        "Prototipação",
+        "Prototype"
+      ]
+    },
+    {
+      "id": "rocketarts_saas",
+      "name": "Plataforma de Assinatura de Conteúdo (RocketArts)",
+      "company": "RocketArts (startup própria)",
+      "type": "Venture Building",
+      "year": "2021",
+      "period": "Janeiro de 2019 a Dezembro de 2022",
+      "role": "Founder & Product Designer",
+      "description": "Startup de assinatura de conteúdo digital para profissionais liberais (Médicos/Dentistas).",
+      "fullDescription": "Startup própria fundada por Angelo. ⚠️ Conflito pendente: duração real (3 ou 4 anos?) - ver 00_Conflitos Pendentes item 3. Startup de assinatura de conteúdo digital para profissionais liberais (Médicos/Dentistas). Motor proprietário usando IA para gerar pacotes de posts personalizados em massa (inserção dinâmica de dados do cliente).",
+      "challenge": "Validar uma tese de negócio: profissionais liberais precisam de conteúdo digital recorrente para marketing, mas não têm tempo/especialização para produzi-lo.",
+      "solution": "Plataforma SaaS B2B com motor de automação proprietário. Insights de pesquisa com usuários e stakeholders, prototipagem de soluções, desenvolvimento de backlog baseado em discovery contínuo, monitoramento de métricas de sucesso.",
+      "impact": [
+        "Mais de 1.000 assinantes em todo o Brasil.",
+        "Mais de 1.000 assinantes em todo o Brasil - Automação e IA para geração de conteúdo personalizado - Validação de modelo de assinatura recorrente - Design Thinking com usuários e stakeholders."
+      ],
+      "features": [
+        "Motor de automação proprietário (IA).",
+        "Inserção dinâmica de dados do cliente.",
+        "Geração de pacotes semanais de posts.",
+        "Modelo de assinatura recorrente.",
+        "Personalização de marca por cliente."
+      ],
+      "skills": [
+        "6.1"
+      ],
+      "keywords": [
+        "SaaS",
+        "Subscription Model",
+        "AI",
+        "Automation",
+        "Content Generation",
+        "Startup",
+        "Pesquisa Aumentada por IA",
+        "IA"
+      ]
+    },
+    {
+      "id": "premio_impactos",
+      "name": "Prêmio Impactos Positivos",
+      "company": "Impactos Positivos · Builders Venture Studio",
+      "type": "Social & Impacto",
+      "year": "2024",
+      "period": "Julho a Novembro de 2024",
+      "role": "Product Designer",
+      "description": "Plataforma digital de votação criada para o Prêmio Impactos Positivos, capaz de gerenciar milhões de votos com segurança antifraude e alta escalabilidade, promovendo o...",
+      "fullDescription": "Plataforma digital de votação criada para o Prêmio Impactos Positivos, capaz de gerenciar milhões de votos com segurança antifraude e alta escalabilidade, promovendo o empreendedorismo social em todo o Brasil. O Prêmio Impactos Positivos é a maior iniciativa de fomento ao empreendedorismo social no Brasil. O ponto alto do programa é a eleição das principais iniciativas e projetos sociais atuantes no país. Para isso, é realizada anualmente uma votação nacional, com o cadastro de centenas de iniciativas e milhares de votos em um curto período de tempo.",
+      "challenge": "Durante o processo, surgiram diversos desafios que precisaram ser solucionados em tempo real: - Usuários utilizando e-mails com \"+\" (ex: joao+01@gmail.com) para criar múltiplos cadastros. - Atualizações rápidas da página para tentar votar antes do sistema ativar a trava de validação. - Uso de CPFs falsos e e-mails temporários para criar contas e votar repetidamente.",
+      "solution": "Fui responsável pela idealização da plataforma de votação do prêmio. Os requisitos eram desafiadores: a plataforma deveria suportar até 500 inscrições, lidar com picos de acesso de mais de 1 milhão de votos por etapa, e possuir mecanismos sólidos de auditoria e arquitetura antifraude. Foram três meses de trabalho intenso, em que realizei o levantamento completo das regras do concurso e defini todos os fluxos para o cadastro e votação das iniciativas.",
+      "impact": [
+        "Mais de 700 iniciativas cadastradas com página personalizada.",
+        "Mais de 120 mil usuários registrados, vindos de 3 mil cidades do Brasil e do mundo.",
+        "3 milhões de votos contabilizados, a maior edição do prêmio.",
+        "Crescimento de 50% em votos em relação ao ano anterior."
+      ],
+      "features": [
+        "Cadastro e página personalizada por iniciativa, com slideshow e vídeo.",
+        "Votação nacional em etapas eliminatórias.",
+        "Painel antifraude com detecção de e-mails com + e scripts de automação.",
+        "Ranking em tempo real."
+      ],
+      "skills": [
+        "1.3",
+        "2.1",
+        "3.1",
+        "3.2",
+        "5.3"
+      ],
+      "keywords": [
+        "Arquitetura de Informação",
+        "Information Architecture",
+        "Taxonomia",
+        "Design de Interfaces de Plataformas Complexas",
+        "UI Design",
+        "Design de Interface",
+        "Desenvolvimento de Produto com AI-Code",
+        "AI-Code"
+      ]
+    },
+    {
+      "id": "addventure",
+      "name": "ADDVenture, Plataforma de Gestão do Portfólio",
+      "company": "Builders Venture Studio",
+      "type": "Venture Building",
+      "year": "2024",
+      "period": "2023 a 2025",
+      "role": "Product Designer",
+      "description": "Plataforma em AI-Code para gestão do portfólio de startups sob o guarda-chuva do Venture Studio (14 startups): framework de investimento, track record, timeline...",
+      "fullDescription": "Plataforma em AI-Code para gestão do portfólio de startups sob o guarda-chuva do Venture Studio (14 startups): framework de investimento, track record, timeline estratégica e report financeiro. Arquitetura desenhada no Whimsical em 4 zonas (Entrada, Venture, Corporativa, Aberta), com jornadas por persona (empreendedor, validador, líder corporativo, investidor) e roadmap beta de 12 semanas.",
+      "challenge": "",
+      "solution": "Arquitetura desenhada no Whimsical em 4 zonas (Entrada, Venture, Corporativa e Aberta), com jornadas por persona (empreendedor, validador, líder corporativo e investidor) e roadmap beta de 12 semanas.",
+      "impact": [
+        "Plataforma internaliza a gestão do portfólio de 14 startups do Venture Studio.",
+        "Arquitetura em 4 zonas (Entrada, Venture, Corporativa, Aberta) desenhada no Whimsical.",
+        "Roadmap beta de 12 semanas com priorização must, should e could have."
+      ],
+      "features": [
+        "Zonas: Entrada (mentoria, academy, hackathon, taste de hipóteses), Venture (growth, track record, whitelabel), Corporativa (inteligência de mercado, P&L, discovery CVB) e Aberta (aceleradores, benchmark, reports).",
+        "Módulos: Academy, Reports, Shark tank, Discovery CVB, Hackathon, Mentoria, Growth Hacking, Track Record, Inteligência de mercado, P&L, Whitelabel, Repositório de Benchmark.",
+        "Roadmap v. beta em 12 semanas (must/should/could have)."
+      ],
+      "skills": [
+        "2.1",
+        "2.3",
+        "3.1",
+        "3.2",
+        "4.3",
+        "6.3"
+      ],
+      "keywords": [
+        "Design de Interfaces de Plataformas Complexas",
+        "UI Design",
+        "Design de Interface",
+        "Prototipação",
+        "Prototype",
+        "Desenvolvimento de Produto com AI-Code",
+        "AI-Code",
+        "Lovable"
+      ]
+    },
+    {
+      "id": "nutrien_discovery",
+      "name": "Nutrien, Discovery Agro e Centros de Experiência",
+      "company": "Nutrien · Builders Venture Studio",
+      "type": "Agro",
+      "year": "2024",
+      "period": "2023 a 2025",
+      "role": "Product Designer",
+      "description": "Discovery completo das ofertas atuais da Nutrien + levantamento de novas ofertas para o mercado agro do Brasil, consolidado em um \"Cardápio de soluções\" com dezenas de...",
+      "fullDescription": "Discovery completo das ofertas atuais da Nutrien + levantamento de novas ofertas para o mercado agro do Brasil, consolidado em um \"Cardápio de soluções\" com dezenas de propostas de inovação. Trabalho conectado à estratégia dos Centros de Experiência (XPCenters): transformar a revenda agro de vendedora de insumos em provedora de soluções ampliadas, com canais integrados e experiência continuada do agricultor.",
+      "challenge": "",
+      "solution": "Fluxo de atendimento dos Centros de Experiência (recepção, identificação, razão da visita, recorrência) e papéis do espaço (café, conhecimento, coworking, salas de atendimento e treinamento). - Journey map \"de vendedor de insumos para soluções ampliadas\": ofertas customizadas, dados centralizados, carteiras desenhadas proativamente. - Mapas de temporalidade por cultura (soja, café, batata) para orientar oferta e atendimento no tempo da lavoura.",
+      "impact": [
+        "Ofertas atuais e novas soluções consolidadas em um Cardápio de soluções com dezenas de propostas.",
+        "Journey map do vendedor de insumos para soluções ampliadas.",
+        "3 experiências em AR (WebAR com Vuforia, QR code e cenas em Blender) com locuções em PT e EN."
+      ],
+      "features": [
+        "Fluxo de atendimento dos Centros de Experiência (recepção, identificação, razão da visita, recorrência) e papéis do espaço (café, conhecimento, coworking, salas de atendimento e treinamento).",
+        "Journey map \"de vendedor de insumos para soluções ampliadas\": ofertas customizadas, dados centralizados, carteiras desenhadas proativamente.",
+        "Mapas de temporalidade por cultura (soja, café, batata) para orientar oferta e atendimento no tempo da lavoura.",
+        "Experiências em AR para os Centros (projeto do Angelo): 3 experiências (Ar01 com WebAR via mywebar + Vuforia/Unity; Ar02 com QR code, assets de soja/fertilizante e cenas em Blender; Ar 03 com tags de produto/professor e ensaio de."
+      ],
+      "skills": [
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "2.1",
+        "3.2",
+        "4.4"
+      ],
+      "keywords": [
+        "Pesquisa de Usuário e Discovery",
+        "User Research",
+        "Product Discovery",
+        "Mapeamento de Jornada",
+        "User Journey Map",
+        "Jornada do Usuário",
+        "Arquitetura de Informação",
+        "Information Architecture"
+      ]
+    },
+    {
+      "id": "kraken_evolucao",
+      "name": "Kraken, Evolução da Plataforma",
+      "company": "Kraken · Builders Venture Studio",
+      "type": "Sport Tech",
+      "year": "2024",
+      "period": "2023 a 2025",
+      "role": "Product Designer",
+      "description": "Projeto de evolução da plataforma Kraken (competições de kart/pilotos), com roadmap de evolução do produto desenhado para viabilizar a captação de investimento.",
+      "fullDescription": "Projeto de evolução da plataforma Kraken (competições de kart/pilotos), com roadmap de evolução do produto desenhado para viabilizar a captação de investimento. A pesquisa mapeou: o que é a plataforma, perfil do desenvolvedor, modelo de operação e remuneração, categorias atendidas, concorrentes, crescimento do app e base de usuários.",
+      "challenge": "A dor central era a barreira de instalação do app, usado apenas no dia da competição, o que limitava o uso ao longo do ano.",
+      "solution": "A partir da pesquisa de mercado e com usuários, foi desenhada uma nova proposta de valor nos eixos Social, Gamificação e Ecossistema de produtos e serviços, além do roadmap de evolução do produto para viabilizar a captação.",
+      "impact": [
+        "Pesquisa mapeou 6.840 pilotos ativos na base da CBA.",
+        "Nova proposta de valor definida nos eixos Social, Gamificação e Ecossistema de produtos e serviços.",
+        "Roadmap de evolução desenhado para viabilizar a captação de investimento."
+      ],
+      "features": [
+        "Mercado: competições com categorias e federações, 6.840 pilotos ativos (CBA) e volume de dinheiro que circula no meio.",
+        "Nova proposta de valor com eixos de funcionalidades: Social, Gamificação, Ecossistema de produtos e serviços, além de negócios com grandes marcas (patrocínio).",
+        "Dor central: barreira de instalação do app, usado só no dia da competição; pesquisa com usuários para expandir o uso para o ano todo."
+      ],
+      "skills": [
+        "1.1",
+        "1.2",
+        "1.3",
+        "3.2",
+        "4.4"
+      ],
+      "keywords": [
+        "Pesquisa de Usuário e Discovery",
+        "User Research",
+        "Product Discovery",
+        "Mapeamento de Jornada",
+        "User Journey Map",
+        "Jornada do Usuário",
+        "Arquitetura de Informação",
+        "Information Architecture"
+      ]
+    },
+    {
+      "id": "jca_wemobi",
+      "name": "JCA wemobi, Plataforma de Venda de Passagens",
+      "company": "JCA wemobi · Builders Venture Studio",
+      "type": "Mobilidade",
+      "year": "2024",
+      "period": "2024",
+      "role": "Product Designer",
+      "description": "Design da nova plataforma de venda de passagens da JCA (marca digital wemobi), com funcionalidades inovadoras mapeadas para aumento de receita.",
+      "fullDescription": "Design da nova plataforma de venda de passagens da JCA (marca digital wemobi), com funcionalidades inovadoras mapeadas para aumento de receita. Base de pesquisa: \"Pesquisa de Leads 2024\" da Gerência de Clientes (MKT), com jornada do usuário no site, perfil dos leads e sugestões de melhoria.",
+      "challenge": "",
+      "solution": "Jornada do usuário no site wemobi e campo aberto de sugestões de melhoria. - Perfil dos leads: 94% concentrados nos estados onde o grupo atua; público mais laboral e menos acadêmico; 58% solteiros e namorados; renda familiar de até R$ 3.000 em 38% dos entrevistados. - Aprendizados e oportunidades consolidados para orientar as funcionalidades de aumento de receita da nova plataforma.",
+      "impact": [
+        "94% dos leads concentrados nos estados onde o grupo atua.",
+        "38% dos entrevistados com renda familiar de até R$ 3.000.",
+        "Perfil de leads mapeado para orientar as funcionalidades de aumento de receita."
+      ],
+      "features": [
+        "Jornada do usuário no site wemobi e campo aberto de sugestões de melhoria.",
+        "Perfil dos leads: 94% concentrados nos estados onde o grupo atua; público mais laboral e menos acadêmico; 58% solteiros e namorados; renda familiar de até R$ 3.000 em 38% dos entrevistados.",
+        "Aprendizados e oportunidades consolidados para orientar as funcionalidades de aumento de receita da nova plataforma."
+      ],
+      "skills": [
+        "1.1",
+        "1.2",
+        "1.4",
+        "2.1",
+        "3.2"
+      ],
+      "keywords": [
+        "Pesquisa de Usuário e Discovery",
+        "User Research",
+        "Product Discovery",
+        "Mapeamento de Jornada",
+        "User Journey Map",
+        "Jornada do Usuário",
+        "Análise de UX e Síntese de Dados",
+        "Análise de Dados"
+      ]
+    },
+    {
+      "id": "vivo_inovathon",
+      "name": "Vivo Inovathon (Hackathon)",
+      "company": "Vivo · Builders Venture Studio",
+      "type": "Venture Building",
+      "year": "2024",
+      "period": "2023 a 2025",
+      "role": "Product Designer",
+      "description": "Criação e produção do hackathon da Vivo (Vivo Inovathon): metodologia do funil (inscrição, corte, kick off, mentorias, avaliação, premiação), critérios de avaliação e...",
+      "fullDescription": "Criação e produção do hackathon da Vivo (Vivo Inovathon): metodologia do funil (inscrição, corte, kick off, mentorias, avaliação, premiação), critérios de avaliação e roadmap de execução.",
+      "challenge": "",
+      "solution": "Funil: inscrição com forms e variáveis de seleção, corte de 150 para 64, kick off de metodologia, mentorias com acompanhamento de agenda, avaliação da metodologia e dos protótipos, premiação. - Critérios: originalidade e inovação, participação do time, funcionalidade, usabilidade e UX, adesão aos requisitos, qualidade técnica, impacto na cadeia, apresentação e comunicação, criatividade e design, viabilidade financeira e técnica. - Roadmap: inscrição 30 AGO a 05 SET, avaliação da metodologia 02 a 06 OUT, avaliação dos protótipos 23 a 27 OUT.",
+      "impact": [
+        "Funil com corte de 150 para 64 participantes.",
+        "Critérios de avaliação definidos em 10 dimensões (originalidade, usabilidade, viabilidade técnica e financeira, entre outras).",
+        "Roadmap de execução com inscrições em agosto e setembro e avaliações em outubro."
+      ],
+      "features": [
+        "Funil: inscrição com forms e variáveis de seleção, corte de 150 para 64, kick off de metodologia, mentorias com acompanhamento de agenda, avaliação da metodologia e dos protótipos, premiação.",
+        "Critérios: originalidade e inovação, participação do time, funcionalidade, usabilidade e UX, adesão aos requisitos, qualidade técnica, impacto na cadeia, apresentação e comunicação, criatividade e design, viabilidade financeira e.",
+        "Roadmap: inscrição 30 AGO a 05 SET, avaliação da metodologia 02 a 06 OUT, avaliação dos protótipos 23 a 27 OUT."
+      ],
+      "skills": [
+        "3.2",
+        "4.1",
+        "4.4",
+        "4.7"
+      ],
+      "keywords": [
+        "Concepção de Produto",
+        "Product Conception",
+        "Liderança de Design e Gestão de Pessoas",
+        "Lead Designer",
+        "Design Lead",
+        "Estratégia de Produto e Definição de PRD",
+        "Estratégia de Produto",
+        "Product Strategy"
+      ]
+    },
+    {
+      "id": "arena_carbono_360",
+      "name": "Arena Carbono 360",
+      "company": "Builders Venture Studio",
+      "type": "Venture Building",
+      "year": "2024",
+      "period": "2023 a 2025",
+      "role": "Product Designer",
+      "description": "Projeto de lançamento de startup voltada à negociação de crédito de carbono (Arena Carbono 360 / Arena Carbon 360).",
+      "fullDescription": "Projeto de lançamento de startup voltada à negociação de crédito de carbono (Arena Carbono 360 / Arena Carbon 360). Tese em 12 slides: atenção para reflorestamento, lei e incentivos, impactos da regulamentação, operação de microcrédito de carbono na ponta, potencial de internacionalização e base de referências.",
+      "challenge": "",
+      "solution": "Estruturação do lançamento da startup com definição do North Star (ecossistema circular de exploração financeira da cadeia do carbono) e das frentes de comercialização, desenvolvimento de projetos, monitoramento e verificação.",
+      "impact": [
+        "3,38 milhões de créditos de carbono no mercado voluntário em 2023 no agro.",
+        "Demanda brasileira projetada em 7 milhões de tCO2eq até 2030 e mercado de R$ 120 bilhões.",
+        "539 empresas no GHG Protocol mapeadas como base de prospecção."
+      ],
+      "features": [
+        "Mercado: 3,38 milhões de créditos emitidos no voluntário em 2023 (agro); demanda brasileira pode chegar a 7 milhões de tCO2eq em 2030; regulamentação pode movimentar R$ 120 bilhões até 2030; Brasil com 15% do potencial global de c.",
+        "North Star: ecossistema circular de exploração financeira da cadeia do carbono (mapeamento, modelagem, gestão de projetos, auditoria digital, rastreamento com blockchain, marketplaces, registro e emissão, crowdfunding).",
+        "Frentes: comercialização, desenvolvimento de projetos, monitoramento, verificação e certificação, com embaixadores, empresas, venture leaders e fornecedores."
+      ],
+      "skills": [
+        "1.1",
+        "3.1",
+        "3.2",
+        "4.4"
+      ],
+      "keywords": [
+        "Pesquisa de Usuário e Discovery",
+        "User Research",
+        "Product Discovery",
+        "Desenvolvimento de Produto com AI-Code",
+        "AI-Code",
+        "Lovable",
+        "Concepção de Produto",
+        "Product Conception"
+      ]
+    },
+    {
+      "id": "cadernetapp",
+      "name": "Cardenetapp (Digital Ledger)",
+      "company": "Venture Innovation Studio · Builders",
+      "type": "Fintech",
+      "year": "2024",
+      "period": "2023 a 2025",
+      "role": "Product Designer",
+      "description": "Programa de microcrédito que digitaliza o \"caderno de fiado\" das mercearias de bairro: plataforma de gestão do livro-caixa digital, análise de perfil de crédito e...",
+      "fullDescription": "Programa de microcrédito que digitaliza o \"caderno de fiado\" das mercearias de bairro: plataforma de gestão do livro-caixa digital, análise de perfil de crédito e distribuição de microcrédito para comércios de proximidade. Deck de 14 slides (público C/D, mercearias, proposta de valor, operação de microcrédito, internacionalização).",
+      "challenge": "",
+      "solution": "Plataforma de gestão do livro-caixa digital + análise de perfil de crédito + distribuição de microcrédito, integrada a Pix e WhatsApp. Para comerciantes: jornadas gamificadas, score de saúde de crédito da loja, análise de perfil do consumidor, controle de prazos e cobrança automatizada via WhatsApp. Para clientes: controle de compras e dívidas, pagamento via Pix, renegociação e parcelamento por WhatsApp, score que libera mais crédito, alerta de crédito pré-aprovado.",
+      "impact": [
+        "Mercado endereçável de 140 milhões de pessoas das classes C e D.",
+        "416 mil mini-mercados mapeados como público potencial.",
+        "Livro-caixa digital com Pix e WhatsApp no lugar do caderno de fiado."
+      ],
+      "features": [
+        "83% das famílias brasileiras nas classes C/D (renda até R$ 6.800): cerca de 140 milhões de pessoas.",
+        "35% do volume do varejo passa pelas mercearias de bairro.",
+        "416 mil mini-mercados em operação no Brasil.",
+        "13,6% de crescimento do segmento em 2020-2021.",
+        "33,3% do gasto médio das famílias da classe C vai para alimentação."
+      ],
+      "skills": [
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "2.1",
+        "3.2",
+        "4.4"
+      ],
+      "keywords": [
+        "Pesquisa de Usuário e Discovery",
+        "User Research",
+        "Product Discovery",
+        "Mapeamento de Jornada",
+        "User Journey Map",
+        "Jornada do Usuário",
+        "Arquitetura de Informação",
+        "Information Architecture"
+      ]
+    },
+    {
+      "id": "discovery_playbook",
+      "name": "Discovery Playbook Creator",
+      "company": "Venture Innovation Studio",
+      "type": "Venture Building",
+      "year": "2025",
+      "period": "2025",
+      "role": "Product Designer",
+      "description": "Plataforma de criação e gerenciamento dos templates do playbook de ações do time de discovery da Venture Innovation Studio.",
+      "fullDescription": "Plataforma de criação e gerenciamento dos templates do playbook de ações do time de discovery da Venture Innovation Studio.",
+      "challenge": "Eu tinha o objetivo de criar um recurso do sistema para criação de templates do playbook de ações do time de discovery da Venture Innovation Studio. A ideia era configurar uma cadeia de ações separadas por 4 níveis e seus diferentes subníveis. A princípio não parecia ser um grande desafio, a lógica estava clara, cada grupo de ações eram categorizadas em sub-módulos, os quais eram agrupados em módulos.",
+      "solution": "",
+      "impact": [],
+      "features": [
+        "Cadeia de ações configurável em 4 níveis e subníveis.",
+        "Criação e gerenciamento de templates do playbook de discovery."
+      ],
+      "skills": [
+        "1.3",
+        "3.2",
+        "4.3",
+        "4.4"
+      ],
+      "keywords": [
+        "Arquitetura de Informação",
+        "Information Architecture",
+        "Taxonomia",
+        "Concepção de Produto",
+        "Product Conception",
+        "Gestão de Processos e Design Ops",
+        "Design Ops",
+        "Gestão de Processos"
+      ]
+    },
+    {
+      "id": "meta_smile",
+      "name": "Funil de Vendas para Clínicas Odontológicas",
+      "company": "Meta Smile",
+      "type": "Health Tech",
+      "year": "2025",
+      "period": "2025",
+      "role": "Product Designer",
+      "description": "Criação de um módulo de CRM nativo para transformar a gestão comercial de clínicas, movendo de um processo reativo para um fluxo proativo e orientado a dados.",
+      "fullDescription": "Criação de um módulo de CRM nativo para transformar a gestão comercial de clínicas, movendo de um processo reativo para um fluxo proativo e orientado a dados.",
+      "challenge": "Clínicas odontológicas, mesmo com uma base de pacientes sólida, frequentemente operam sua área comercial de forma reativa e desestruturada. Leads de marketing se perdem por falta de acompanhamento, e a base de pacientes inativos representa um 'valor oculto' inexplorado. A ausência de uma ferramenta integrada para gerenciar leads e medir o desempenho impedia um crescimento previsível e dificultava a tomada de decisões estratégicas.",
+      "solution": "O foco do design para a Fase 1 foi entregar o essencial para a operação começar a rodar em apenas 8 semanas. Concentrei meus esforços em quatro pilares que, juntos, formam a base de um processo comercial sólido.",
+      "impact": [
+        "Base para o Futuro: A entrega de um MVP focado e funcional em 8 semanas permitiu obter feedback real de uso, informando e validando o design das fases subsequentes, que incluem automações, métricas avançadas e maior personalização.",
+        "O design da Fase 1 do CRM Meta Smile estabeleceu uma fundação técnica e operacional sólida, permitindo que as clínicas organizassem seu processo comercial de forma imediata."
+      ],
+      "features": [
+        "Funil de vendas em Kanban com cards arrastáveis.",
+        "Painel de detalhes do lead com histórico de interações.",
+        "Gestão de leads de marketing e reativação de pacientes inativos.",
+        "Módulo de CRM nativo integrado à operação da clínica."
+      ],
+      "skills": [
+        "1.1",
+        "2.1",
+        "2.3",
+        "3.2",
+        "4.4"
+      ],
+      "keywords": [
+        "Pesquisa de Usuário e Discovery",
+        "User Research",
+        "Product Discovery",
+        "Design de Interfaces de Plataformas Complexas",
+        "UI Design",
+        "Design de Interface",
+        "Prototipação",
+        "Prototype"
+      ]
+    },
+    {
+      "id": "vale_do_ouro",
+      "name": "Gestão de Obras (Vale do Ouro)",
+      "company": "Vale do Ouro",
+      "type": "Construção",
+      "year": "2025",
+      "period": "2025",
+      "role": "Product Designer",
+      "description": "Criação de uma plataforma integrada (web e mobile) para gestão de obras de saneamento em tempo real, substituindo processos manuais por um fluxo digital e visual.",
+      "fullDescription": "Criação de uma plataforma integrada (web e mobile) para gestão de obras de saneamento em tempo real, substituindo processos manuais por um fluxo digital e visual.",
+      "challenge": "A gestão de obras de saneamento da Vale do Ouro era um quebra-cabeça complexo e manual. O processo dependia de uma colcha de retalhos de ferramentas desconectadas: planilhas Excel com macros em VBA, desenhos em AutoCAD e Notas de Serviço (NSs) impressas em papel, distribuídas fisicamente para as equipes. Essa abordagem fragmentada resultava em uma total falta de visibilidade em tempo real, comunicação ineficiente entre o campo e o escritório, e um alto risco de erros de execução que só eram detectados tardiamente.",
+      "solution": "Meu trabalho foi traduzir os requisitos operacionais complexos em interfaces claras e funcionais, focando na usabilidade para perfis de usuários muito distintos, desde o engenheiro no escritório até o encarregado da equipe na obra.",
+      "impact": [
+        "Visibilidade em Tempo Real: O 'Mapa Iluminado' passou a refletir instantaneamente as atualizações feitas em campo, dando aos gestores uma visão precisa e atualizada do progresso da obra.",
+        "Digitalização e Eficiência: O projeto eliminou a dependência de planilhas e PDFs impressos. A automação do processamento de dados de campo reduziu drasticamente o tempo gasto em tarefas manuais.",
+        "Melhora na Qualidade e Comunicação: O fluxo de inspeção digital permitiu a detecção e correção proativa de desvios de qualidade, enquanto o reporte de problemas centralizou a comunicação, tornando-a rastreável e eficiente."
+      ],
+      "features": [
+        "Mapeamento dos fluxos de trabalho em campo.",
+        "Interface web com o mapa iluminado da obra.",
+        "Aplicativo mobile para o dia a dia em campo."
+      ],
+      "skills": [
+        "1.1",
+        "1.2",
+        "2.1",
+        "3.2"
+      ],
+      "keywords": [
+        "Pesquisa de Usuário e Discovery",
+        "User Research",
+        "Product Discovery",
+        "Mapeamento de Jornada",
+        "User Journey Map",
+        "Jornada do Usuário",
+        "Design de Interfaces de Plataformas Complexas",
+        "UI Design"
+      ]
+    },
+    {
+      "id": "observatorio_comercio_maranhao",
+      "name": "Observatório do Comércio do Maranhão",
+      "company": "Associação Comercial do Maranhão (ACM)",
+      "type": "Governo & Indústria",
+      "year": "2025",
+      "period": "2025",
+      "role": "Product Designer & Idealizador",
+      "description": "O Observatório do Comércio do Maranhão é uma plataforma de inteligência de dados e conhecimento que possibilita o mapeamento, análise e disseminação de informações...",
+      "fullDescription": "O comércio é uma das principais atividades econômicas do Maranhão, responsável por 19,2% do PIB estadual e empregando mais de 217 mil empresas ativas (sendo 85%+ MEI e micro/pequenas empresas). Apesar dessa relevância, o estado sofre com a ausência de dados unificados e aprofundados sobre o setor comercial, dificultando a formulação de políticas públicas e o planejamento estratégico. O projeto surge da necessidade de consolidar o conhecimento sobre o comércio local maranhense, fornecendo dados precisos e acessíveis para embasar ações estratégicas que promovam o desenvolvimento econômico e social da região. --- O Observatório do Comércio do Maranhão é uma plataforma de inteligência de dados e conhecimento que possibilita o mapeamento, análise e disseminação de informações estratégicas sobre a atividade comercial do estado.",
+      "challenge": "ODS 8: Promover o crescimento econômico sustentado, inclusivo e sustentável, emprego pleno e produtivo e trabalho decente para todos ---.",
+      "solution": "Tipo de Pesquisa Pesquisa aplicada com abordagem que combina métodos quantitativos e qualitativos. Polos Comerciais Mapeados (Grande São Luís) - Polo: Município, Característica - Anjo da Guarda: São Luís, Concentração comercial regional - Centro: São Luís, Polo comercial histórico - Cohatrac: São Luís, Grande concentração de comércio popular - Cidade Operária: São Luís, Comércio de bairro relevante - Maiobão: Paço do Lumiar, Polo comercial da região metropolitana. Fases do Projeto - Fase: Etapa, Técnica - Diagnóstico: Delimitação dos polos comerciais, Mapeamento virtual via Google Street View - Identificação de perfil de empreendedores: Questionários semiestruturados presenciais - Análise: Análise quantitativa, SPSS, Excel ou R, padrões, tendências e relações - Análise qualitativa: Atlas.ti v23, análise de conteúdo - Consolidação: Integração de dados quanti e quali - Plataforma: Desenvolvimento BI, Apache Superset, dashboards interativos - Requisitos: Planejamento, definição, projeto, dev, testes, implantação, manutenção, documentação ---.",
+      "impact": [
+        "Diagnóstico completo dos polos comerciais da Grande São Luís.",
+        "Perfil detalhado de empreendedores, comerciantes e empresas.",
+        "Rede de parcerias com órgãos estratégicos do estado.",
+        "Plataforma de inteligência de dados com dashboards interativos e gráficos dinâmicos.",
+        "Publicações em periódicos e eventos nacionais/internacionais.",
+        "Subsídio para políticas públicas voltadas ao comércio maranhense."
+      ],
+      "features": [
+        "Mapear os principais centros de comércio nas regiões metropolitanas, localização, tipos de negócios, concentração de atividades econômicas e infraestrutura.",
+        "Integrar órgãos e entidades relacionados ao desenvolvimento comercial (ACM, Fecomércio-MA, CDL-MA, Sebrae-MA, AJE, Prefeituras, Governo do Estado).",
+        "Levantar dados sobre perfil de empreendedores, comerciantes, empresas, produtos, serviços e indicadores socioeconômicos.",
+        "Desenvolver plataforma de inteligência de dados com dashboards interativos e gráficos dinâmicos."
+      ],
+      "skills": [
+        "1.1",
+        "1.4",
+        "1.5",
+        "4.4",
+        "6.1",
+        "6.2"
+      ],
+      "keywords": [
+        "Pesquisa",
+        "Mapeamento Comercial",
+        "BI",
+        "Apache Superset",
+        "Políticas Públicas",
+        "Plano Maranhão 2050",
+        "ODS",
+        "Métodos Mistos"
+      ]
+    },
+    {
+      "id": "primo_investimentos",
+      "name": "Plataforma de Gestão de Investimentos",
+      "company": "Primo Investment Fund",
+      "type": "Fintech",
+      "year": "2025",
+      "period": "2025",
+      "role": "Product Designer",
+      "description": "Desenvolvimento de uma plataforma web para digitalizar e otimizar o fluxo de aprovação de propostas de investimento, trazendo eficiência, transparência e auditoria para o...",
+      "fullDescription": "Desenvolvimento de uma plataforma web para digitalizar e otimizar o fluxo de aprovação de propostas de investimento, trazendo eficiência, transparência e auditoria para o processo.",
+      "challenge": "A Primo Investment Fund, uma gestora de fundos de investimento, enfrentava um grande desafio operacional: todo o seu processo de criação, avaliação e aprovação de propostas de investimento era manual e descentralizado. A falta de um sistema unificado resultava em inconsistências, dificultava a auditoria e tornava a medição de performance dos analistas uma tarefa imprecisa. O controle dependia de reuniões e registros manuais, criando um gargalo que impedia a escalabilidade das operações.",
+      "solution": "O projeto foi estruturado em sprints, e minha principal responsabilidade se concentrou na fase de UX/UI Design e Prototipagem. Meu processo foi focado em traduzir os complexos requisitos de negócio em uma experiência de usuário clara e eficiente.",
+      "impact": [
+        "Aceleração do Desenvolvimento: A entrega de um protótipo navegável e de um style guide completo no prazo de 2 semanas permitiu que a equipe de desenvolvimento iniciasse o MVP Core com clareza, otimizando o cronograma de 15 semanas.",
+        "O resultado foi uma plataforma web coesa e intuitiva que digitalizou 100% do fluxo manual de aprovação de propostas.",
+        "📸 Carrossel com 6 imagens - Eficiência Operacional: A plataforma eliminou a necessidade de controles manuais, centralizando a comunicação e o registro de decisões em um único lugar."
+      ],
+      "features": [
+        "Imersão e mapeamento da jornada do investidor.",
+        "Wireframing e prototipagem das telas.",
+        "UI design e consistência visual da plataforma."
+      ],
+      "skills": [
+        "1.1",
+        "1.2",
+        "2.1",
+        "2.3",
+        "3.2"
+      ],
+      "keywords": [
+        "Pesquisa de Usuário e Discovery",
+        "User Research",
+        "Product Discovery",
+        "Mapeamento de Jornada",
+        "User Journey Map",
+        "Jornada do Usuário",
+        "Design de Interfaces de Plataformas Complexas",
+        "UI Design"
+      ]
+    },
+    {
+      "id": "amendoeira",
+      "name": "Caso Amendoeira (Restaurante)",
+      "company": "Restaurante Amendoeira",
+      "type": "Varejo Físico",
+      "year": "2025",
+      "period": "2025",
+      "role": "Product Designer",
+      "description": "Diagnóstico de comportamento do consumidor para um restaurante tradicional, utilizando UX Research e IA para gerar insights que guiaram o reposicionamento da marca.",
+      "fullDescription": "Diagnóstico de comportamento do consumidor para um restaurante tradicional, utilizando UX Research e IA para gerar insights que guiaram o reposicionamento da marca. Nem todo projeto começa com uma ideia grandiosa. Às vezes, ele nasce de uma pergunta simples: \"Por que o movimento do restaurante mudou?\". Foi assim que iniciei essa jornada de descoberta no Amendoeira, um tradicional restaurante de São Luís no Maranhão.",
+      "challenge": "Nem todo projeto começa com uma ideia grandiosa. Às vezes, ele nasce de uma pergunta simples: \"Por que o movimento do restaurante mudou?\". Foi assim que iniciei essa jornada de descoberta no Amendoeira, um tradicional restaurante de São Luís no Maranhão.",
+      "solution": "Nem todo projeto começa com uma ideia grandiosa. Às vezes, ele nasce de uma pergunta simples: \"Por que o movimento do restaurante mudou?\". Foi assim que iniciei essa jornada de descoberta no Amendoeira, um tradicional restaurante de São Luís no Maranhão.",
+      "impact": [
+        "51 respostas na pesquisa online com não-clientes.",
+        "Etnografia em campo combinada com teste de guerrilha e entrevistas rápidas.",
+        "IA cruzou os dados e revelou o reposicionamento: socialização e pizza, não refeição formal."
+      ],
+      "features": [
+        "Etnografia com observação de campo.",
+        "Teste de guerrilha com clientes e garçons.",
+        "Pesquisa online com 51 não-clientes.",
+        "Análise cruzada dos dados com apoio de IA."
+      ],
+      "skills": [
+        "1.1",
+        "1.4",
+        "6.1"
+      ],
+      "keywords": [
+        "Pesquisa de Usuário e Discovery",
+        "User Research",
+        "Product Discovery",
+        "Análise de UX e Síntese de Dados",
+        "Análise de Dados",
+        "Data Analysis",
+        "Pesquisa Aumentada por IA",
+        "IA"
+      ]
+    },
+    {
+      "id": "fiema",
+      "name": "Nova interface do portal da FIEMA",
+      "company": "FIEMA (Federação das Indústrias do Maranhão)",
+      "type": "Governo & Indústria",
+      "year": "2024",
+      "period": "2024",
+      "role": "Product Designer",
+      "description": "Criação de um novo portal institucional para a FIEMA, integrando visualmente suas três entidades (SENAI, SESI e IEL) em uma plataforma moderna, padronizada e responsiva...",
+      "fullDescription": "Criação de um novo portal institucional para a FIEMA, integrando visualmente suas três entidades (SENAI, SESI e IEL) em uma plataforma moderna, padronizada e responsiva, que fortalece sua presença digital e comunicação com a sociedade.",
+      "challenge": "A FIEMA é uma instituição com quase 100 anos de história, responsável por fomentar o desenvolvimento do setor industrial no estado do Maranhão. Sua estrutura organizacional é composta por três órgãos associados: o SENAI (ensino para a indústria), o SESI (instituição social) e o IEL (instituto de estágios e empregos). Essas entidades têm um papel tradicional e relevante no cenário econômico nacional.",
+      "solution": "O primeiro passo foi realizar um levantamento detalhado da estrutura organizacional da federação, entendendo suas instituições, departamentos e a relação entre essas entidades. Esse mapeamento foi essencial para compreender a hierarquia e o ecossistema da FIEMA, e serviu como base para toda a concepção do portal.",
+      "impact": [
+        "Portal unificado integrando SENAI, SESI e IEL em uma única experiência digital.",
+        "Estrutura padronizada com módulos reutilizáveis para cada setor.",
+        "Identidade visual da instituição traduzida para uma interface digital responsiva."
+      ],
+      "features": [
+        "Portal unificado para SENAI, SESI e IEL.",
+        "Módulos reutilizáveis por setor, com estrutura padronizada.",
+        "Identidade visual da instituição traduzida para interface digital responsiva."
+      ],
+      "skills": [
+        "1.1",
+        "1.3",
+        "2.1",
+        "4.4"
+      ],
+      "keywords": [
+        "Pesquisa de Usuário e Discovery",
+        "User Research",
+        "Product Discovery",
+        "Arquitetura de Informação",
+        "Information Architecture",
+        "Taxonomia",
+        "Design de Interfaces de Plataformas Complexas",
+        "UI Design"
       ]
     }
   ]

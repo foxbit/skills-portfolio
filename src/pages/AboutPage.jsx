@@ -20,7 +20,9 @@ export default function AboutPage() {
               <h1 className="text-5xl font-bold text-white mb-2 tracking-tight">{personalInfo.name}</h1>
               <p className="text-2xl text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-purple-400 font-semibold mb-6">{personalInfo.title}</p>
               <p className="text-xl text-zinc-300 mb-8 font-light">{personalInfo.headline}</p>
-              <p className="text-zinc-400 leading-relaxed mb-8 text-lg">{personalInfo.bio}</p>
+              {(personalInfo.bioParagraphs || [personalInfo.bio]).map((paragraph, idx) => (
+                <p key={idx} className="text-zinc-400 leading-relaxed mb-4 text-lg">{paragraph}</p>
+              ))}
 
               {/* Contact Info */}
               <div className="flex flex-wrap gap-6">
@@ -74,6 +76,25 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
+
+      {/* Metrics Strip */}
+      {personalInfo.metrics && personalInfo.metrics.length > 0 && (
+        <section className="relative z-10 border-b border-zinc-800 bg-zinc-900/30 backdrop-blur-sm">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+            <div className="grid grid-cols-2 lg:grid-cols-4 gap-6">
+              {personalInfo.metrics.map((metric, idx) => (
+                <div key={idx} className="text-center lg:text-left">
+                  <div className="text-3xl md:text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-purple-400 mb-1">
+                    {metric.value}
+                  </div>
+                  <p className="text-zinc-200 font-semibold text-sm mb-1">{metric.label}</p>
+                  <p className="text-zinc-500 text-xs leading-relaxed">{metric.detail}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* Main Content */}
       <section className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
@@ -176,7 +197,7 @@ export default function AboutPage() {
                 </div>
 
                 <div>
-                  <h4 className="text-xs font-bold text-zinc-500 uppercase tracking-wider mb-3">Liderança</h4>
+                  <h4 className="text-xs font-bold text-zinc-500 uppercase tracking-wider mb-3">Estratégia & Especialidades</h4>
                   <div className="flex flex-wrap gap-2">
                     {personalInfo.skills.leadership.map((skill, idx) => (
                       <span key={idx} className="text-xs bg-orange-500/10 text-orange-300 border border-orange-500/20 px-2 py-1 rounded">

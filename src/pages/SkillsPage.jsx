@@ -7,6 +7,9 @@ export default function SkillsPage() {
   const [searchTerm, setSearchTerm] = useState('');
   const [filteredSkills, setFilteredSkills] = useState({});
 
+  const totalSkills = Object.values(skillsData.skills_by_chapter).reduce((acc, list) => acc + list.length, 0);
+  const totalChapters = Object.keys(skillsData.chapters).length;
+
   useEffect(() => {
     window.scrollTo(0, 0);
   }, []);
@@ -56,7 +59,7 @@ export default function SkillsPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <h1 className="text-4xl font-bold text-white mb-4">Minhas Habilidades</h1>
           <p className="text-lg text-zinc-400 max-w-2xl">
-            Explore as 29 habilidades desenvolvidas ao longo de minha carreira, organizadas em 6 áreas principais
+            Explore as {totalSkills} habilidades desenvolvidas ao longo de minha carreira, organizadas em {totalChapters} áreas principais
           </p>
         </div>
       </section>
@@ -168,11 +171,11 @@ export default function SkillsPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <div className="text-center">
-              <div className="text-4xl font-bold text-indigo-500 mb-2 glow-text">29</div>
+              <div className="text-4xl font-bold text-indigo-500 mb-2 glow-text">{totalSkills}</div>
               <p className="text-zinc-400">Habilidades Detalhadas</p>
             </div>
             <div className="text-center">
-              <div className="text-4xl font-bold text-purple-500 mb-2 glow-text">6</div>
+              <div className="text-4xl font-bold text-purple-500 mb-2 glow-text">{totalChapters}</div>
               <p className="text-zinc-400">Áreas de Expertise</p>
             </div>
             <div className="text-center">

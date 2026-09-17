@@ -18,6 +18,17 @@ const getAllSkillsText = () => {
   return text;
 };
 
+/**
+ * Verifica se `needle` ocorre em `haystack` respeitando fronteira de palavra.
+ * O sufixo plural opcional evita falsos negativos (ex: "stakeholder" x "stakeholders")
+ * e a fronteira evita falsos positivos (ex: "ai" dentro de "baixa").
+ */
+const containsTerm = (haystack, needle) => {
+  if (!needle) return false;
+  const escaped = needle.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  return new RegExp(`(^|[^a-zà-ÿ0-9])${escaped}s?(?=[^a-zà-ÿ0-9]|$)`, 'i').test(haystack);
+};
+
 // Extrai keywords da descrição da vaga
 const extractJobKeywords = (jobDescription) => {
   const keywords = [];
@@ -25,20 +36,35 @@ const extractJobKeywords = (jobDescription) => {
 
   // Procura por palavras-chave conhecidas
   const commonKeywords = [
-    'user research', 'pesquisa de usuário', 'usability testing', 'teste de usabilidade',
-    'figma', 'design system', 'sistema de design', 'ui design', 'ux design',
-    'product design', 'design de produto', 'leadership', 'liderança',
-    'agile', 'ágil', 'scrum', 'jira', 'design thinking', 'lean ux',
-    'wireframing', 'prototyping', 'prototipagem', 'journey mapping', 'mapeamento de jornada',
-    'information architecture', 'arquitetura de informação', 'ai', 'artificial intelligence',
-    'automation', 'automação', 'no-code', 'bubble', 'lovable',
-    'health tech', 'legal tech', 'edtech', 'retail tech', 'e-commerce',
-    'startup', 'team management', 'gestão de equipes', 'mentoring', 'mentoria',
-    'strategy', 'estratégia', 'roadmap', 'prd', 'requirements'
+    // Pesquisa e Discovery
+    'user research', 'pesquisa de usuário', 'pesquisa com usuários', 'usability testing', 'teste de usabilidade',
+    'product discovery', 'discovery', 'etnografia', 'ethnography', 'contextual inquiry', 'entrevistas',
+    'journey mapping', 'mapeamento de jornada', 'persona', 'personas', 'jobs to be done', 'jtbd', 'a/b testing', 'teste a/b',
+    // Design de Produto e UI
+    'figma', 'design system', 'design systems', 'sistema de design', 'ui design', 'ux design', 'ux writing',
+    'product design', 'design de produto', 'wireframing', 'prototyping', 'prototipagem', 'information architecture',
+    'arquitetura de informação', 'accessibility', 'acessibilidade', 'wcag', 'design ops', 'design tokens', 'storybook',
+    // Estratégia e Liderança
+    'leadership', 'liderança', 'team management', 'gestão de equipes', 'gestão de stakeholders', 'stakeholder',
+    'mentoring', 'mentoria', 'strategy', 'estratégia', 'roadmap', 'prd', 'requirements', 'okr', 'data-driven',
+    // Metodologias
+    'agile', 'ágil', 'scrum', 'kanban', 'jira', 'miro', 'maze', 'design thinking', 'lean ux', 'lean startup',
+    'design sprint', 'service design', 'double diamond', 'spec driven', 'spec-driven',
+    // Design Engineering e IA
+    'react', 'typescript', 'javascript', 'html', 'css', 'tailwind', 'front-end', 'frontend', 'component library',
+    'design engineering', 'design to code', 'ai', 'artificial intelligence', 'inteligência artificial', 'llm',
+    'claude', 'prompt engineering', 'agentic', 'agentic workflows', 'ai-augmented', 'automation', 'automação',
+    'ai-code', 'lovable', 'supabase', 'postgresql', 'sql', 'pgvector', 'rag', 'github', 'analytics',
+    // Setores e tipos de produto
+    'health tech', 'healthtech', 'legal tech', 'legaltech', 'edtech', 'retail tech', 'fintech', 'fintechs',
+    'govtech', 'e-commerce', 'ecommerce', 'saas', 'b2b', 'b2c', 'b2e', 'marketplace', 'mobilidade', 'agro',
+    'startup', 'venture studio', 'mvp', 'lgpd'
   ];
 
+  // Escapa e aplica fronteira de palavra para evitar falsos positivos
+  // (ex: "ai" casando dentro de "mais", "prd" dentro de outras palavras)
   commonKeywords.forEach(keyword => {
-    if (lowerDesc.includes(keyword)) {
+    if (containsTerm(lowerDesc, keyword)) {
       keywords.push(keyword);
     }
   });
@@ -59,11 +85,11 @@ const calculateCompatibilityScore = (jobKeywords) => {
     Object.entries(skillsData.skills_by_chapter).forEach(([chapterId, skills]) => {
       skills.forEach(skill => {
         const skillText = `${skill.id} ${skill.name}`.toLowerCase();
-        const keywordMatches = skill.keywords.some(kw => 
-          kw.toLowerCase().includes(keyword) || keyword.includes(kw.toLowerCase())
+        const keywordMatches = skill.keywords.some(kw =>
+          containsTerm(kw, keyword) || containsTerm(keyword, kw)
         );
 
-        if (skillText.includes(keyword) || keywordMatches) {
+        if (containsTerm(skillText, keyword) || keywordMatches) {
           totalScore += 10;
           if (!matchedSkills.find(s => s.id === skill.id)) {
             matchedSkills.push({
@@ -262,11 +288,11 @@ export const searchSkills = (searchTerm) => {
 
     skills.forEach(skill => {
       const skillText = `${skill.id} ${skill.name}`.toLowerCase();
-      const keywordMatch = skill.keywords.some(kw => 
-        kw.toLowerCase().includes(term) || term.includes(kw.toLowerCase())
+      const keywordMatch = skill.keywords.some(kw =>
+        containsTerm(kw, term) || containsTerm(term, kw)
       );
 
-      if (skillText.includes(term) || keywordMatch) {
+      if (containsTerm(skillText, term) || keywordMatch) {
         results.push({
           ...skill,
           chapter: chapter,

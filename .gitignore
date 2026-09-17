@@ -27,3 +27,6 @@ dist-ssr
 .env
 .env.local
 .env.*.local
+
+# Diretorio de trabalho local (scripts de geracao de dados)
+_build

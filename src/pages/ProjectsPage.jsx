@@ -36,17 +36,26 @@ export default function ProjectsPage() {
 
   // Get unique project types
   const projectTypes = ['all', ...new Set(projectsData.projects.map(p => p.type))];
+  const totalProjects = projectsData.projects.length;
+  const totalSectors = projectTypes.length - 1;
 
   const getTypeColor = (type) => {
     const colors = {
-      'Retail Tech': 'bg-blue-500/10 text-blue-400 border-blue-500/20',
-      'Health Tech': 'bg-green-500/10 text-green-400 border-green-500/20',
-      'EdTech': 'bg-purple-500/10 text-purple-400 border-purple-500/20',
       'Legal Tech': 'bg-orange-500/10 text-orange-400 border-orange-500/20',
-      'E-commerce/Retail': 'bg-indigo-500/10 text-indigo-400 border-indigo-500/20',
-      'Social': 'bg-pink-500/10 text-pink-400 border-pink-500/20',
-      'Governo/Indústria': 'bg-yellow-500/10 text-yellow-400 border-yellow-500/20',
-      'Varejo Físico': 'bg-red-500/10 text-red-400 border-red-500/20'
+      'EdTech': 'bg-purple-500/10 text-purple-400 border-purple-500/20',
+      'Health Tech': 'bg-green-500/10 text-green-400 border-green-500/20',
+      'Retail Tech': 'bg-blue-500/10 text-blue-400 border-blue-500/20',
+      'Fintech': 'bg-emerald-500/10 text-emerald-400 border-emerald-500/20',
+      'Social & Impacto': 'bg-pink-500/10 text-pink-400 border-pink-500/20',
+      'Governo & Indústria': 'bg-yellow-500/10 text-yellow-400 border-yellow-500/20',
+      'Venture Building': 'bg-indigo-500/10 text-indigo-400 border-indigo-500/20',
+      'Design Ops & IA': 'bg-cyan-500/10 text-cyan-400 border-cyan-500/20',
+      'Mobilidade': 'bg-sky-500/10 text-sky-400 border-sky-500/20',
+      'Agro': 'bg-lime-500/10 text-lime-400 border-lime-500/20',
+      'Sport Tech': 'bg-red-500/10 text-red-400 border-red-500/20',
+      'Corporativo B2B': 'bg-slate-500/10 text-slate-300 border-slate-500/20',
+      'Construção': 'bg-amber-500/10 text-amber-400 border-amber-500/20',
+      'Varejo Físico': 'bg-rose-500/10 text-rose-400 border-rose-500/20'
     };
     return colors[type] || 'bg-zinc-800 text-zinc-400';
   };
@@ -60,7 +69,7 @@ export default function ProjectsPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <h1 className="text-4xl font-bold text-white mb-4">Meus Projetos</h1>
           <p className="text-lg text-zinc-400 max-w-2xl">
-            Conheça os projetos que desenvolvi, desde grandes corporações até startups inovadoras
+            Conheça os {totalProjects} projetos que desenvolvi, desde grandes corporações até startups inovadoras
           </p>
         </div>
       </section>
@@ -126,16 +135,22 @@ export default function ProjectsPage() {
                   <p className="text-zinc-400 mb-6 leading-relaxed">{project.description}</p>
 
                   {/* Challenge & Solution */}
-                  <div className="space-y-4 mb-6">
-                    <div>
-                      <h4 className="text-sm font-semibold text-zinc-300 mb-1">Desafio</h4>
-                      <p className="text-sm text-zinc-500">{project.challenge}</p>
+                  {(project.challenge || project.solution) && (
+                    <div className="space-y-4 mb-6">
+                      {project.challenge && (
+                        <div>
+                          <h4 className="text-sm font-semibold text-zinc-300 mb-1">Desafio</h4>
+                          <p className="text-sm text-zinc-500">{project.challenge}</p>
+                        </div>
+                      )}
+                      {project.solution && (
+                        <div>
+                          <h4 className="text-sm font-semibold text-zinc-300 mb-1">Solução</h4>
+                          <p className="text-sm text-zinc-500">{project.solution}</p>
+                        </div>
+                      )}
                     </div>
-                    <div>
-                      <h4 className="text-sm font-semibold text-zinc-300 mb-1">Solução</h4>
-                      <p className="text-sm text-zinc-500">{project.solution}</p>
-                    </div>
-                  </div>
+                  )}
 
                   {/* Impact */}
                   {project.impact && project.impact.length > 0 && (
@@ -210,11 +225,11 @@ export default function ProjectsPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
             <div className="text-center">
-              <div className="text-4xl font-bold text-indigo-500 mb-2 glow-text">10</div>
+              <div className="text-4xl font-bold text-indigo-500 mb-2 glow-text">{totalProjects}</div>
               <p className="text-zinc-400">Projetos Principais</p>
             </div>
             <div className="text-center">
-              <div className="text-4xl font-bold text-purple-500 mb-2 glow-text">8</div>
+              <div className="text-4xl font-bold text-purple-500 mb-2 glow-text">{totalSectors}</div>
               <p className="text-zinc-400">Setores Diferentes</p>
             </div>
             <div className="text-center">
@@ -222,8 +237,8 @@ export default function ProjectsPage() {
               <p className="text-zinc-400">Usuários Impactados</p>
             </div>
             <div className="text-center">
-              <div className="text-4xl font-bold text-purple-500 mb-2 glow-text">40%</div>
-              <p className="text-zinc-400">Melhoria Média</p>
+              <div className="text-4xl font-bold text-purple-500 mb-2 glow-text">+R$ 36M</div>
+              <p className="text-zinc-400">Eficiência Gerada</p>
             </div>
           </div>
         </div>

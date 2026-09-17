@@ -10,7 +10,7 @@ export default function Footer() {
           <div>
             <h3 className="text-lg font-bold text-white mb-4">Angelo Rosa</h3>
             <p className="text-zinc-400 text-sm leading-relaxed">
-              Product Designer com mais de 10 anos de experiência na criação de soluções digitais de alto impacto.
+              Senior Product Designer com mais de 10 anos de experiência em produtos digitais complexos, unindo discovery rigoroso, Design Engineering e workflows agênticos de IA.
             </p>
           </div>
 
@@ -80,7 +80,7 @@ export default function Footer() {
         {/* Divider */}
         <div className="border-t border-zinc-800 pt-8">
           <p className="text-center text-zinc-600 text-sm">
-            © 2024 Angelo Guimarães Rosa. Todos os direitos reservados.
+            © 2026 Angelo Guimarães Rosa. Todos os direitos reservados.
           </p>
         </div>
       </div>

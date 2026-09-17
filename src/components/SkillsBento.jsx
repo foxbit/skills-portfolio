@@ -15,6 +15,9 @@ import {
 } from 'lucide-react';
 import { clsx } from 'clsx';
 import { twMerge } from 'tailwind-merge';
+import skillsData from '../data/skills_structure.json';
+
+const TOTAL_SKILLS = Object.values(skillsData.skills_by_chapter).reduce((acc, list) => acc + list.length, 0);
 
 function Card({ className, children, href, title, icon: Icon }) {
     const Component = href ? Link : motion.div;
@@ -105,7 +108,7 @@ export default function SkillsBento() {
                     icon={Briefcase}
                     className="md:col-span-2 bg-indigo-900/10 border-indigo-500/20"
                 >
-                    Explore a matriz completa de 29 competências técnicas e comportamentais detalhadas.
+                    Explore a matriz completa de {TOTAL_SKILLS} competências técnicas e comportamentais detalhadas.
                 </Card>
 
                 <Card title="Product Strategy" icon={Box} className="md:col-span-1">
